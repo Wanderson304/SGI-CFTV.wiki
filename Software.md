@@ -7,3 +7,12 @@
 4 - [Digifort](https://www.digifort.com.br/) <br>
 5 - [Luxriot Evo**](https://www.luxriot.com/product/ip-camera-software/luxriot-evo/) <br>
 6 - [Software VMS](https://www.gigasecurity.com.br/monitoramento/vms) <br>
+
+**Digifort**
+
+[Digifort para iniciante](https://www.youtube.com/watch?v=vobhtbd0qhw&list=PLIY6wqEylLKbeCBlttnxB984od5-rZBWQ) <br>
+[Jogo Aberto - Os especialistas da Digifort respondendo suas perguntas!](https://www.youtube.com/watch?v=2WWelYjxkIw&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=3) <br>
+[Treinamento Cliente de Monitoramento - 2015](https://www.youtube.com/watch?v=1YEH14xcHVE&t=77s) <br>
+[Treinamento Cliente de Monitoramento - 2024](https://www.youtube.com/watch?v=yr9hLgkwMio) <br>
+[Discos e Servidores](https://www.youtube.com/watch?v=TeD2OA1RgJY&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=18) <br>
+[Reconhecimento Facial em tempos de Pandemia](https://www.youtube.com/watch?v=QxcRZMUOfso&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=20) <br>
