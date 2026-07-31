@@ -2,3 +2,4 @@
 
 [Câmera WI-FI SPY 360](https://www.google.com/search?q=C%C3%A2mera+WI-FI+SPY+360&oq=C%C3%A2mera+WI-FI+SPY+360&aqs=chrome..69i57j69i60j69i61.1010j0j4&sourceid=chrome&ie=UTF-8) - ótima compra <br>
 [Como fazer os Conectores de Câmeras de Segurança CFTV](https://www.youtube.com/watch?v=_RkenXdYCYQ) <br>
+[Como instalar Câmera de Segurança IP Intelbras | Passo a Passo](https://www.youtube.com/watch?v=XS1M2cvEGM4) - [[BASE]] <br>
