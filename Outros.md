@@ -4,3 +4,4 @@
 [Como fazer os Conectores de Câmeras de Segurança CFTV](https://www.youtube.com/watch?v=_RkenXdYCYQ) <br>
 [Como instalar Câmera de Segurança IP Intelbras | Passo a Passo](https://www.youtube.com/watch?v=XS1M2cvEGM4) - [[BASE]] <br>
 [Como instalar câmeras de segurança super fácil CFTV Intelbras na pratica](https://www.youtube.com/watch?v=sutkG9y0R3U) <br>
+[Fonte de CFTV (Instalação Completa)](https://www.youtube.com/watch?v=j9Oa8YEivas&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=4) - Teste de fonte cm multímetro <br>
