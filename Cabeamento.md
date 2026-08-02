@@ -6,3 +6,7 @@
 [COMO MONTAR E CRIMPAR O CABO COAXIAL RG6 E RG59](https://www.youtube.com/watch?v=6vttHAwRCnw) - [[BASE]] <br>
 [Crimpar conector BNC](https://www.youtube.com/watch?v=1UdA8iRF7Hc&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=6) <br>
 [CABO DE REDE CFTV 4P 8 VIAS MAIS SINAL](https://www.youtube.com/shorts/-KZsKof6l3U) <br>
+
+**Conectores**
+
+[Como montar um conector BNC Borne](https://www.youtube.com/shorts/cRwnmlcsLRk) <br>
