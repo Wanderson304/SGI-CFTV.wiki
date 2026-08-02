@@ -9,4 +9,4 @@
 
 **Conectores**
 
-[Como montar um conector BNC Borne](https://www.youtube.com/shorts/cRwnmlcsLRk) <br>
+[Como montar um conector BNC Borne](https://www.youtube.com/shorts/cRwnmlcsLRk) - [[BASE]] <br>
