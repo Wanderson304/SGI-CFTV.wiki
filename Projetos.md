@@ -4,3 +4,4 @@
 [Como Instalar uma Câmera na Pratica](https://www.youtube.com/watch?v=y-GDshIgKwI&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=14) - [[BASE]] <br>
 [Monte um Sistema de Segurança com 4 Câmeras Gastando Pouco](https://www.youtube.com/watch?v=EnEnmRHqTm8) - Todos os componentes - [[BASE]] - OK <br>
 [Como Instalar Câmeras de Segurança CFTV: Passo a Passo Completo 2026](https://www.youtube.com/watch?v=BlKWNn9rdAo) - [[BASE]] <br>
+[Instalação Completa do kit DVR Intelbras MHDX, Instalação de câmera no DVR](https://www.youtube.com/watch?v=zfQk-e8WtaI) <br>
