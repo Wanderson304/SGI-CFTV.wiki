@@ -6,6 +6,7 @@
 [Veja qual o melhor cabo para utilizar no video do CFTV Analogico com o menor custo](https://www.youtube.com/watch?v=Se9Xl9HjIyw) - [[BASE]] <br>
 [COMO MONTAR E CRIMPAR O CABO COAXIAL RG6 E RG59](https://www.youtube.com/watch?v=6vttHAwRCnw) - [[BASE]] <br>
 [Crimpar conector BNC](https://www.youtube.com/watch?v=1UdA8iRF7Hc&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=6) <br>
+[Como Ligar 2 Câmeras com Cabo de Rede](https://www.youtube.com/watch?v=JWk1SLvexgQ&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=8) <br>
 
 **Conectores**
 
