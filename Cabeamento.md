@@ -14,5 +14,5 @@
 [Como Fazer um Conector BNC para Câmeras de Segurança](https://www.youtube.com/watch?v=ZVpLeBI50-w&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=13) - [[BASE]] <br>
 [Como Instalar uma Câmera na Pratica e montagem de conector BNC e conector P4](https://www.youtube.com/watch?v=y-GDshIgKwI&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=14) - [[BASE]] <br>
 
-[Qual a diferença de POWER BALUM e BALUM PASSIVO | AULA COMPLETA](https://www.youtube.com/watch?v=aStW4FJ51jw) <br>
-[Camera de Segurança com Cabo UTP e Video Balun | VIDEO AULA](https://www.youtube.com/watch?v=fPYdjnQgOao) <br>
+[Qual a diferença de POWER BALUM e BALUM PASSIVO | AULA COMPLETA](https://www.youtube.com/watch?v=aStW4FJ51jw) - [[TOP]] <br>
+[Camera de Segurança com Cabo UTP (cat5) e Video Balun | VIDEO AULA](https://www.youtube.com/watch?v=fPYdjnQgOao) - [[TOP]] <br>
