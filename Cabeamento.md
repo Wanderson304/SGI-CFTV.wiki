@@ -16,3 +16,4 @@
 
 [Qual a diferença de POWER BALUM e BALUM PASSIVO | AULA COMPLETA](https://www.youtube.com/watch?v=aStW4FJ51jw) - [[TOP]] <br>
 [Camera de Segurança com Cabo UTP (cat5) e Video Balun | VIDEO AULA](https://www.youtube.com/watch?v=fPYdjnQgOao) - [[TOP]] <br>
+[Conectar cameras via cabo RJ-45](https://www.youtube.com/watch?v=HB_n_M0o1rA&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=9) <br>
