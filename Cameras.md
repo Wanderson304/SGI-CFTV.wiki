@@ -4,3 +4,4 @@
 [Apresentação das CÂMERAS INTELBRAS](https://www.youtube.com/watch?v=yRE8BqGgk60) <BR>
 [Câmera IP ou Analogica Qual Escolher?](https://www.youtube.com/watch?v=F1MT1cmTVQE) <br>
 [LENTES PARA CÂMERA DE SEGURANÇA - CURSO CFTV](https://www.youtube.com/watch?v=cTwMZTdjIlY&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=4) - [[BASE]]  <br>
+[EXPLICANDO O AJUSTE DE FOCO E ZOOM de varias cameras](https://www.youtube.com/watch?v=vuwTdWkqC04&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=5) - [[BASE]] <br>
