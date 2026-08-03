@@ -8,4 +8,4 @@
 
 **Outros**
 
-[Conectar câmera na Energia](https://www.youtube.com/watch?v=H1oEfUUqoyY&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=18) <br>
+[Conectar câmera na fonte de Energia comeia](https://www.youtube.com/watch?v=H1oEfUUqoyY&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=18) <br>
