@@ -7,6 +7,7 @@ _**Analogico**_
 [Monte um Sistema de Segurança com 4 Câmeras Gastando Pouco](https://www.youtube.com/watch?v=EnEnmRHqTm8) - Todos os componentes - [[BASE]] - OK <br>
 [Como Instalar Câmeras de Segurança CFTV: Passo a Passo Completo 2026](https://www.youtube.com/watch?v=BlKWNn9rdAo) - [[BASE]] <br>
 [Instalação Completa do kit DVR Intelbras MHDX, Instalação de câmera no DVR](https://www.youtube.com/watch?v=zfQk-e8WtaI) <br>
+[Como Ligar Câmeras em Longas Distâncias (Guia Completo)](https://www.youtube.com/watch?v=qY2sGvHaCIM&t=2s) <br>
 
 _**IP**_
 
