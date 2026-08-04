@@ -5,5 +5,4 @@
 [Fibra Óptica para CFTV IP | AULA COMPLETA](https://www.youtube.com/watch?v=bM1xRKO1VrM&t=33s) <br>
 
 [Instalação de Câmera IP com Fibra Óptica](https://www.youtube.com/watch?v=H7UrkRN81Ug) <br>
-[]() <br>
-[]() <br>
+[FIBRA ÓPTICA PARA CFTV 😃 PASSO A PASSO COM CONECTOR DE CAMPO](https://www.youtube.com/watch?v=LbXtWsDPvAY&list=PL8pNWOFKyjfELX9FGMgZaBMNOLYyXoXqE) <br>
