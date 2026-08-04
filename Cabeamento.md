@@ -8,6 +8,10 @@
 [COMO MONTAR E CRIMPAR O CABO COAXIAL RG6 E RG59](https://www.youtube.com/watch?v=6vttHAwRCnw) - [[BASE]] <br>
 [Como Ligar 2 Câmeras com Cabo de Rede](https://www.youtube.com/watch?v=JWk1SLvexgQ&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=8) <br>
 
+[CONECTOR RJ-45 - PARTE 1](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/6b7cb10b-8a3e-4ca2-a093-dd7ec7291c7a/2a0ecf47-2022-46ce-958b-c7b9bcabeedf?club=3e468f81-1845-4331-b989-cc02170c4094) - Padrão de cabo T-568A <br>
+[CONECTOR RJ-45 - PARTE 2](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/6b7cb10b-8a3e-4ca2-a093-dd7ec7291c7a/d226394b-5831-469b-b662-72cfde391c70?club=3e468f81-1845-4331-b989-cc02170c4094) - Ferramentas para crimpar<br>
+[CONECTOR RJ-45 - PARTE 3](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/6b7cb10b-8a3e-4ca2-a093-dd7ec7291c7a/c942e6fe-e563-4a25-b427-a11a0eca48fc?club=3e468f81-1845-4331-b989-cc02170c4094) - Prática de crimpagem<br>
+
 **Conectores**
 
 [projeto com montagem de conectores RJ-45 A, BNC e P4](https://www.youtube.com/watch?v=BlKWNn9rdAo) - [[TOP]] <br>
