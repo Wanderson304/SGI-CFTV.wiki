@@ -3,6 +3,7 @@
 [Curso Sistemas avançados de CFTV IP](https://www.udemy.com/course/cftv-ip-l/?srsltid=AfmBOoq_xXYSa7ioITKhEuR_tgwL3GMVqtWCoNc-bEOfU_5e6pUTZma0&couponCode=MT260803G1) <br>
 [Reinamento CFTV IP CABEADO E WI-FI HIKVISION](https://www.youtube.com/watch?v=SiZGuPa2xhE) <br>
 [Curso de CFTV IP Avançado](https://institutosantec.com.br/cursos/curso-de-cftv-ip/) <br>
+[3 dicas de Fibra Óptica para Câmeras de Segurança IP](https://www.youtube.com/shorts/Z_baB-5rLig) <br>
 
 [Como INSTALAR CFTV CÂMERAS de SEGURANÇA IP?](https://www.youtube.com/watch?v=l9qzXnY64ZM) <br>
 [COMO INSTALAR CÂMERA DE SEGURANÇA IP em 5 PASSOS](https://www.youtube.com/watch?v=nQnYl79ovdQ) <br>
