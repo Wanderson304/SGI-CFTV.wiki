@@ -10,6 +10,7 @@
 [Como Adicionar uma Câmera IP Hikvision no DVR Intelbras](https://www.youtube.com/watch?v=we1-p0UzsYw) - [[BASE]] <br>
 
 [Como funciona POE em câmeras IP? POE para CFTV IP - INTELBRAS - HIKVISION](https://www.youtube.com/watch?v=kok-DWC1jSo) <br>
+[Ligando câmera IP através de um único cabo de rede e sem POE - Curso CFTV](https://www.youtube.com/watch?v=GFpf5nuYAk4&list=PLctaUi4S7T1f_VLqg8mA3gNsJoLRw6643) <br>
 
 [Como INSTALAR CFTV CÂMERAS de SEGURANÇA IP?](https://www.youtube.com/watch?v=l9qzXnY64ZM&t=55s) <br>
 [Como instalar câmera IP da Intelbras | Passo a Passo](https://www.youtube.com/watch?v=_LnPyLmg9NE) <br>
