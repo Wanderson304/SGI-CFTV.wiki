@@ -1,6 +1,7 @@
 **Armazenamento**
 
 [HD ou SSD no DVR de câmera qual é melhor](https://www.youtube.com/shorts/tvUAXa55fEA) <br>
+[Instalação do HD no DVR](https://www.youtube.com/watch?v=zqC7wqU-9ks&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=24) <br>
 
 **Trobleshooting**
 
