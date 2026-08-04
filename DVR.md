@@ -8,7 +8,10 @@
 
 **CONFIGURAÇÕES**
 
-[Configurações inicias de um DVR](https://www.youtube.com/watch?v=7wswl38cIBg&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=20) - [[BASE]] <br>
+[Configurações inicias de um DVR - I](https://www.youtube.com/watch?v=7wswl38cIBg&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=20) - Iniciais <br>
+[Configurações inicias de um DVR - II](https://www.youtube.com/watch?v=Zj5OyDJmkVU&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=21) - Gravação com movimento <br>
+[Configurações inicias de um DVR - III](https://www.youtube.com/watch?v=fFucWHvaG84&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=22) - Renomear cameras/canais<br>
+[Configurações inicias de um DVR - IV](https://www.youtube.com/watch?v=fxs0bw4QZJs&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=23) - Gerenciar usuários<br>
 
 **TROBLESHOOTING**
 
