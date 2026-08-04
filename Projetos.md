@@ -13,3 +13,7 @@ _**Analogico**_
 _**IP**_
 
 [Como instalar câmera IP da Intelbras | Passo a Passo](https://www.youtube.com/watch?v=_LnPyLmg9NE) <br>
+
+Modelo de projeto com PoE <br>
+
+<img width="442" height="543" alt="image" src="https://github.com/user-attachments/assets/405492e3-35a6-4312-9e55-76d855c77127" />
