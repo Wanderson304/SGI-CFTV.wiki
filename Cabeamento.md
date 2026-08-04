@@ -22,3 +22,7 @@
 [Conectar cameras via cabo RJ-45 - Digital](https://www.youtube.com/watch?v=HB_n_M0o1rA&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=9) <br>
 [Criar conector com cabo UTP Cat-5](https://www.youtube.com/watch?v=6z39vBoI6bQ&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=17) - [[BASE]] <br>
 [Conectar câmeras via cabo Coxial / conector P4](https://www.youtube.com/watch?v=HB_n_M0o1rA&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=9) - [[BASE]] <br>
+
+**Anotações**
+
+- O cabo mais usado é o RG-59 com alimentado externo. [[VEJA AQUI]](https://esthec.com.br/produto/cabo-coaxial-rg59-67-trip-branco-100mts/) <br>
