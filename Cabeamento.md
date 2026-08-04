@@ -25,4 +25,4 @@
 
 **Anotações**
 
-- O cabo mais usado é o RG-59 com alimentado externo. [[VEJA AQUI]](https://esthec.com.br/produto/cabo-coaxial-rg59-67-trip-branco-100mts/) <br>
+- O cabo mais usado é o RG-59 com alimentado externo - [[VEJA AQUI]](https://esthec.com.br/produto/cabo-coaxial-rg59-67-trip-branco-100mts/) <br>
