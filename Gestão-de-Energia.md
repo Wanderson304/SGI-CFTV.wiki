@@ -9,5 +9,5 @@
 
 **Outros**
 
-[Como usar o Multimetro](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f4a71f62-22fd-4b81-a2dc-3f4c39f287c5/4d099f3b-8020-4aa0-af9e-07e3ae85d010?club=3e468f81-1845-4331-b989-cc02170c4094) <br>
+[Como usar o Multimetro](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f4a71f62-22fd-4b81-a2dc-3f4c39f287c5/4d099f3b-8020-4aa0-af9e-07e3ae85d010?club=3e468f81-1845-4331-b989-cc02170c4094) - [[BASE]] <br>
 [Conectar câmera na fonte de Energia comeia](https://www.youtube.com/watch?v=H1oEfUUqoyY&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=18) <br>
