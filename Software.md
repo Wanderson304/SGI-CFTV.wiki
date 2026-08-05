@@ -8,6 +8,14 @@
 5 - [Luxriot Evo**](https://www.luxriot.com/product/ip-camera-software/luxriot-evo/) <br>
 6 - [Software VMS](https://www.gigasecurity.com.br/monitoramento/vms) <br>
 
+**iNTELBRAS**
+
+????
+
+**Hikvision*
+
+????
+
 **Digifort**
 
 [Digifort para iniciante](https://www.youtube.com/watch?v=vobhtbd0qhw&list=PLIY6wqEylLKbeCBlttnxB984od5-rZBWQ) <br>
