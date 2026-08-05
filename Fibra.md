@@ -6,3 +6,4 @@
 
 [Instalação de Câmera IP com Fibra Óptica](https://www.youtube.com/watch?v=H7UrkRN81Ug) <br>
 [FIBRA ÓPTICA PARA CFTV 😃 PASSO A PASSO COM CONECTOR DE CAMPO](https://www.youtube.com/watch?v=LbXtWsDPvAY&list=PL8pNWOFKyjfELX9FGMgZaBMNOLYyXoXqE) <br>
+[Fibra óptica em sistemas de segurança](https://www.youtube.com/playlist?list=PLMDRKO0IUctbqLU6lxVoFulaIwMaiuojl) - [[BASE]] <br>
