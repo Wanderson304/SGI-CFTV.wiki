@@ -7,6 +7,7 @@
 [Veja qual o melhor cabo para utilizar no video do CFTV Analogico com o menor custo](https://www.youtube.com/watch?v=Se9Xl9HjIyw) - [[BASE]] <br>
 [COMO MONTAR E CRIMPAR O CABO COAXIAL RG6 E RG59](https://www.youtube.com/watch?v=6vttHAwRCnw) - [[BASE]] <br>
 [Como Ligar 2 Câmeras com Cabo de Rede](https://www.youtube.com/watch?v=JWk1SLvexgQ&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=8) <br>
+[como usar cabo de rede RJ-45 para alimentar e enviar imagem](https://www.instagram.com/reel/DbovQw3NpEK/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) - [[TOP]] <br>
 
 [CONECTOR RJ-45 - PARTE 1](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/6b7cb10b-8a3e-4ca2-a093-dd7ec7291c7a/2a0ecf47-2022-46ce-958b-c7b9bcabeedf?club=3e468f81-1845-4331-b989-cc02170c4094) - Padrão de cabo T-568A <br>
 [CONECTOR RJ-45 - PARTE 2](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/6b7cb10b-8a3e-4ca2-a093-dd7ec7291c7a/d226394b-5831-469b-b662-72cfde391c70?club=3e468f81-1845-4331-b989-cc02170c4094) - Ferramentas para crimpar<br>
