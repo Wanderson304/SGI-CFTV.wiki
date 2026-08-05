@@ -2,6 +2,8 @@
 
 [Tipos de cabos usados em CFTV](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/16bd2577-6f4c-4a71-ac60-91d90a704e31/e057691c-04ed-438a-bb32-26c6bf4f336e?club=3e468f81-1845-4331-b989-cc02170c4094) - [[BASE]] <br>
 [CABO DE REDE CFTV 4P 8 VIAS MAIS SINAL](https://www.youtube.com/shorts/-KZsKof6l3U) - [[BASE]] <br>
+[Qual o melhor Cabo para Instalar Câmeras de Segurança](https://www.youtube.com/watch?v=nCEFmrzAOKI) <br>
+
 [Cabo para CFTV - Aula Completa](https://www.youtube.com/watch?v=1UdA8iRF7Hc&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=6) - [[BASE]]  <br>
 [Como Fazer Conector para Câmeras utilizando BNC de Compressão e Cabo RG59](https://www.youtube.com/watch?v=bT0ILCmmURg) - [[BASE]] <br>
 [Veja qual o melhor cabo para utilizar no video do CFTV Analogico com o menor custo](https://www.youtube.com/watch?v=Se9Xl9HjIyw) - [[BASE]] <br>
