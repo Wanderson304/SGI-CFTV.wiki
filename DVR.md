@@ -24,7 +24,9 @@
 
 **CONFIGURAÇÕES DVR XVR (Generico)**
 
+[O que é um XVR](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/2dd67c3a-bfb0-4f2e-91e2-4fd4b7482c90/5af88871-cb4e-4399-8802-4360fcee9475?club=3e468f81-1845-4331-b989-cc02170c4094) <br>
 [Configurações iniciais](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/2dd67c3a-bfb0-4f2e-91e2-4fd4b7482c90/00b55b6a-03b6-470d-a380-6a2331765ec3?club=3e468f81-1845-4331-b989-cc02170c4094) <br>
+[????]() <br>
 
 **TROBLESHOOTING**
 
