@@ -32,7 +32,7 @@
 [O que é um XVR](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/2dd67c3a-bfb0-4f2e-91e2-4fd4b7482c90/5af88871-cb4e-4399-8802-4360fcee9475?club=3e468f81-1845-4331-b989-cc02170c4094) <br>
 [Configurações iniciais](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/2dd67c3a-bfb0-4f2e-91e2-4fd4b7482c90/00b55b6a-03b6-470d-a380-6a2331765ec3?club=3e468f81-1845-4331-b989-cc02170c4094) <br>
 [Configurações finais](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/2dd67c3a-bfb0-4f2e-91e2-4fd4b7482c90/44b40943-1719-4714-be4c-e1f01137bb6c?club=3e468f81-1845-4331-b989-cc02170c4094) <br>
-[APLICATIVO XING LING](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f228b2a5-1acb-491a-a131-5790c781e184/9338a367-5123-48cf-82d1-65fd462571e7?club=3e468f81-1845-4331-b989-cc02170c4094) - [[BASE]] <br>
+[APLICATIVO XMEYE](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f228b2a5-1acb-491a-a131-5790c781e184/9338a367-5123-48cf-82d1-65fd462571e7?club=3e468f81-1845-4331-b989-cc02170c4094) - [[BASE]] <br>
 
 **APLICATIVOS E ULTILITÁRIOS**
 
