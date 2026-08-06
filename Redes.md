@@ -1,0 +1,7 @@
+**Redes**
+
+????
+
+Portas padrões de DRVS <br>
+
+<img width="1355" height="710" alt="image" src="https://github.com/user-attachments/assets/32808bec-870a-439f-b274-6f1f68fcd941" />
