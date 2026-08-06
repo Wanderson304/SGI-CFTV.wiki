@@ -9,6 +9,7 @@ _**Analogico**_
 [Instalação Completa do kit DVR Intelbras MHDX, Instalação de câmera no DVR](https://www.youtube.com/watch?v=zfQk-e8WtaI) <br>
 [Como Ligar Câmeras em Longas Distâncias (Guia Completo)](https://www.youtube.com/watch?v=qY2sGvHaCIM&t=2s) <br>
 [Fibra Óptica para CFTV IP | AULA COMPLETA](https://www.youtube.com/watch?v=bM1xRKO1VrM) - [[BASE]] <br>
+[Como instalar um NVR PoE | MDX LITE](https://www.youtube.com/watch?v=0gx1MHXpjHg) - [[BASE]] <br>
 
 _**IP**_
 
