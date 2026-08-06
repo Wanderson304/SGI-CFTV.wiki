@@ -26,6 +26,12 @@
 [Reconhecimento Facial em tempos de Pandemia](https://www.youtube.com/watch?v=QxcRZMUOfso&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=20) <br>
 
 **D-Guard**
+
 [D-Guard Projects](https://www.youtube.com/watch?v=yIwSB79jwjM&list=PLVkfBbWcNchJTG66tIG81Q3SwUjxvjkw3) <br>
 [Webinar D-Guard](https://www.youtube.com/watch?v=SVJ1lh3zFG8) <br>
 [Adicionando Dispositivos IP](https://www.youtube.com/watch?v=gY48v0orWe8&list=PLbikvpsRzmoQD0-UEKx-auTHp3IqXxVDK) <br>
+
+**Control ID**
+
+???? <BR>
+????? <BR>
