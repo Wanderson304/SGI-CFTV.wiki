@@ -8,3 +8,5 @@
 [Acesso Remoto DVR INTELBRAS para ver as CÂMERAS INTELBRAS pelo CELULAR](https://www.youtube.com/watch?v=910AogTuCZQ) - [[BASE]] <br>
 [Acesso Remoto do DVR Intelbras pelo Computado](https://www.youtube.com/watch?v=hOJYcsCe0-o) - [[BASE]] <br>
 [Como Acessar Seu DVR Intelbras pelo PC com o Software SIM Play [Passo a Passo]](https://www.youtube.com/watch?v=oELX2tO2_AM) <br>
+[omo Configurar, DVR/NVR no Aplicativo ISIC LITE INTELBRAS, Novidades na Versão Nova](https://www.youtube.com/watch?v=TyvkKmi6TWQ) - [[BASE]] <br>
+[Como acessar câmeras pelo COMPUTADOR | DVR Intelbras](https://www.youtube.com/watch?v=QD5q9ucWYGo) <br>
