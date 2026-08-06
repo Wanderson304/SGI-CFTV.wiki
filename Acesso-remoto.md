@@ -5,4 +5,5 @@
 
 **Intelbras**
 
+[Acesso Remoto DVR INTELBRAS para ver as CÂMERAS INTELBRAS pelo CELULAR](https://www.youtube.com/watch?v=910AogTuCZQ) - [[BASE]] <br>
 [Acesso Remoto do DVR Intelbras pelo Computado](https://www.youtube.com/watch?v=hOJYcsCe0-o) - [[BASE]] <br>
