@@ -7,3 +7,4 @@
 
 [Acesso Remoto DVR INTELBRAS para ver as CÂMERAS INTELBRAS pelo CELULAR](https://www.youtube.com/watch?v=910AogTuCZQ) - [[BASE]] <br>
 [Acesso Remoto do DVR Intelbras pelo Computado](https://www.youtube.com/watch?v=hOJYcsCe0-o) - [[BASE]] <br>
+[Como Acessar Seu DVR Intelbras pelo PC com o Software SIM Play [Passo a Passo]](https://www.youtube.com/watch?v=oELX2tO2_AM) <br>
