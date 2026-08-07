@@ -15,6 +15,7 @@
 **Hikvision**
 
 [Configuração de banda e taxa de Bit](https://www.youtube.com/watch?v=ph_h9udW76M) - [[BASE]] <br>
+[Ativar protocolo ONVIF](https://www.udemy.com/course/cftv-ip-l/learn/lecture/57234671#overview) - [[BASE]] <br>
 
 **Digifort**
 
