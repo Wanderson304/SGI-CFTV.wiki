@@ -17,3 +17,4 @@
 [Acesso remotmo pelo celular](https://www.udemy.com/course/cftv-ip-l/learn/lecture/41331246#overview) - [[BASE]] <br>
 [Acesso remoto usando software IVMS](https://www.udemy.com/course/cftv-ip-l/learn/lecture/41326114#overview) - [[BASE]] <br>
 [Acesso remoto usando DNS da Hikvision](https://www.udemy.com/course/cftv-ip-l/learn/lecture/41327140#overview) - [[BASE]] <br>
+[Acesso remoto P2P](https://www.udemy.com/course/cftv-ip-l/learn/lecture/41330226#overview) - [[BASE]] <br>
