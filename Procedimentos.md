@@ -1,3 +1,4 @@
 **Procedimentos**
 
 [Coleção de criadagem de conectores](https://www.youtube.com/watch?v=GFpf5nuYAk4&list=PLctaUi4S7T1f_VLqg8mA3gNsJoLRw6643) <br>
+[Montagem de camera com balum](https://www.instagram.com/reel/DbsjocMy6LM/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) - [[TOP]] <br>
