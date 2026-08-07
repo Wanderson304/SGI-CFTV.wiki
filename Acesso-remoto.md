@@ -15,3 +15,4 @@
 
 [Acesso remoto camera Hikvision](https://www.udemy.com/course/cftv-ip-l/learn/lecture/41325026#overview) - [[BASE]] <br>
 [Acesso remotmo pelo celular](https://www.udemy.com/course/cftv-ip-l/learn/lecture/41331246#overview) - [[BASE]] <br>
+[Acesso remoto usando software IVMS](https://www.udemy.com/course/cftv-ip-l/learn/lecture/41326114#overview) - [[BASE]] <br>
