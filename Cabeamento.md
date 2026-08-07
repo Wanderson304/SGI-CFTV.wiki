@@ -38,3 +38,5 @@
 - O cabo mais usado é o RG-59 com alimentado externo - [[VEJA AQUI]](https://esthec.com.br/produto/cabo-coaxial-rg59-67-trip-branco-100mts/) <br>
 - Limite do cabo Coxial - até 70 metros <br>
 - Cabo de rede RJ-45 - até 300 metros (se possível usar o cat-5 blindado)<br>
+- Cabo de rede CAT-5e - 100 mgabits/s e distancia máxima de 100 metros <br>
+- Cabo de rede CAT-6 - 1 Gigabits/s e distancia máxima de 100 metros - mesma distância do CAT-5e, porém com maior capacidade de envio <br>
