@@ -14,7 +14,7 @@
 
 **Hikvision**
 
-????
+[Configuração de banda e taxa de Bit](https://www.youtube.com/watch?v=ph_h9udW76M) - [[BASE]] <br>
 
 **Digifort**
 
