@@ -10,3 +10,8 @@
 [Como Acessar Seu DVR Intelbras pelo PC com o Software SIM Play [Passo a Passo]](https://www.youtube.com/watch?v=oELX2tO2_AM) <br>
 [omo Configurar, DVR/NVR no Aplicativo ISIC LITE INTELBRAS, Novidades na Versão Nova](https://www.youtube.com/watch?v=TyvkKmi6TWQ) - [[BASE]] <br>
 [Como acessar câmeras pelo COMPUTADOR | DVR Intelbras](https://www.youtube.com/watch?v=QD5q9ucWYGo) <br>
+
+**Hikvision**
+
+[Acesso remoto camera Hikvision](https://www.udemy.com/course/cftv-ip-l/learn/lecture/41325026#overview) - <br>
+[Acesso remotmo pelo celular](https://www.udemy.com/course/cftv-ip-l/learn/lecture/41331246#overview) - <br>
