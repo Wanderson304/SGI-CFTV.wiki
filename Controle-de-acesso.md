@@ -16,6 +16,7 @@
 [Tutoriais | Software InControl](https://www.youtube.com/playlist?list=PLds5na9TX3-JPrCAtfSeTEOU9gFbEl1G_) - [[BASE]] <br>
 [Tutoriais | Software controle de acesso](https://www.youtube.com/playlist?list=PLds5na9TX3-IiqgAWeCBOjOk-bHRNs4QC) - [[BASE]] <br>
 
+[Controle de acesso Intelbras - Aprenda a instalar do ZERO]() <br>
 [InControl WEB](https://www.youtube.com/watch?v=ujvWBk4bbnQ) <br>
 [Incontrol Web Software Gratuito Controle de Acesso - Parte 1](https://www.youtube.com/watch?v=pkJWsQxo2QI) <br>
 [Incontrol Web Software Gratuito Controle de Acesso - Parte 2](https://www.youtube.com/watch?v=0KixmS4xhVY) <br>
