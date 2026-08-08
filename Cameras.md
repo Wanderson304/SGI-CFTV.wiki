@@ -10,6 +10,7 @@
 
 **Intelbras**
 
+[Página inicial sobre cameras da IntelBras](https://www.intelbras.com/pt-br/seguranca-eletronica/cameras) - [[BASE]] <br>
 [Lista de cameras IntelBras](https://www.intelbras.com/pt-br/seguranca-eletronica/cameras/cameras-ip) - [[BASE]] <br>
 
 Classificação de resistencia de câmeras:
