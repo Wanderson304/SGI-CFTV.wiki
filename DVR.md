@@ -46,6 +46,14 @@
 
 [Aplicativo para DVR intelbras](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f228b2a5-1acb-491a-a131-5790c781e184/4a45c25f-8688-481a-8c0e-40bea9984f0f?club=3e468f81-1845-4331-b989-cc02170c4094) - [[BASE]] <br>
 
+**Yoosee no NVR ICSee**
+
+[NÃO COMPRE sem ver tudo! | Sistema de Segurança NVR para Câmeras Wi-Fi via IP](https://www.youtube.com/watch?v=PzzN_n1Dw4s) <br>
+[NVR Funciona Sem Wi-Fi? Veja Como Configurar e Usar Offline!](https://www.youtube.com/watch?v=7dEeYTDZCvc) <br>
+[Como Usar Câmeras YOOSEE no NVR ICSEE](https://www.youtube.com/watch?v=IsPZ_n0_Rhg) <br>
+[GOSTEI! É O Melhor NVR Wi-Fi do Mercado e Também o Melhor Custo Beneficio](https://www.youtube.com/watch?v=kpJ44900hSo&t=246s) <br>
+[Como Configurar os Canais no Mini NVR? Câmera de Segurança WIFI](https://www.youtube.com/watch?v=gx-2_WV9h98) <br>
+
 **TROBLESHOOTING**
 
 [DVR NÃO ESTA GRAVANDO E NÃO RECONHECE O HD](https://www.youtube.com/watch?v=W4MJN5obhLk) <br>
