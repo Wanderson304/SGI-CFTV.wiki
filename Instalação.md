@@ -4,6 +4,7 @@
 [PLANEJAMENTO DE INSTALAÇÃO FÍSICA - II](https://www.youtube.com/watch?v=Wz8yMBr1ND8&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=14) <br>
 [PLANEJAMENTO DE INSTALAÇÃO FÍSICA - III](https://www.youtube.com/watch?v=R9P9N0_E62k&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=15) <br>
 [Como encontrar uma câmera IP na rede](https://www.youtube.com/watch?v=bhGS0JdylsM) - [[BASE]] <br>
+[Configurações gerais de uma camera Intelbras](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/4956/146353/1164) - [[BASE]] <br>
 
 **Infra Civil - caixas, conduites e outros**
 
