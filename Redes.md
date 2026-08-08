@@ -3,6 +3,10 @@
 [Cascateamento/Empilhamento de Switch PoE](https://www.udemy.com/course/cftv-ip-l/learn/lecture/41323268#overview) - [[BASE]] <br>
 [Caucular throughput](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289Njc2NSZpZF90dXJtYT0xNDE0ODYmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz0yJnNlc3Nhbz0yJmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br>
 
+**Anotações**
+
+Servidor NTP para câmeras: a.ntp.br <br>
+
 Portas padrões de DRVS <br>
 
 <img width="1355" height="710" alt="image" src="https://github.com/user-attachments/assets/32808bec-870a-439f-b274-6f1f68fcd941" />
