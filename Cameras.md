@@ -12,7 +12,9 @@
 
 [Página inicial sobre cameras da IntelBras](https://www.intelbras.com/pt-br/seguranca-eletronica/cameras) - [[BASE]] <br>
 [Lista de cameras IntelBras](https://www.intelbras.com/pt-br/seguranca-eletronica/cameras/cameras-ip) - [[BASE]] <br>
+[Série de cameras IntelBras](https://www.intelbras.com/pt-br/blog/series-de-produtos-para-cftv/) - [[BASE]] <br>
 
-Classificação de resistencia de câmeras:
+
+Classificação de resistência de câmeras:
 
 <img width="945" height="562" alt="image" src="https://github.com/user-attachments/assets/34012c10-4311-453e-b814-48cf0e78e625" />
