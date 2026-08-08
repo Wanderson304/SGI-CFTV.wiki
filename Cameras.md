@@ -8,6 +8,10 @@
 [EXPLICANDO O AJUSTE DE FOCO E ZOOM de varias cameras](https://www.youtube.com/watch?v=vuwTdWkqC04&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=5) - [[BASE]] <br>
 [RESISTÊNCIA DE CÂMERAS CFTV](https://www.youtube.com/watch?v=0_9qBqVmuAU&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=7) - Classificação <br>
 
+**Intelbras**
+
+[Lista de cameras IntelBras](https://www.intelbras.com/pt-br/seguranca-eletronica/cameras/cameras-ip) - [[BASE]] <br>
+
 Classificação de resistencia de câmeras:
 
 <img width="945" height="562" alt="image" src="https://github.com/user-attachments/assets/34012c10-4311-453e-b814-48cf0e78e625" />
