@@ -1,5 +1,7 @@
 **Procedimentos**
 
+[Guia Definitivo do CFTV Volume 1](https://aprendacftv.com/guia-definitivo-do-cftv-v1/?ref=C78142165C) <br>
+
 [Coleção de criadagem de conectores](https://www.youtube.com/watch?v=GFpf5nuYAk4&list=PLctaUi4S7T1f_VLqg8mA3gNsJoLRw6643) <br>
 [Montagem de camera com balum](https://www.instagram.com/reel/DbsjocMy6LM/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) - [[TOP]] <br>
 [Instalando camera canhão](https://www.instagram.com/reel/DbOa8DByN-k/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) - [[BASE]] <br>
