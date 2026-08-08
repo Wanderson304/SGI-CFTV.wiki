@@ -4,4 +4,4 @@
 [Montagem de camera com balum](https://www.instagram.com/reel/DbsjocMy6LM/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) - [[TOP]] <br>
 [Instalando camera canhão](https://www.instagram.com/reel/DbOa8DByN-k/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) - [[BASE]] <br>
 [instalação de câmera de segurança - WI-FI](https://www.youtube.com/shorts/wzkHzYk-JXM) - [[BASE]] <br>
-[Instalando câmeras de vigilância e conectando-as a um DVR](https://www.youtube.com/watch?v=HVemyvww2y8) - Modelo canhão - [[BASE]] <br>
+[Instalando câmeras de vigilância e conectando-as a um DVR](https://www.youtube.com/watch?v=HVemyvww2y8) - Modelo canhão, cabo coxial - [[BASE]] <br>
