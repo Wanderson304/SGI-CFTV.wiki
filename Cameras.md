@@ -6,6 +6,7 @@
 [Câmera IP ou Analogica Qual Escolher?](https://www.youtube.com/watch?v=F1MT1cmTVQE) <br>
 [LENTES PARA CÂMERA DE SEGURANÇA - CURSO CFTV](https://www.youtube.com/watch?v=cTwMZTdjIlY&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=4) - [[BASE]]  <br>
 [EXPLICANDO O AJUSTE DE FOCO E ZOOM de varias cameras](https://www.youtube.com/watch?v=vuwTdWkqC04&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=5) - [[BASE]] <br>
+[Qual é a Melhor Câmera Intelbras? IM6, IM5 ou IM7 | Comparativo Completo](https://www.youtube.com/watch?v=dQUeNIpoMhg) <br>
 [RESISTÊNCIA DE CÂMERAS CFTV](https://www.youtube.com/watch?v=0_9qBqVmuAU&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=7) - Classificação <br>
 
 **Intelbras**
