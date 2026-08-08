@@ -6,6 +6,7 @@
 
 _**Analogico**_
 
+[Como instalar câmera de segurança passo a passo](https://www.youtube.com/watch?v=m7tI6-fWc2s) <br>
 [Como Instalar uma Speed Dome (Instalação Completa)](https://www.youtube.com/watch?v=xDkV77U3vDU) - [[BASE]] <br>
 [Câmeras de Segurança Barato e Instale você mesmo, Acesse via Celular, Tutorial Completo](https://www.youtube.com/watch?v=ykbpMBTfc5M) - [[BASE]] - OK <br>
 [Projeto Instalação de Câmeras CFTV](https://www.youtube.com/watch?v=uW9OJE2KR5E&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx) - [[BASE]] <br>
@@ -15,13 +16,13 @@ _**Analogico**_
 [Como Instalar Câmeras de Segurança CFTV: Passo a Passo Completo 2026](https://www.youtube.com/watch?v=BlKWNn9rdAo) - [[BASE]] <br>
 [Instalação Completa do kit DVR Intelbras MHDX, Instalação de câmera no DVR](https://www.youtube.com/watch?v=zfQk-e8WtaI) <br>
 [Como Ligar Câmeras em Longas Distâncias (Guia Completo)](https://www.youtube.com/watch?v=qY2sGvHaCIM&t=2s) <br>
-[Fibra Óptica para CFTV IP | AULA COMPLETA](https://www.youtube.com/watch?v=bM1xRKO1VrM) - [[BASE]] <br>
-[Como instalar um NVR PoE | MDX LITE](https://www.youtube.com/watch?v=0gx1MHXpjHg) - [[BASE]] <br>
-[Como INSTALAR CFTV CÂMERAS de SEGURANÇA IP](https://www.youtube.com/watch?v=l9qzXnY64ZM&t=81s) <br>
 
 _**IP**_
 
 [Como instalar câmera IP da Intelbras | Passo a Passo](https://www.youtube.com/watch?v=_LnPyLmg9NE) <br>
+[Fibra Óptica para CFTV IP | AULA COMPLETA](https://www.youtube.com/watch?v=bM1xRKO1VrM) - [[BASE]] <br>
+[Como instalar um NVR PoE | MDX LITE](https://www.youtube.com/watch?v=0gx1MHXpjHg) - [[BASE]] <br>
+[Como INSTALAR CFTV CÂMERAS de SEGURANÇA IP](https://www.youtube.com/watch?v=l9qzXnY64ZM&t=81s) <br>
 
 Modelo de projeto com PoE <br>
 
