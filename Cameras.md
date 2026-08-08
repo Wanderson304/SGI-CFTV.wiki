@@ -14,6 +14,8 @@
 [Lista de cameras IntelBras](https://www.intelbras.com/pt-br/seguranca-eletronica/cameras/cameras-ip) - [[BASE]] <br>
 [Série de cameras IntelBras](https://www.intelbras.com/pt-br/blog/series-de-produtos-para-cftv/) - [[BASE]] <br>
 
+[As 11 Melhores Câmeras Intelbras em 2026](https://soyjapa.com.br/melhor-camera-intelbras/) <br>
+
 
 Classificação de resistência de câmeras:
 
