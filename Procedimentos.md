@@ -2,6 +2,7 @@
 
 [Guia Definitivo do CFTV Volume 1](https://aprendacftv.com/guia-definitivo-do-cftv-v1/?ref=C78142165C) <br>
 
+[Configurações gerais de uma camera Intelbras](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/4956/146353/1164) - [[BASE]] <br>
 [Coleção de criadagem de conectores](https://www.youtube.com/watch?v=GFpf5nuYAk4&list=PLctaUi4S7T1f_VLqg8mA3gNsJoLRw6643) <br>
 [Montagem de camera com balum](https://www.instagram.com/reel/DbsjocMy6LM/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) - [[TOP]] <br>
 [Instalando camera canhão](https://www.instagram.com/reel/DbOa8DByN-k/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) - [[BASE]] <br>
