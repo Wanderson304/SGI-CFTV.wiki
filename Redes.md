@@ -3,6 +3,7 @@
 [Cascateamento/Empilhamento de Switch PoE](https://www.udemy.com/course/cftv-ip-l/learn/lecture/41323268#overview) - [[BASE]] <br>
 [Caucular throughput](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289Njc2NSZpZF90dXJtYT0xNDE0ODYmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz0yJnNlc3Nhbz0yJmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br>
 [Como encontrar uma câmera IP na rede](https://www.youtube.com/watch?v=bhGS0JdylsM) - [[BASE]] <br>
+[Como funciona POE em câmeras IP? POE para CFTV IP - INTELBRAS - HIKVISION](https://www.youtube.com/watch?v=kok-DWC1jSo&t=30s) <br>
 
 **Anotações**
 
