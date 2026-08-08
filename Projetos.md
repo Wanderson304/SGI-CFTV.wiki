@@ -6,6 +6,7 @@
 
 _**Analogico**_
 
+[Como Instalar uma Speed Dome (Instalação Completa)](https://www.youtube.com/watch?v=xDkV77U3vDU) - [[BASE]] <br>
 [Câmeras de Segurança Barato e Instale você mesmo, Acesse via Celular, Tutorial Completo](https://www.youtube.com/watch?v=ykbpMBTfc5M) - [[BASE]] - OK <br>
 [Projeto Instalação de Câmeras CFTV](https://www.youtube.com/watch?v=uW9OJE2KR5E&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx) - [[BASE]] <br>
 [Instalação de sistema de câmeras de segurança, CFTV](https://www.youtube.com/shorts/W7H8vpyXD0o) - [[BASE]] <br>
