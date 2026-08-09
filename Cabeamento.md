@@ -34,6 +34,11 @@
 [Crimpar Connector P4 Borne](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/6b7cb10b-8a3e-4ca2-a093-dd7ec7291c7a/9173a76d-f2bc-46c5-a6eb-f68cc38d6618?club=3e468f81-1845-4331-b989-cc02170c4094) - alimentação da camera [[BASE]] <br>
 [Como Ligar uma Câmera Utilizando Cabo Rede](https://www.youtube.com/watch?v=Jhb9eO_mTSY) - [[BASE]] <br>
 
+**Rack**
+
+[RACK PARA CFTV ANALÓGICO](https://www.youtube.com/watch?v=L1mb-aofm8o) - [[BASE]] <br>
+[Tutorial completo como montar rack para sistema de câmeras](https://www.youtube.com/shorts/2j7xte7RZFc) <br>
+
 **Anotações**
 
 - O cabo mais usado é o RG-59 com alimentado externo - [[VEJA AQUI]](https://esthec.com.br/produto/cabo-coaxial-rg59-67-trip-branco-100mts/) <br>
