@@ -3,6 +3,9 @@
 [CFTV NA FIBRA ÓTICA FUTURO](https://www.youtube.com/watch?v=zKaSqGaw2jo) <br>
 [CFTV COM TRANSMISSÃO VIA FIBRA ÓPTICA](https://www.youtube.com/watch?v=roVaCYmBWYY) <br>
 [Projetos de Fibra Óptica para CFTV](https://www.youtube.com/watch?v=iQqMpPllT58) <br>
+[CFTV com fibra óptica: mais simples que você imagina!](https://www.youtube.com/watch?v=v9dJrm-uzDs) <br>
+[Série FIBRA OTICA NO CFTV](https://www.youtube.com/playlist?list=PLVpBXLFNpn2erPmG5wrsFhpBbe8G0TXfc) <br>
+
 [FIBRA ÓPTICA PARA CFTV EM CONDOMÍNIO - EPON PASSO A PASSO](https://www.youtube.com/watch?v=ZyIwS-1YyQA) <br>
 [Fibra Óptica para CFTV IP | AULA COMPLETA](https://www.youtube.com/watch?v=bM1xRKO1VrM&t=33s) <br>
 [Dica top para CFTVIP via fibra óptica](https://www.youtube.com/shorts/jBnT1ZWLby4) <br>
@@ -17,8 +20,8 @@
 [FIBRA ÓPTICA PARA CFTV 😃 PASSO A PASSO COM CONECTOR DE CAMPO](https://www.youtube.com/watch?v=LbXtWsDPvAY&t=29s) - [[BASE]] <br>
 [Como instalar câmera IP com fibra óptica](https://www.youtube.com/watch?v=wtMmxF4O5iM) <br>
 [Como Instalar uma Câmera IP com Fibra Óptica](https://www.youtube.com/watch?v=3hzK_OwQbSU) <br>
-[]() <br>
-[]() <br>
+[Como instalar câmeras IP com fibra óptica](https://www.youtube.com/watch?v=R6xVujNi4tI) <br>
+[FTV IP VIA FIBRA COM PLACAS METRO](https://www.youtube.com/watch?v=PCJp8HswR04) <br>
 []() <br>
 []() <br>
 []() <br>
