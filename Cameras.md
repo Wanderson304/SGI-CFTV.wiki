@@ -9,6 +9,10 @@
 [Qual é a Melhor Câmera Intelbras? IM6, IM5 ou IM7 | Comparativo Completo](https://www.youtube.com/watch?v=dQUeNIpoMhg) <br>
 [RESISTÊNCIA DE CÂMERAS CFTV](https://www.youtube.com/watch?v=0_9qBqVmuAU&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=7) - Classificação <br>
 
+**Hikvision**
+
+[Como usar um NVR para ativar uma Câmera IP | Hikvision](https://www.youtube.com/watch?v=Y20bn-ptLJA) <br>
+
 **Intelbras**
 
 [Página inicial sobre cameras da IntelBras](https://www.intelbras.com/pt-br/seguranca-eletronica/cameras) - [[BASE]] <br>
