@@ -32,7 +32,7 @@
 [Como configurar DVR Intelbras do básico ao avançado - Vídeo 3](https://www.youtube.com/watch?v=1guon-bm4D0) - [[BASE]] <br>
 [Como configurar DVR Intelbras do básico ao avançado - Vídeo 4](https://www.youtube.com/watch?v=zYQMBQokRnk) - [[BASE]] <br>
 [Como configurar DVR Intelbras do básico ao avançado - Vídeo 5](https://www.youtube.com/watch?v=mhs35QwCNw0) - [[BASE]] <br>
-
+[Como Adicionar uma Câmera IP Hikvision no DVR Intelbras](https://www.youtube.com/watch?v=we1-p0UzsYw) <br>
 
 [Aplicativo para DVR intelbras - parte 1](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f228b2a5-1acb-491a-a131-5790c781e184/4a45c25f-8688-481a-8c0e-40bea9984f0f?club=3e468f81-1845-4331-b989-cc02170c4094) - ISIC LITE <br>
 [Aplicativo para DVR intelbras - parte 2](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f228b2a5-1acb-491a-a131-5790c781e184/0258cf67-7c66-4ead-b12d-7505c606adee?club=3e468f81-1845-4331-b989-cc02170c4094) - ISIC LITE <br>
