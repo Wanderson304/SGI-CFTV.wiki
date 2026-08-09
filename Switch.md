@@ -4,3 +4,11 @@
 [Como liga câmera IP com Swit poe Passivo 12v ou 48v](https://www.youtube.com/watch?v=eF8Pjm0zFZc) <br>
 [Switch POE 12v para câmeras IP](https://www.youtube.com/shorts/aEwkZa6tRCI) <br>
 [Posso Ligar um Switch POE em Outro Switch POE](https://www.youtube.com/watch?v=V1cbz5R3N0o) <br>
+
+**Intelbras**
+
+????
+
+**Hikvision**
+
+[Como instalar câmera IP no Switch e NVR da Hikvision](https://www.youtube.com/watch?v=-0NTTeJU034) <br>
