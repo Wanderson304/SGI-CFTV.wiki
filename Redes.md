@@ -7,7 +7,7 @@
 
 **Anotações**
 
-Servidor NTP para câmeras: a.ntp.br <br>
+Servidor NTP para câmeras: a.ntp.br / Porta 123 / Tempo de atualização 60 segundos <br>
 
 Portas padrões de DRVS <br>
 
