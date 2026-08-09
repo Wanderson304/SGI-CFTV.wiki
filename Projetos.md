@@ -24,6 +24,7 @@ _**IP**_
 [Fibra Óptica para CFTV IP | AULA COMPLETA](https://www.youtube.com/watch?v=bM1xRKO1VrM) - [[BASE]] <br>
 [Como instalar um NVR PoE | MDX LITE](https://www.youtube.com/watch?v=0gx1MHXpjHg) - [[BASE]] <br>
 [Como INSTALAR CFTV CÂMERAS de SEGURANÇA IP](https://www.youtube.com/watch?v=l9qzXnY64ZM&t=81s) <br>
+[Como instalar câmera IP no Switch e NVR da Hikvision](https://www.youtube.com/watch?v=-0NTTeJU034) <br>
 
 Modelo de projeto com PoE <br>
 
