@@ -4,7 +4,8 @@
 [CFTV COM TRANSMISSÃO VIA FIBRA ÓPTICA](https://www.youtube.com/watch?v=roVaCYmBWYY) <br>
 [Projetos de Fibra Óptica para CFTV](https://www.youtube.com/watch?v=iQqMpPllT58) <br>
 [CFTV com fibra óptica: mais simples que você imagina!](https://www.youtube.com/watch?v=v9dJrm-uzDs) <br>
-[Série FIBRA OTICA NO CFTV](https://www.youtube.com/playlist?list=PLVpBXLFNpn2erPmG5wrsFhpBbe8G0TXfc) <br>
+[3 dicas de Fibra Óptica para Câmeras de Segurança IP](https://www.youtube.com/shorts/Z_baB-5rLig) <br>
+[Série FIBRA OTICA NO CFTV](https://www.youtube.com/playlist?list=PLVpBXLFNpn2erPmG5wrsFhpBbe8G0TXfc) - [[BASE]] <br>
 
 [FIBRA ÓPTICA PARA CFTV EM CONDOMÍNIO - EPON PASSO A PASSO](https://www.youtube.com/watch?v=ZyIwS-1YyQA) <br>
 [Fibra Óptica para CFTV IP | AULA COMPLETA](https://www.youtube.com/watch?v=bM1xRKO1VrM&t=33s) <br>
