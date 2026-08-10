@@ -25,12 +25,13 @@
 
 **CAMERA SPEED DOME**
 
+[Configurações gerais Speed Dome - Intelbras - 2026](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/3538/146358/1164) - [[BASE]] <br>
+
 [CAMERA SPEED DOME IP](https://www.youtube.com/watch?v=XMznEEy5EV4&list=PLVpBXLFNpn2ejRZO_2rp-_5-G58XOVFYp) <br>
 [Câmera SPEED DOME IP](https://www.youtube.com/watch?v=26BdAYwX254) <br>
 [VHD 5225 SD IR STARLIGHT | A MELHOR CÂMERA DA INTELBRAS](https://www.youtube.com/watch?v=PzqIOvcR9-A) <br>
 [SPEED DOME COMO INSTALAR | PASSO A PASSO](https://www.youtube.com/watch?v=1aQ4UODKfZA) <br>
 [Como Configurar Câmera mini Speed Dome Wi-Fi Profissional, VIPW 1300 MINI SD](https://www.youtube.com/watch?v=bXzRvX1U4JE) <br>
-[]() <br>
 [Caracteristica de cameras Speed Dome - Intelbras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk1NiZpZF90dXJtYT0xNDYzNTMmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz00JnNlc3Nhbz0xJmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br>
 
 **CAMERA Fisheye*
