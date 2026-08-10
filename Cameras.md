@@ -26,6 +26,7 @@
 **CAMERA SPEED DOME**
 
 [Configurações gerais Speed Dome - Intelbras - 2026](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/3538/146358/1164) - [[BASE]] <br>
+[Configurações avançadas Speed Dome - Intelbras - 2026](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NjUwNSZpZF90dXJtYT0xNDYzNDQmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz0yJnNlc3Nhbz0xJmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br>
 
 [CAMERA SPEED DOME IP](https://www.youtube.com/watch?v=XMznEEy5EV4&list=PLVpBXLFNpn2ejRZO_2rp-_5-G58XOVFYp) <br>
 [Câmera SPEED DOME IP](https://www.youtube.com/watch?v=26BdAYwX254) <br>
