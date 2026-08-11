@@ -36,7 +36,7 @@
 [Como Configurar Câmera mini Speed Dome Wi-Fi Profissional, VIPW 1300 MINI SD](https://www.youtube.com/watch?v=bXzRvX1U4JE) <br>
 [Caracteristica de cameras Speed Dome - Intelbras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk1NiZpZF90dXJtYT0xNDYzNTMmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz00JnNlc3Nhbz0xJmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br>
 
-**CAMERA Fisheye*
+**CAMERA Fisheye**
 
 [Câmera IP fisheye Intelbras](https://www.youtube.com/watch?v=XfdHX80lj2s) <br>
 [CÂMERA FISHEYE DAHUA](https://www.youtube.com/watch?v=g4oWc5VB7Mw) <br>
