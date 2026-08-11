@@ -3,6 +3,7 @@
 [Orientações sobre uso de sistemas Intelbras em projetos de Pequeno Porte](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk0OCZpZF90dXJtYT00OTk2JmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) - Pequeno Porte - [[BASE]] <br>
 [Orientações sobre uso de sistemas Intelbras em projetos de Médio Porte](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk0OCZpZF90dXJtYT00OTk2JmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89MiZrdF9kaWRheGlzPXRvcA) - Médio Porte - [[BASE]] <br>
 [Orientações sobre uso de sistemas Intelbras em projetos de Grande Porte](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk0OCZpZF90dXJtYT00OTk2JmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89MyZrdF9kaWRheGlzPXRvcA) - Grande Porte - [[BASE]] <br>
+[projeto real de Cameras IP - Intelbras]https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NTAxMCZpZF90dXJtYT01MDU4JmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MiZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) <br>
 
 _**Analogico**_
 
