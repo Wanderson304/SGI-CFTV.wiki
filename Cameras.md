@@ -15,6 +15,7 @@
 
 **Intelbras**
 
+[Acessar câmeras pelo computador e Celular](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/4963/5011/1164) - [[BASE]] <br>
 [Página inicial sobre cameras da IntelBras](https://www.intelbras.com/pt-br/seguranca-eletronica/cameras) - [[BASE]] <br>
 [Lista de cameras IntelBras](https://www.intelbras.com/pt-br/seguranca-eletronica/cameras/cameras-ip) - [[BASE]] <br>
 [Série de cameras IntelBras](https://www.intelbras.com/pt-br/blog/series-de-produtos-para-cftv/) - [[BASE]] <br>
