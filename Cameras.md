@@ -23,6 +23,7 @@
 [Criar cerca virtual com alarme e linha de controle](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89MiZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 [Configurar mapa de calor](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJk1vZHVsbz1udWxsJlNlc3Nhbz1udWxsJkN1cnNvUmV2YWxpZGFyPSZrdF9kaWRheGlzPXRvcA==) - [[BASE]] <br>
 [Configurar abandono de objetos](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NCZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
+[Configurar movimentação de objeto](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp? aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NSZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 
 [As 11 Melhores Câmeras Intelbras em 2026](https://soyjapa.com.br/melhor-camera-intelbras/) <br>
 [Configurações gerais de uma camera Intelbras](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/4956/146353/1164) - [[BASE]] <br>
