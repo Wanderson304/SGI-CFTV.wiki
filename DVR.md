@@ -44,6 +44,8 @@
 
 [Aplicativo para DVR intelbras - parte 1](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f228b2a5-1acb-491a-a131-5790c781e184/4a45c25f-8688-481a-8c0e-40bea9984f0f?club=3e468f81-1845-4331-b989-cc02170c4094) - ISIC LITE <br>
 [Aplicativo para DVR intelbras - parte 2](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f228b2a5-1acb-491a-a131-5790c781e184/0258cf67-7c66-4ead-b12d-7505c606adee?club=3e468f81-1845-4331-b989-cc02170c4094) - ISIC LITE <br>
+[Aplicativo para DVR intelbras - parte 3](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MyZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) - ISIC LITE - [[BASE]] <br>
+
 [Aplicativo para DVR intelbras - parte 3](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f228b2a5-1acb-491a-a131-5790c781e184/9f366d4c-a96e-4618-8370-d80c0bf372a4?club=3e468f81-1845-4331-b989-cc02170c4094) - SIM NEXT <br>
 [Aplicativo para DVR intelbras - parte 4](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f228b2a5-1acb-491a-a131-5790c781e184/9336f0a0-3fee-47b1-9eec-e83d1a397e37?club=3e468f81-1845-4331-b989-cc02170c4094) - SIM NEXT <br>
 
