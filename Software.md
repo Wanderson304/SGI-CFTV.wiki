@@ -34,4 +34,9 @@
 
 **Intelbras Defense IA**
 
-[????]() <br>
+[Conheça o Intelbras Defense IA Lite](https://www.youtube.com/watch?v=z_3mVMZNAMc) <br>
+[Software Defense IA](https://www.youtube.com/watch?v=ms7QvFBwYeA&list=PLnfk0ExG3X18KCD_cMpxQuQwMRvnmDHox) <br>
+
+[Software de monitoramento Defense IA 3.0: Criar e salvar mosaicos de visualização – i2511](https://www.youtube.com/watch?v=u-gQtGL56pY&list=PLds5na9TX3-JJl4faI_q-zgu4uJwFPasO) <br>
+[Software Defense IA Lite – Visualizações públicas e privadas – i2604]() <br>
+[Conheça o Intelbras Defense I.A. 3.3](https://www.youtube.com/watch?v=SDFq_8v9Rto) <br>
