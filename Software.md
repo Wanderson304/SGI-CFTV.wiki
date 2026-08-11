@@ -32,3 +32,6 @@
 [Webinar D-Guard](https://www.youtube.com/watch?v=SVJ1lh3zFG8) <br>
 [Adicionando Dispositivos IP](https://www.youtube.com/watch?v=gY48v0orWe8&list=PLbikvpsRzmoQD0-UEKx-auTHp3IqXxVDK) <br>
 
+**Intelbras Defense IA**
+
+[????]() <br>
