@@ -45,6 +45,12 @@
 [Como Adicionar uma Câmera IP Hikvision no DVR Intelbras](https://www.youtube.com/watch?v=we1-p0UzsYw) <br>
 [Configuração avançada de sistemas CFTV Intelbras - Aplicativos para celular e computador](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/4963/5011/1164) - [[BASE]]<br>
 
+[Configurar mapa de calor](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJk1vZHVsbz1udWxsJlNlc3Nhbz1udWxsJkN1cnNvUmV2YWxpZGFyPSZrdF9kaWRheGlzPXRvcA==) - [[BASE]] <br>
+[Configurar abandono de objetos](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NCZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
+[Configurar movimentação de objeto](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp? aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NSZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
+[Configurar Detecção de face](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NiZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
+[Configurar inteligência Perimetral](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NyZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
+
 [Aplicativo para DVR intelbras para celular - parte 1](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f228b2a5-1acb-491a-a131-5790c781e184/4a45c25f-8688-481a-8c0e-40bea9984f0f?club=3e468f81-1845-4331-b989-cc02170c4094) - ISIC LITE <br>
 [Aplicativo para DVR intelbras para celular - parte 2](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/f228b2a5-1acb-491a-a131-5790c781e184/0258cf67-7c66-4ead-b12d-7505c606adee?club=3e468f81-1845-4331-b989-cc02170c4094) - ISIC LITE <br>
 [Aplicativo para DVR intelbras para celular - parte 3](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MyZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) - ISIC LITE - [[BASE]] <br>
