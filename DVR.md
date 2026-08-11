@@ -27,6 +27,7 @@
 [Configurações gerais de um NVR/DVR Intelbras](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/4956/146353/1164) - MÓDULO 2 - [[BASE]] <br>
 [Adicionar câmera no DVR/NVR](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk1NiZpZF90dXJtYT0xNDYzNTMmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz0zJnNlc3Nhbz00Jmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br>
 [Tutoriais | DVR e NVR](https://www.youtube.com/playlist?list=PLds5na9TX3-K-whUy1WZM6WhA_PfgkUh9) - [[BASE~]] 
+[Serviços avançados de rede de cameras e DVRS](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MiZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 
 [DVRs INTELBRAS SÉRIE 1000 | 3000 | 5000 Codec H.265, LGPD, Wi-fi, Automação e Analíticos](https://www.youtube.com/watch?v=3ifmNpS8b_s) - [[BASE]] <br>
 [Configurações iniciais](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/2dd67c3a-bfb0-4f2e-91e2-4fd4b7482c90/e0c866d6-1002-40a7-9d01-faa385c0d946?club=3e468f81-1845-4331-b989-cc02170c4094) <br>
