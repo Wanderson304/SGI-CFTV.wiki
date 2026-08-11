@@ -27,6 +27,9 @@ _**IP**_
 [Como instalar câmera IP no Switch e NVR da Hikvision](https://www.youtube.com/watch?v=-0NTTeJU034) <br>
 [Como instalar câmera IP da Intelbras | Passo a Passo](https://www.youtube.com/watch?v=_LnPyLmg9NE&t=23s) <br>
 
+[Como configurar rádios em projetos de CFTV para elevadores](https://www.youtube.com/watch?v=sDwRnDZ88ZM) <br>
+[COMO INSTALAR CÂMERA NO ELEVADOR SEM FIO USANDO RÁDIO APC 5A-15 INTELBRAS](https://www.youtube.com/watch?v=2ECJdq_Jeu0) <br>
+
 Modelo de projeto com PoE <br>
 
 <img width="442" height="543" alt="image" src="https://github.com/user-attachments/assets/405492e3-35a6-4312-9e55-76d855c77127" />
