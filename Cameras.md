@@ -20,7 +20,7 @@
 [Lista de cameras IntelBras](https://www.intelbras.com/pt-br/seguranca-eletronica/cameras/cameras-ip) - [[BASE]] <br>
 [Série de cameras IntelBras](https://www.intelbras.com/pt-br/blog/series-de-produtos-para-cftv/) - [[BASE]] <br>
 [Adicionar cameras no SIMNEXT](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MyZzZXNzYW89MyZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
-[Criar cerca virtual e linha de controle](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89MiZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
+[Criar cerca virtual com alarme e linha de controle](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89MiZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 
 [As 11 Melhores Câmeras Intelbras em 2026](https://soyjapa.com.br/melhor-camera-intelbras/) <br>
 [Configurações gerais de uma camera Intelbras](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/4956/146353/1164) - [[BASE]] <br>
