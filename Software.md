@@ -10,6 +10,7 @@
 
 **NTELBRAS**
 
+[Como Inicializar um DVR/NVR Intelbras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk1NiZpZF90dXJtYT0xNDYzNTMmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz0zJnNlc3Nhbz0xJmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br> 
 [Curso IP Utlity](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/6766/141515/1164) - [[BASE]] <br>
 
 **Hikvision**
