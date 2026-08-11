@@ -5,6 +5,8 @@
 
 **Intelbras**
 
+[Acessar câmeras pelo computador e Celular](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/4963/5011/1164) - [[BASE]] <br>
+
 [Acesso Remoto DVR INTELBRAS para ver as CÂMERAS INTELBRAS pelo CELULAR](https://www.youtube.com/watch?v=910AogTuCZQ) - [[BASE]] <br>
 [Acesso Remoto do DVR Intelbras pelo Computado](https://www.youtube.com/watch?v=hOJYcsCe0-o) - [[BASE]] <br>
 [Como Acessar Seu DVR Intelbras pelo PC com o Software SIM Play [Passo a Passo]](https://www.youtube.com/watch?v=oELX2tO2_AM) <br>
