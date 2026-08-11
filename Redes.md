@@ -4,7 +4,7 @@
 [Caucular throughput](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289Njc2NSZpZF90dXJtYT0xNDE0ODYmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz0yJnNlc3Nhbz0yJmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br>
 [Como encontrar uma câmera IP na rede](https://www.youtube.com/watch?v=bhGS0JdylsM) - [[BASE]] <br>
 [Como funciona POE em câmeras IP? POE para CFTV IP - INTELBRAS - HIKVISION](https://www.youtube.com/watch?v=kok-DWC1jSo&t=30s) - [[BASE]] <br>
-[Serviços avançados de rede do DVRS/NVR](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MiZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
+[Serviços avançados de rede do DVRS/NVR e Cameras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MiZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 
 **Anotações**
 
