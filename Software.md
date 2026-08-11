@@ -43,4 +43,4 @@
 [Conheça o Intelbras Defense I.A. 3.3](https://www.youtube.com/watch?v=SDFq_8v9Rto) <br>
 
 [Formação Defense IA Lite](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby90cmlsaGFzX3ZpZXcuYXNwJlRyaWxoYUlEPTEyMzAma3RfZGlkYXhpcz10b3A=) <br>
-[Técnico Defense IA](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby90cmlsaGFzX3ZpZXcuYXNwJlRyaWxoYUlEPTEyMTAma3RfZGlkYXhpcz10b3A=) <br>
+[Formação Técnico Defense IA](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby90cmlsaGFzX3ZpZXcuYXNwJlRyaWxoYUlEPTEyMTAma3RfZGlkYXhpcz10b3A=) <br>
