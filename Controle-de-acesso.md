@@ -4,11 +4,22 @@
 
 **Control ID**
 
+[[Obs:]] Foco no iDFace
+
 [Documentação](https://www.controlid.com.br/docs/idface-pt/primeiros-passos/) <br>
+
+[Webinar Controle de Acesso com Reconhecimento Facial](https://www.youtube.com/watch?v=FgiG_DiOCh8) <br>
+[Unboxing - iDFace Ponto](https://www.youtube.com/watch?v=oKupa3byeaU&list=PLDr2iFNgzDL_OoQqkal9kscDIlDqGbI-W) <br>
+[Unboxing do Controlador de Acesso iDFlex da Control iD](https://www.youtube.com/watch?v=viMNLaqjQUE&list=PLDr2iFNgzDL-zHGzRjUnSEHpbEjbJdjjd) <br>
+[Configurando IDFace no software de controle de acesso](https://www.youtube.com/watch?v=kQJuNfGZnng) <br>
 
 [Treinamento Linha de Acesso Control iD](https://www.youtube.com/watch?v=Ej9c8Bz4KQs) <BR>
 [Como instalar o iDFace da ControliD com Reconhecimento Facial- Digimatec](https://www.youtube.com/watch?v=4sqr3itz8uU) <br>
 [COMO INSTALAR um controle de acesso](https://www.youtube.com/playlist?list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG) <br>
+
+[Curso ID FACE MAX](https://academy.advancismax.com.br/pagina-de-cursos/configuracao-completa-do-id-face-max/54683/?curriculum_open=yes) <br>
+[Formação Completa Spy Desktop: Do Zero ao Avançado](https://academy.advancismax.com.br/pagina-de-cursos/formacao-completa-spy-desktop-do-zero-ao-avancado/) <br>
+[Curso conserto do Face ID 4.0]() <br>
 
 **Intelbras**
 
