@@ -19,6 +19,10 @@
 [Ativar protocolo ONVIF](https://www.udemy.com/course/cftv-ip-l/learn/lecture/57234671#overview) - [[BASE]] <br>
 [Como configurar Câmera IP Hikvision no NVR Intelbras](https://www.youtube.com/watch?v=CsJOjxpwYa0) - [[BASE]] <br>
 
+**Axis**
+
+Obs: É uma marca de cameras
+
 **Digifort**
 
 [Digifort para iniciante](https://www.youtube.com/watch?v=vobhtbd0qhw&list=PLIY6wqEylLKbeCBlttnxB984od5-rZBWQ) <br>
