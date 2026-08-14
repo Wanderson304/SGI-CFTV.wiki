@@ -78,7 +78,7 @@
 Painel DVR <br>
 [FONTE](https://cftvlucrativo.lovable.app/aula/l5) <br>
 
-<img width="671" height="331" alt="image" src="https://github.com/user-attachments/assets/d87fcd8c-f2b6-4020-8c92-e7f66f885fd6" />
+<img width="671" height="331" alt="image" src="https://github.com/user-attachments/assets/d87fcd8c-f2b6-4020-8c92-e7f66f885fd6" /> <br>
 
 Painel NVR <br>
 [FONTE](https://cftvlucrativo.lovable.app/aula/l5) <br>
