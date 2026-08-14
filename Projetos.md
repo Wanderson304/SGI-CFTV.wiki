@@ -7,7 +7,7 @@
 
 _**Analogico**_
 
-[Como instalar câmera de segurança passo a passo](https://www.youtube.com/watch?v=m7tI6-fWc2s) <br>
+[Como instalar câmera de segurança passo a passo](https://www.youtube.com/watch?v=m7tI6-fWc2s) - [[BASE]] <br>
 [Como Instalar uma Speed Dome (Instalação Completa)](https://www.youtube.com/watch?v=xDkV77U3vDU) - [[BASE]] <br>
 [Câmeras de Segurança Barato e Instale você mesmo, Acesse via Celular, Tutorial Completo](https://www.youtube.com/watch?v=ykbpMBTfc5M) - [[BASE]] - OK <br>
 [Projeto Instalação de Câmeras CFTV](https://www.youtube.com/watch?v=uW9OJE2KR5E&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx) - [[BASE]] <br>
