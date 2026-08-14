@@ -9,13 +9,6 @@
 [Gravação por Movimento no DVR Intelbras - Veja o Passo a Passo](https://www.youtube.com/watch?v=jJUCLFyYdQs) <br>
 [Diferença entre DVR e NVR](https://www.youtube.com/watch?v=R2gYwSIgI6s) - [[BASE]] <br>
 
-**HIKVISION**
-
-[Cursos hikvision](https://elearning.hikvision.com/br/) - [[BASE]] <br>
-
-[Como ADICIONAR Câmera IP INTELBRAS em DVR HIKVISION (Passo a Passo 2026)](https://www.youtube.com/watch?v=uXPqBvddDEY) <br>
-[Como usar um NVR para ativar uma Câmera IP | Hikvision](https://www.youtube.com/watch?v=Y20bn-ptLJA) <br>
-
 **CONFIGURAÇÕES DVR GENERICOS**
 
 [Configurações inicias de um DVR - I](https://www.youtube.com/watch?v=7wswl38cIBg&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=20) - Iniciais <br>
