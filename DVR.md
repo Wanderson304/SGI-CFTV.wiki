@@ -74,3 +74,14 @@
 **TROBLESHOOTING**
 
 [DVR NÃO ESTA GRAVANDO E NÃO RECONHECE O HD](https://www.youtube.com/watch?v=W4MJN5obhLk) <br>
+
+Painel DVR <br>
+[FONTE](https://cftvlucrativo.lovable.app/aula/l5) <br>
+
+<img width="671" height="331" alt="image" src="https://github.com/user-attachments/assets/d87fcd8c-f2b6-4020-8c92-e7f66f885fd6" />
+
+Painel NVR <br>
+[FONTE](https://cftvlucrativo.lovable.app/aula/l5) <br>
+
+<img width="657" height="345" alt="image" src="https://github.com/user-attachments/assets/6f1edb7b-cdfa-4e7c-a6f2-f2c4f88cf3c0" />
+
