@@ -39,8 +39,7 @@
 [Configuração avançada de sistemas CFTV Intelbras - Aplicativos para celular e computador](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/4963/5011/1164) - [[BASE]]<br>
 
 [Configurar mapa de calor](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJk1vZHVsbz1udWxsJlNlc3Nhbz1udWxsJkN1cnNvUmV2YWxpZGFyPSZrdF9kaWRheGlzPXRvcA==) - [[BASE]] <br>
-[Configurar abandono de objetos](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NCZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
-[Configurar movimentação de objeto](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp? aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NSZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
+[Configurar abandono de objetos e movimentação de objeto](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NCZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 [Configurar Detecção de face](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NiZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 [Configurar inteligência Perimetral](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NyZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 [Configurar alerta por audio](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89OCZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
