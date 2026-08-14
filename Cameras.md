@@ -9,6 +9,12 @@
 [Qual é a Melhor Câmera Intelbras? IM6, IM5 ou IM7 | Comparativo Completo](https://www.youtube.com/watch?v=dQUeNIpoMhg) <br>
 [RESISTÊNCIA DE CÂMERAS CFTV](https://www.youtube.com/watch?v=0_9qBqVmuAU&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=7) - Classificação <br>
 
+**Lentes de cameras**
+
+[Lente de Cameras](https://cftvlucrativo.lovable.app/aula/l4) <br>
+[Tipos de lente para CFTV (varifocal)](https://www.youtube.com/watch?v=Z_Y1mNHh2GY) <br>
+[CFTV - Distância Focal das câmeras de 2.8mm ou 3.6mm, muda ou não?](https://www.youtube.com/watch?v=Y2uJ9LdiPpA) <br>
+
 **Intelbras**
 
 [Acessar câmeras pelo computador e Celular](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/4963/5011/1164) - [[BASE]] <br>
