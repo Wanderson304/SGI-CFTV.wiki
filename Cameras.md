@@ -27,6 +27,7 @@
 [Configurar qualidade de imagens de cameras Intelbras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk1NiZpZF90dXJtYT0xNDYzNTMmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz0yJnNlc3Nhbz01Jmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br>
 [Serviços avançados de rede do DVRS/NVR e Cameras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MiZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 [Configurar DDNS em câmeras intelbras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MiZzZXNzYW89MyZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
+[Como Adicionar uma Câmera IP Hikvision no DVR Intelbras](https://www.youtube.com/watch?v=we1-p0UzsYw&t=87s) <br>
 
 **CAMERA SPEED DOME**
 
