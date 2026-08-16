@@ -29,8 +29,11 @@
 [Conectar cameras via cabo RJ-45 - Digital](https://www.youtube.com/watch?v=HB_n_M0o1rA&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=9) <br>
 [Criar conector com cabo UTP Cat-5](https://www.youtube.com/watch?v=6z39vBoI6bQ&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=17) - [[BASE]] <br>
 [Conectar câmeras via cabo Coxial / conector P4](https://www.youtube.com/watch?v=HB_n_M0o1rA&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=9) - [[BASE]] <br>
+
 [Crimpar conector BNC](https://www.youtube.com/watch?v=1UdA8iRF7Hc&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=6) - [[base]] <br>
 [Crimpar conector BNC II](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/6b7cb10b-8a3e-4ca2-a093-dd7ec7291c7a/4ebd71ef-02ac-4d14-b3db-dc5d291d6bf8?club=3e468f81-1845-4331-b989-cc02170c4094) - [[base]] <br>
+[Crimpar conector BNC III](https://www.youtube.com/watch?v=C-TERnXsj7s) - [[base]] <br>
+
 [Crimpar Connector BNC Borne](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/6b7cb10b-8a3e-4ca2-a093-dd7ec7291c7a/a9061aba-d455-4219-bd61-aa8e30b77dd8?club=3e468f81-1845-4331-b989-cc02170c4094) - Audeo e video- [[BASE]] <br>
 [Crimpar Connector P4 Borne](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/6b7cb10b-8a3e-4ca2-a093-dd7ec7291c7a/9173a76d-f2bc-46c5-a6eb-f68cc38d6618?club=3e468f81-1845-4331-b989-cc02170c4094) - alimentação da camera [[BASE]] <br>
 [Como Ligar uma Câmera Utilizando Cabo Rede](https://www.youtube.com/watch?v=Jhb9eO_mTSY) - [[BASE]] <br>
