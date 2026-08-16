@@ -9,6 +9,7 @@
 [instalação de câmera de segurança - WI-FI](https://www.youtube.com/shorts/wzkHzYk-JXM) - [[BASE]] <br>
 [Instalando câmeras de vigilância e conectando-as a um DVR](https://www.youtube.com/watch?v=HVemyvww2y8) - Modelo canhão, cabo coxial - [[BASE]] <br>
 [Como encontrar uma câmera IP na rede](https://www.youtube.com/watch?v=bhGS0JdylsM) - [[BASE]] <br>
+[Instalar Camera deteto no bastão](https://www.instagram.com/reel/DZFZ0EICCOm/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==) <br>
 
 [Instalar câmera canhão - Intelbras - Parte 1](https://www.youtube.com/watch?v=HVemyvww2y8&t=163s) - [[BASE]] <br>
 [Instalar câmera canhão - Intelbras - Parte 2](https://www.youtube.com/watch?v=sfdmPiBtQag) - [[BASE]] <br>
