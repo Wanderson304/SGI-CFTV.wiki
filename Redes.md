@@ -6,6 +6,7 @@
 [Como encontrar uma câmera IP na rede](https://www.youtube.com/watch?v=bhGS0JdylsM) - [[BASE]] <br>
 [Como funciona POE em câmeras IP? POE para CFTV IP - INTELBRAS - HIKVISION](https://www.youtube.com/watch?v=kok-DWC1jSo&t=30s) - [[BASE]] <br>
 [Serviços avançados de rede do DVRS/NVR e Cameras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MiZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
+[Tudo sobre Redes Wi-Fi para empresas (Treinamento completo)](https://cftvlucrativo.lovable.app/aula/l13) - [[BASE]] <br>
 
 **Anotações**
 
