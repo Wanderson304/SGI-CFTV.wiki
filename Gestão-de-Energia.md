@@ -5,7 +5,7 @@
 [Como escolher fonte para Câmeras de Segurança?!](https://www.youtube.com/shorts/BaEw2H-2LRc) - [[BASE]] <br>
 [TIPOS DE FONTES PARA CÂMERAS DE CFTV](https://www.youtube.com/watch?v=D5dRu6e9AAI) <br>
 [Diferença entre tipos de fontes](https://www.youtube.com/watch?v=3LVsjJUqx94) - [[BASE]] <br>
-[Porntecia de Swtches PoE](https://cftvlucrativo.lovable.app/aula/l8) <br>
+[Porntecia de Swtches PoE](https://cftvlucrativo.lovable.app/aula/l8) - [[BASE]] <br>
 
 **Outros**
 
