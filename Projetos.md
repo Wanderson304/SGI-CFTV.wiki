@@ -7,7 +7,7 @@
 
 _**Analogico**_
 
-[Passo a Passo de como Instalar câmeras Intelbras, DVR, HD, Conectores, Cabo, Fonte e monitor](https://www.youtube.com/watch?v=nR7LACGTY5E&list=PLxqs81YKs4HICYvQU5U2b2suwzBdhkGXh) - [[BASE]] <br>
+[Passo a Passo de como Instalar câmeras Intelbras, DVR, HD, Conectores, Cabo, Fonte e monitor](https://www.youtube.com/watch?v=nR7LACGTY5E&list=PLxqs81YKs4HICYvQU5U2b2suwzBdhkGXh) - [[BASE]] - OK <br>
 [Como instalar câmera de segurança passo a passo](https://www.youtube.com/watch?v=m7tI6-fWc2s) - [[BASE]] - OK <br>
 [Como Instalar uma Speed Dome (Instalação Completa) - Uso de cabo RJ-45 e balum](https://www.youtube.com/watch?v=xDkV77U3vDU) - [[BASE]] - OK <br>
 [Câmeras de Segurança Barato e Instale você mesmo, Acesse via Celular, Tutorial Completo](https://www.youtube.com/watch?v=ykbpMBTfc5M) - [[BASE]] - OK <br>
