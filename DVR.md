@@ -18,6 +18,7 @@
 
 **CONFIGURAÇÕES DVR INTELBRAS**
 
+[Configurações iniciais e configurações do HD](https://www.youtube.com/watch?v=nR7LACGTY5E&list=PLxqs81YKs4HICYvQU5U2b2suwzBdhkGXh) - [[BASE]] - OK <br>
 [Como Inicializar um DVR/NVR Intelbras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk1NiZpZF90dXJtYT0xNDYzNTMmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz0zJnNlc3Nhbz0xJmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br> 
 [Configurações gerais de um NVR/DVR Intelbras](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/4956/146353/1164) - MÓDULO 2 - [[BASE]] <br>
 [Adicionar câmera no DVR/NVR](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk1NiZpZF90dXJtYT0xNDYzNTMmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz0zJnNlc3Nhbz00Jmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br>
