@@ -33,6 +33,10 @@
 [Configurar DDNS em câmeras intelbras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MiZzZXNzYW89MyZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 [Como Adicionar uma Câmera IP Hikvision no DVR Intelbras](https://www.youtube.com/watch?v=we1-p0UzsYw&t=87s) <br>
 
+**Camera Badit/Canhão**
+
+[Câmera Intelbras de 8 MB VIP 7180 B - 4 lentes Panorâmica](https://cftvlucrativo.lovable.app/aula/l23) <br>
+
 **CAMERA SPEED DOME**
 
 [Configurações gerais Speed Dome - Intelbras - 2026](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/3538/146358/1164) - [[BASE]] <br>
