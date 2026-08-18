@@ -24,3 +24,4 @@
 [Como Instalar uma Câmera IP com Fibra Óptica](https://www.youtube.com/watch?v=3hzK_OwQbSU) <br>
 [Como instalar câmeras IP com fibra óptica](https://www.youtube.com/watch?v=R6xVujNi4tI) <br>
 [FTV IP VIA FIBRA COM PLACAS METRO](https://www.youtube.com/watch?v=PCJp8HswR04) <br>
+[Instalação de Câmera IP com Fibra Óptica](https://www.youtube.com/watch?v=H7UrkRN81Ug) - [[BASE]] <br>
