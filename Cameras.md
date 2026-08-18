@@ -45,6 +45,7 @@
 [SPEED DOME COMO INSTALAR | PASSO A PASSO](https://www.youtube.com/watch?v=1aQ4UODKfZA) <br>
 [Como Configurar Câmera mini Speed Dome Wi-Fi Profissional, VIPW 1300 MINI SD](https://www.youtube.com/watch?v=bXzRvX1U4JE) <br>
 [Caracteristica de cameras Speed Dome - Intelbras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk1NiZpZF90dXJtYT0xNDYzNTMmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz00JnNlc3Nhbz0xJmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br>
+[Câmera Speed Dome Intelbras VIP 7245 SD 45X zoom, IR 250 metros](https://cftvlucrativo.lovable.app/aula/l20) <br>
 
 **CAMERA Fisheye**
 
