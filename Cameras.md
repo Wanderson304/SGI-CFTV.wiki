@@ -52,6 +52,10 @@
 [CÂMERA FISHEYE DAHUA](https://www.youtube.com/watch?v=g4oWc5VB7Mw) <br>
 [fisheye Intelbras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk1NiZpZF90dXJtYT0xNDYzNTMmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz01JnNlc3Nhbz0xJmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br>
 
+**MIBO**
+
+[Integração das câmeras MIBO iC3 e iC5 da Intelbras com Dvr e Nvr Intelbras](https://cftvlucrativo.lovable.app/aula/l18) - [[BASE]] <br>
+
 **Outros**
 
 [Desvinculando câmera Mibo Intelbras de outra conta](https://cftvlucrativo.lovable.app/aula/l16) <br>
