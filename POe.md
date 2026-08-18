@@ -4,6 +4,16 @@
 [Switch PoE e NVD PoE para CFTV IP](https://www.youtube.com/watch?v=8P-yhMrBoTc) <br>
 [DIFERENÇAS ENTRE FONTE POE 48V PASSIVO e Swite POE 48V ATIVO](https://www.youtube.com/watch?v=Etf6IsLc0ZM) <br>
 
+**Injetores/Compra**
+
+[Como funciona um Injetor POE - Veja os Tipos Injetores POE os seus Padrões](https://www.youtube.com/watch?v=MdrimEi4xqo) - [[BASE]] <br>
+[Injetor adaptador POE passivo para câmeras IP - DWS](https://www.youtube.com/watch?v=scwdALlyJJc) - [[BASE]] <br>
+[Kit POE para ligar qualquer roteador comum apenas com cabo de rede](https://www.youtube.com/watch?v=w6sfdK6hpic) - [[BASE]] <br>
+[DIFERENÇAS ENTRE FONTE POE 48V PASSIVO e Swite POE 48V ATIVO](https://www.youtube.com/watch?v=Etf6IsLc0ZM&t=59s) <br>
+[Injetor POE passivo: Alimente a câmera com cabo de rede](https://www.youtube.com/watch?v=mApw-wqSoSo) <br>
+[Instalação de Câmera IP com Injetor POE](https://www.youtube.com/watch?v=vOayzgfarNI) <br>
+[]() <br>
+
 **Injetores/Adaptador**
 
 [Injetor Poe Tl-poe160s, Injetor Tp-link, Injetor Tl-poe160s](https://www.infonetwork.com.br/injetor-poe-tl-poe160s-injetor-tp-link-injetor-tl-poe160s-p3968?gad_source=1&gad_campaignid=2051768792&gbraid=0AAAAADQT8nCWoM7ow90a9IVjc3fgu76TG&gclid=CjwKCAjwhZDUBhBGEiwAbi5bjlGco1Eu7V_wzl2rkcQNBLnytZVR6oav4nOL8KwvJd7JkacqH2AaaRoC4IwQAvD_BwE) <br>
