@@ -35,7 +35,7 @@
 
 **Camera Badit/Canhão**
 
-[Câmera Intelbras de 8 MB VIP 7180 B - 4 lentes Panorâmica](https://cftvlucrativo.lovable.app/aula/l23) <br>
+[Câmera Intelbras de 8 MB VIP 7180 B - 4 lentes Panorâmica](https://cftvlucrativo.lovable.app/aula/l23) - [[BASE]] <br>
 
 **CAMERA SPEED DOME**
 
