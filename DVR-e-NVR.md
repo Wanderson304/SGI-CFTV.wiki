@@ -42,6 +42,7 @@
 
 [Configurar mapa de calor](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJk1vZHVsbz1udWxsJlNlc3Nhbz1udWxsJkN1cnNvUmV2YWxpZGFyPSZrdF9kaWRheGlzPXRvcA==) - [[BASE]] <br>
 [Configurar abandono de objetos e movimentação de objeto](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NCZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
+[Configurar o Dvr Multi HD Intelbras - Retirada e abandono de objeto](https://cftvlucrativo.lovable.app/aula/l15) <br>
 [Configurar Detecção de face](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NiZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 [Configurar inteligência Perimetral](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NyZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 [Configurar alerta por audio](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89OCZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
