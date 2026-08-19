@@ -15,6 +15,7 @@
 [Unboxing - iDFace Ponto](https://www.youtube.com/watch?v=oKupa3byeaU&list=PLDr2iFNgzDL_OoQqkal9kscDIlDqGbI-W) <br>
 [Como instalar o iDFace da ControliD simples e fácil](https://www.youtube.com/watch?v=Em9HBAIkJJo) <br>
 
+[ControlId IDFace vs Hikvision K1T341am](https://www.youtube.com/watch?v=jyAuXNMtfco) <br>
 [Unboxing do Controlador de Acesso iDFlex da Control iD](https://www.youtube.com/watch?v=viMNLaqjQUE&list=PLDr2iFNgzDL-zHGzRjUnSEHpbEjbJdjjd) <br>
 [Configurando IDFace no software de controle de acesso](https://www.youtube.com/watch?v=kQJuNfGZnng) <br>
 
