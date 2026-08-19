@@ -31,6 +31,7 @@ Obs: É uma marca de cameras
 [Treinamento Cliente de Monitoramento - 2024](https://www.youtube.com/watch?v=yr9hLgkwMio) <br>
 [Discos e Servidores](https://www.youtube.com/watch?v=TeD2OA1RgJY&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=18) <br>
 [Reconhecimento Facial em tempos de Pandemia](https://www.youtube.com/watch?v=QxcRZMUOfso&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=20) <br>
+[Digifort Cloud - Como aplicar em projetos de VMS](https://www.youtube.com/watch?v=BEbXK95V2vE) <br>
 
 **D-Guard**
 
