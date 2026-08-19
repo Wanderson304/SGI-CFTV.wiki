@@ -36,6 +36,7 @@ _**IP**_
 [COMO INSTALAR CÂMERA NO ELEVADOR SEM FIO USANDO RÁDIO APC 5A-15 INTELBRAS](https://www.youtube.com/watch?v=2ECJdq_Jeu0) <br>
 
 [Instalação de câmeras com cabo de rede a longa distancia video 1](https://www.youtube.com/watch?v=8FiZ5HSvaD8) - [[BASE]] <br>
+[Instalação de câmeras com cabo de rede a longa distancia video 2](https://www.youtube.com/watch?v=AiVv1e5Pim4) - [[BASE]] <br>
 
 Modelo de projeto com PoE <br>
 
