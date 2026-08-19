@@ -7,6 +7,7 @@
 [[Obs:]] Foco no iDFace
 
 [Documentação](https://www.controlid.com.br/docs/idface-pt/primeiros-passos/) <br>
+[Drivers e Download](https://www.controlid.com.br/contato-suporte/) <br>
 
 [Webinar iDFace - Controle de acesso com reconhecimento facial](https://www.youtube.com/watch?v=rDrRrwLbykY) <br>
 [Webinar Controle de Acesso com Reconhecimento Facial](https://www.youtube.com/watch?v=FgiG_DiOCh8) <br>
