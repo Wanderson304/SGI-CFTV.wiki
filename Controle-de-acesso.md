@@ -8,8 +8,10 @@
 
 [Documentação](https://www.controlid.com.br/docs/idface-pt/primeiros-passos/) <br>
 
+[Webinar iDFace - Controle de acesso com reconhecimento facial](https://www.youtube.com/watch?v=rDrRrwLbykY) <br>
 [Webinar Controle de Acesso com Reconhecimento Facial](https://www.youtube.com/watch?v=FgiG_DiOCh8) <br>
 [Unboxing - iDFace Ponto](https://www.youtube.com/watch?v=oKupa3byeaU&list=PLDr2iFNgzDL_OoQqkal9kscDIlDqGbI-W) <br>
+
 [Unboxing do Controlador de Acesso iDFlex da Control iD](https://www.youtube.com/watch?v=viMNLaqjQUE&list=PLDr2iFNgzDL-zHGzRjUnSEHpbEjbJdjjd) <br>
 [Configurando IDFace no software de controle de acesso](https://www.youtube.com/watch?v=kQJuNfGZnng) <br>
 
