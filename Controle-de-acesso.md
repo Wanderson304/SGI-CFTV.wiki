@@ -12,6 +12,7 @@
 [Webinar iDFace - Controle de acesso com reconhecimento facial](https://www.youtube.com/watch?v=rDrRrwLbykY) <br>
 [Webinar Controle de Acesso com Reconhecimento Facial](https://www.youtube.com/watch?v=FgiG_DiOCh8) <br>
 [Unboxing - iDFace Ponto](https://www.youtube.com/watch?v=oKupa3byeaU&list=PLDr2iFNgzDL_OoQqkal9kscDIlDqGbI-W) <br>
+[Como instalar o iDFace da ControliD simples e fácil](https://www.youtube.com/watch?v=Em9HBAIkJJo) <br>
 
 [Unboxing do Controlador de Acesso iDFlex da Control iD](https://www.youtube.com/watch?v=viMNLaqjQUE&list=PLDr2iFNgzDL-zHGzRjUnSEHpbEjbJdjjd) <br>
 [Configurando IDFace no software de controle de acesso](https://www.youtube.com/watch?v=kQJuNfGZnng) <br>
@@ -22,6 +23,9 @@
 
 [Curso ID FACE MAX](https://academy.advancismax.com.br/pagina-de-cursos/configuracao-completa-do-id-face-max/54683/?curriculum_open=yes) <br>
 [Formação Completa Spy Desktop: Do Zero ao Avançado](https://academy.advancismax.com.br/pagina-de-cursos/formacao-completa-spy-desktop-do-zero-ao-avancado/) <br>
+
+[Configurando o Relógio de Ponto Controlid Idclass na Rede Ponto Biométrico](https://www.youtube.com/watch?v=LWKflY9WTm8) <br>
+[Unboxing do Relógio Eletrônico de Ponto iDClass](https://www.youtube.com/watch?v=6vUdQ5y0u-g&list=PLDr2iFNgzDL-jWnG46-MxdVq8ydtUVjew) <br>
 
 **Intelbras**
 
