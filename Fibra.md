@@ -1,5 +1,6 @@
 **Fibra**
 
+[CFTV IP VIA FIBRA ÓTICA TENDÊNCIA PARA 2023](https://www.youtube.com/watch?v=NaZZovATQWI) - [[BASE]] <br>
 [CFTV NA FIBRA ÓTICA FUTURO](https://www.youtube.com/watch?v=zKaSqGaw2jo) <br>
 [CFTV COM TRANSMISSÃO VIA FIBRA ÓPTICA](https://www.youtube.com/watch?v=roVaCYmBWYY) <br>
 [Projetos de Fibra Óptica para CFTV](https://www.youtube.com/watch?v=iQqMpPllT58) <br>
@@ -11,7 +12,7 @@
 [Fibra Óptica para CFTV IP | AULA COMPLETA](https://www.youtube.com/watch?v=bM1xRKO1VrM&t=33s) <br>
 [Dica top para CFTVIP via fibra óptica](https://www.youtube.com/shorts/jBnT1ZWLby4) <br>
 [Sala dos Professores - Fibras Ópticas ponto a ponto em projetos de CFTV na prática](https://www.youtube.com/watch?v=LDDmi3fOIpQ) <br>
-[https://pay.hotmart.com/X96199694J?off=imz7deo9&bid=1786688232287](https://pay.hotmart.com/X96199694J?off=imz7deo9&bid=1786688232287) <br>
+[Fibra Óptica para Câmeras de Segurança IP](https://pay.hotmart.com/X96199694J?off=imz7deo9&bid=1786688232287) - [[BASE]] <br>
 
 [Instalação de Câmera IP com Fibra Óptica](https://www.youtube.com/watch?v=H7UrkRN81Ug) <br>
 [FIBRA ÓPTICA PARA CFTV 😃 PASSO A PASSO COM CONECTOR DE CAMPO](https://www.youtube.com/watch?v=LbXtWsDPvAY&list=PL8pNWOFKyjfELX9FGMgZaBMNOLYyXoXqE) <br>
