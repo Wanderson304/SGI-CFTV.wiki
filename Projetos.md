@@ -35,6 +35,8 @@ _**IP**_
 [Como configurar rádios em projetos de CFTV para elevadores](https://www.youtube.com/watch?v=sDwRnDZ88ZM) <br>
 [COMO INSTALAR CÂMERA NO ELEVADOR SEM FIO USANDO RÁDIO APC 5A-15 INTELBRAS](https://www.youtube.com/watch?v=2ECJdq_Jeu0) <br>
 
+[Instalação de câmeras com cabo de rede a longa distancia video 1](https://www.youtube.com/watch?v=8FiZ5HSvaD8) - [[BASE]] <br>
+
 Modelo de projeto com PoE <br>
 
 <img width="442" height="543" alt="image" src="https://github.com/user-attachments/assets/405492e3-35a6-4312-9e55-76d855c77127" />
