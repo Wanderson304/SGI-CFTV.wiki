@@ -32,6 +32,10 @@ Obs: É uma marca de cameras
 [Discos e Servidores](https://www.youtube.com/watch?v=TeD2OA1RgJY&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=18) <br>
 [Reconhecimento Facial em tempos de Pandemia](https://www.youtube.com/watch?v=QxcRZMUOfso&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=20) <br>
 [Digifort Cloud - Como aplicar em projetos de VMS](https://www.youtube.com/watch?v=BEbXK95V2vE) <br>
+[Digifort Live - Evidence 2.0](https://www.youtube.com/watch?v=sWF6EbyLyU0&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=1) <br>
+[Digifort Live - Dashboards](https://www.youtube.com/watch?v=8GPZ57KbaG4&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=2) <br>
+[Digifort Project Lab](https://www.youtube.com/playlist?list=PLoOt0IWocFc4tOBAu4xWgE7uPoAwrlCoJ) <br>
+
 
 **D-Guard**
 
