@@ -1,7 +1,7 @@
 **Cameras**
 
 [Câmeras de monitoramento mais usadas no Brasil](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/097af75c-8e92-43cf-8f3d-da97217a6bfd/940fe1b8-867f-4f89-bef8-20b4efbc9906?club=3e468f81-1845-4331-b989-cc02170c4094) - [[BASE]] <br>
-[Como ESCOLHER a Câmera CERTA para seu PROJETO?](https://www.youtube.com/watch?v=RdNScN5J-pI) <br>
+[Como ESCOLHER a Câmera CERTA para seu PROJETO?](https://www.youtube.com/watch?v=RdNScN5J-pI) - [[BASE]] <br>
 
 [QUAL CÂMERA DE SEGURANÇA ESCOLHER? Conheça os modelos - CURSO CFTV](https://www.youtube.com/watch?v=9qTqBgI7lt4) <br>
 [Apresentação das CÂMERAS INTELBRAS](https://www.youtube.com/watch?v=yRE8BqGgk60) <BR>
