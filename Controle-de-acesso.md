@@ -23,6 +23,7 @@
 [Como instalar o iDFace da ControliD com Reconhecimento Facial- Digimatec](https://www.youtube.com/watch?v=4sqr3itz8uU) <br>
 [COMO INSTALAR um controle de acesso](https://www.youtube.com/playlist?list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG) <br>
 
+[Configuração Completa do ID Face Max | Interfonia, SIP, Botoeira e Mais!](https://www.youtube.com/watch?v=DChXrP0TriE) <br>
 [Curso ID FACE MAX](https://academy.advancismax.com.br/pagina-de-cursos/configuracao-completa-do-id-face-max/54683/?curriculum_open=yes) <br>
 [Formação Completa Spy Desktop: Do Zero ao Avançado](https://academy.advancismax.com.br/pagina-de-cursos/formacao-completa-spy-desktop-do-zero-ao-avancado/) <br>
 
