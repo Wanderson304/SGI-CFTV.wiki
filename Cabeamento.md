@@ -26,9 +26,11 @@
 
 [Qual a diferença de POWER BALUM e BALUM PASSIVO | AULA COMPLETA](https://www.youtube.com/watch?v=aStW4FJ51jw) - [[TOP]] <br>
 [Camera de Segurança com Cabo UTP (cat5) e Video Balun | VIDEO AULA](https://www.youtube.com/watch?v=fPYdjnQgOao) - [[TOP]] <br>
+
 [Conectar cameras via cabo RJ-45 - Digital](https://www.youtube.com/watch?v=HB_n_M0o1rA&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=9) <br>
 [Criar conector com cabo RJ-45 UTP Cat-5](https://www.youtube.com/watch?v=6z39vBoI6bQ&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=17) - [[BASE]] <br>
 [Como Ligar uma Câmera Utilizando Cabo Rede RJ-45](https://www.youtube.com/watch?v=Jhb9eO_mTSY) - [[BASE]] <br>
+[Como Ligar uma Câmera Utilizando Cabo Rede RJ-45 e Conector BALUM](https://www.youtube.com/watch?v=HB_n_M0o1rA&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=10) - [[BASE]] <br>
 
 [Conectar câmeras via cabo Coxial / conector P4](https://www.youtube.com/watch?v=HB_n_M0o1rA&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=9) - [[BASE]] <br>
 
