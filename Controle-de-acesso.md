@@ -9,7 +9,7 @@
 [Documentação](https://www.controlid.com.br/docs/idface-pt/primeiros-passos/) <br>
 [Drivers e Download](https://www.controlid.com.br/contato-suporte/) <br>
 
-[iD Face Control iD | Unboxing | Configuração de Face](https://www.youtube.com/watch?v=2u1g_UHCdfs) <br>
+[iD Face Control iD | Unboxing | Configuração de Face](https://www.youtube.com/watch?v=2u1g_UHCdfs) - [[BASE] <br>
 [Webinar iDFace - Controle de acesso com reconhecimento facial](https://www.youtube.com/watch?v=rDrRrwLbykY) <br>
 [Webinar Controle de Acesso com Reconhecimento Facial](https://www.youtube.com/watch?v=FgiG_DiOCh8) <br>
 [Unboxing - iDFace Ponto](https://www.youtube.com/watch?v=oKupa3byeaU&list=PLDr2iFNgzDL_OoQqkal9kscDIlDqGbI-W) <br>
