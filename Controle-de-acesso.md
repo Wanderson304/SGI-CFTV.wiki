@@ -6,7 +6,8 @@
 
 [[Obs:]] Foco no iDFace, iDFlex, Idclass e IdFace Max
 
-[Documentação](https://www.controlid.com.br/docs/idface-pt/primeiros-passos/) <br>
+[Documentação geral](https://www.controlid.com.br/en/access-control/) <br>
+[Documentação iDface](https://www.controlid.com.br/docs/idface-pt/primeiros-passos/) <br>
 [Drivers e Download](https://www.controlid.com.br/contato-suporte/) <br>
 
 [iD Face Control iD | Unboxing | Configuração de Face](https://www.youtube.com/watch?v=2u1g_UHCdfs) - [[BASE] - OK <br>
