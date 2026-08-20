@@ -24,9 +24,6 @@
 
 [Lançamento Control id! IdAccess pro quad core](https://www.youtube.com/watch?v=JF2dh2VwqbI) <br>
 [Controle de Acesso iDAccess Nano Control iD](https://www.youtube.com/watch?v=CgGnfLAr-o4) <br>
-[]() <br>
-[]() <br>
-[]() <br>
 
 [Instalação completa do iDFlex Control iD - DC SECURITY](https://www.youtube.com/watch?v=r39u-4gYPRY) <br>
 [Instalação e configuração do iDFlex](https://www.youtube.com/watch?v=viMNLaqjQUE&list=PLDr2iFNgzDL-zHGzRjUnSEHpbEjbJdjjd) <br>
@@ -48,6 +45,15 @@
 
 [Como instalar controle de acesso id touch 125 Control id](https://www.youtube.com/watch?v=5F83tnxMnj8) <br>
 [CONFIGURAÇÃO COMPLETA DO TECLADO CONTROL ID (CPF-ONEPORTARIA)](https://www.youtube.com/watch?v=VnhX4po1psQ) <br>
+
+[Software iDSecure Lite e iDSecure Enterprise Control ID](https://www.youtube.com/watch?v=-v_CVrg3JLM) <br>
+[ID SECURE - Treinamento com Diego Rodrigues](https://www.youtube.com/watch?v=1852lnh7JIs) <br>
+[Treinamento iDSecure Enterprise](https://www.youtube.com/watch?v=CTTmLOZXI-Q) <br>
+[Treinamento Software de Controle de Acesso iDSecure](https://www.youtube.com/watch?v=yP3vyLflYXE) <br>
+[Configuração básica do iD Secure Lite subindo o arquivo da foto](https://www.youtube.com/watch?v=-LUt4sqEAWw) <br>
+[Como cadastrar pessoas no iDSecure](https://www.youtube.com/watch?v=h3JwGzyq46s) <br>
+[Treinamento iDSecure Cloud](https://www.youtube.com/watch?v=nFagotnkvR4) <br>
+[Gestão de Equipamentos - iDSecure Cloud](https://www.youtube.com/watch?v=iUbeeqXtXoo&list=PLDr2iFNgzDL9oT1a6aEcZDe8EDZYvVxI2) <br>
 
 **Intelbras**
 
