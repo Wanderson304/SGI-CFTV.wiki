@@ -33,6 +33,9 @@
 [ControlID IDFacePro - Como montar seu controle de acesso através de identificação facial?](https://www.youtube.com/watch?v=LRB-5tgURBo) <br>
 [Formação Control ID](https://www.instagram.com/p/DXPaM_IlMJV/) <br>
 
+[Como instalar controle de acesso id touch 125 Control id](https://www.youtube.com/watch?v=5F83tnxMnj8) <br>
+[CONFIGURAÇÃO COMPLETA DO TECLADO CONTROL ID (CPF-ONEPORTARIA)](https://www.youtube.com/watch?v=VnhX4po1psQ) <br>
+
 **Intelbras**
 
 [Documentação Incontrol Web](https://manual-incontrol.intelbras.com.br/pt-BR/manual_pt-BR.html) <br>
