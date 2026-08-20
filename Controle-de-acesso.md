@@ -11,11 +11,14 @@
 
 [iD Face Control iD | Unboxing | Configuração de Face](https://www.youtube.com/watch?v=2u1g_UHCdfs) - [[BASE] - OK <br>
 [ControlId IDFace vs Hikvision K1T341am](https://www.youtube.com/watch?v=jyAuXNMtfco) - ... <br>
+[Como configurar e atualizar FACE ID da CONTROL ID](https://www.youtube.com/watch?v=5PWiKzy6I3E) <br>
 [Webinar iDFace - Controle de acesso com reconhecimento facial](https://www.youtube.com/watch?v=rDrRrwLbykY) <br>
 
 [Webinar Controle de Acesso com Reconhecimento Facial](https://www.youtube.com/watch?v=FgiG_DiOCh8) <br>
 [Unboxing - iDFace Ponto](https://www.youtube.com/watch?v=oKupa3byeaU&list=PLDr2iFNgzDL_OoQqkal9kscDIlDqGbI-W) <br>
 [Como instalar o iDFace da ControliD simples e fácil](https://www.youtube.com/watch?v=Em9HBAIkJJo) <br>
+[Reset iDFace para padrão de fabrica](https://www.youtube.com/shorts/dTmZqoqxzBg) <br>
+[Reboot de contoladora iDFace Control iD travada na tela de carregamento](https://www.youtube.com/shorts/JWdgVQO2wOQ) <br>
 
 [Unboxing do Controlador de Acesso iDFlex da Control iD](https://www.youtube.com/watch?v=viMNLaqjQUE&list=PLDr2iFNgzDL-zHGzRjUnSEHpbEjbJdjjd) <br>
 [Configurando IDFace no software de controle de acesso](https://www.youtube.com/watch?v=kQJuNfGZnng) <br>
