@@ -30,7 +30,8 @@
 
 [Configurando o Relógio de Ponto Controlid Idclass na Rede Ponto Biométrico](https://www.youtube.com/watch?v=LWKflY9WTm8) <br>
 [Unboxing do Relógio Eletrônico de Ponto iDClass](https://www.youtube.com/watch?v=6vUdQ5y0u-g&list=PLDr2iFNgzDL-jWnG46-MxdVq8ydtUVjew) <br>
-{Formação Control ID](https://www.instagram.com/p/DXPaM_IlMJV/) <br>
+[ControlID IDFacePro - Como montar seu controle de acesso através de identificação facial?](https://www.youtube.com/watch?v=LRB-5tgURBo) <br>
+[Formação Control ID](https://www.instagram.com/p/DXPaM_IlMJV/) <br>
 
 **Intelbras**
 
