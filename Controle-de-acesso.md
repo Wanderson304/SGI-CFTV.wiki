@@ -4,7 +4,7 @@
 
 **Control ID**
 
-[[Obs:]] Foco no iDFace, iDFlex, Idclass e IdFace Max
+[[Obs:]] Foco no iDFace, iDAccess Pro, iDFlex, Idclass e IdFace Max
 
 [Documentação geral](https://www.controlid.com.br/en/access-control/) <br>
 [Documentação iDface](https://www.controlid.com.br/docs/idface-pt/primeiros-passos/) <br>
