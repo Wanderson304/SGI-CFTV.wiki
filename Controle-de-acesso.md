@@ -10,6 +10,7 @@
 [Documentação iDface](https://www.controlid.com.br/docs/idface-pt/primeiros-passos/) <br>
 [Drivers e Download](https://www.controlid.com.br/contato-suporte/) <br>
 
+[WEBINAR CONTROL ID](https://www.youtube.com/watch?v=YOm__-W27jw) <br>
 [iD Face Control iD | Unboxing | Configuração de Face](https://www.youtube.com/watch?v=2u1g_UHCdfs) - [[BASE] - OK <br>
 [ControlId IDFace vs Hikvision K1T341am](https://www.youtube.com/watch?v=jyAuXNMtfco) - ... <br>
 [Como configurar e atualizar FACE ID da CONTROL ID](https://www.youtube.com/watch?v=5PWiKzy6I3E) <br>
@@ -21,7 +22,14 @@
 [Reset iDFace para padrão de fabrica](https://www.youtube.com/shorts/dTmZqoqxzBg) <br>
 [Reboot de contoladora iDFace Control iD travada na tela de carregamento](https://www.youtube.com/shorts/JWdgVQO2wOQ) <br>
 
-[Unboxing do Controlador de Acesso iDFlex da Control iD](https://www.youtube.com/watch?v=viMNLaqjQUE&list=PLDr2iFNgzDL-zHGzRjUnSEHpbEjbJdjjd) <br>
+[Lançamento Control id! IdAccess pro quad core](https://www.youtube.com/watch?v=JF2dh2VwqbI) <br>
+[Controle de Acesso iDAccess Nano Control iD](https://www.youtube.com/watch?v=CgGnfLAr-o4) <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
+[Instalação completa do iDFlex Control iD - DC SECURITY](https://www.youtube.com/watch?v=r39u-4gYPRY) <br>
+[Instalação e configuração do iDFlex](https://www.youtube.com/watch?v=viMNLaqjQUE&list=PLDr2iFNgzDL-zHGzRjUnSEHpbEjbJdjjd) <br>
 [Configurando IDFace no software de controle de acesso](https://www.youtube.com/watch?v=kQJuNfGZnng) <br>
 
 [Treinamento Linha de Acesso Control iD](https://www.youtube.com/watch?v=Ej9c8Bz4KQs) <BR>
@@ -31,6 +39,7 @@
 [Configuração Completa do IdFace Max | Interfonia, SIP, Botoeira e Mais!](https://www.youtube.com/watch?v=DChXrP0TriE) <br>
 [Curso ID FACE MAX](https://academy.advancismax.com.br/pagina-de-cursos/configuracao-completa-do-id-face-max/54683/?curriculum_open=yes) <br>
 [Formação Completa Spy Desktop: Do Zero ao Avançado](https://academy.advancismax.com.br/pagina-de-cursos/formacao-completa-spy-desktop-do-zero-ao-avancado/) <br>
+[COMO INSTALAR O ID FACE MAX | CONTROLE DE ACESSO DA CONTROL ID | REVIEW COMPLETO 2025](https://www.youtube.com/watch?v=WOj92UL8jAk) <br>
 
 [Configurando o Relógio de Ponto Controlid Idclass na Rede Ponto Biométrico](https://www.youtube.com/watch?v=LWKflY9WTm8) <br>
 [Unboxing do Relógio Eletrônico de Ponto iDClass](https://www.youtube.com/watch?v=6vUdQ5y0u-g&list=PLDr2iFNgzDL-jWnG46-MxdVq8ydtUVjew) <br>
