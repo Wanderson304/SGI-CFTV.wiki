@@ -14,4 +14,13 @@
 [Eletrodutos mais usados](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/7c604b56-17a0-4665-963c-0abf2b01f7d3/43b75962-f921-4a2c-b269-85145266f54e?club=3e468f81-1845-4331-b989-cc02170c4094) <br>
 [Tipo de eletrodutos](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/7c604b56-17a0-4665-963c-0abf2b01f7d3/de841631-622b-4283-b4fe-1b9eceabc691?club=3e468f81-1845-4331-b989-cc02170c4094) <br>
 
+[Tipos de eletrodutos para elétrica](https://www.youtube.com/watch?v=_XNgphYCMbg) <br>
+[DICAS PARA NÃO ERRAR NA HORA DE ESCOLHER O ELETRODUTO (CONDUÍTE)](https://www.youtube.com/watch?v=hzuMwzWwlFY) <br>
+[Conduletes de PVC Cinza - Plastibox](https://www.youtube.com/watch?v=C8l45Y1RLIY) <br>
+[Como instalar eletroduto externo](https://www.youtube.com/watch?v=uUfQMJOooC4) <br>
+[INSTALAÇÃO ELÉTRICA USANDO CONDULETE](https://www.youtube.com/shorts/WQkykhKevxA) <br>
+[Como elaborar uma infraestrutura de Eletroduto galvanizado de 1 polegada](https://www.youtube.com/watch?v=qmDXrQP7r1k) <br>
+[Como instalar eletroduto galvanizado](https://www.youtube.com/watch?v=JbYdx_aAoQI&t=314s) - [[BASE]] <br>
+
+
 
