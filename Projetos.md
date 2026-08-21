@@ -15,8 +15,8 @@ _**Analogico**_
 [Como Instalar uma Speed Dome (Instalação Completa) - Uso de cabo RJ-45 e balum](https://www.youtube.com/watch?v=xDkV77U3vDU) - [[BASE]] - OK <br>
 [Câmeras de Segurança Barato e Instale você mesmo, Acesse via Celular, Tutorial Completo](https://www.youtube.com/watch?v=ykbpMBTfc5M) - [[BASE]] - OK <br>
 
-[Projeto Instalação de Câmeras CFTV - RJ45 Cat6-e Blidando - Video balum - P4](https://www.youtube.com/watch?v=uW9OJE2KR5E&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx) - [[MODELO]] - Aula 06 - ... <br>
-[Instalação de sistema de câmeras de segurança, CFTV](https://www.youtube.com/shorts/W7H8vpyXD0o) - [[BASE]] <br>
+[Projeto Instalação de Câmeras CFTV - RJ45 Cat6-e Blidando - Video balum - P4](https://www.youtube.com/watch?v=uW9OJE2KR5E&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx) - [[MODELO]] - OK <br>
+[Instalação de sistema de câmeras de segurança, CFTV](https://www.youtube.com/shorts/W7H8vpyXD0o) - [[BASE]] - ... <br>
 [Como Instalar uma Câmera na Pratica](https://www.youtube.com/watch?v=y-GDshIgKwI&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=14) - [[BASE]] <br>
 [Monte um Sistema de Segurança com 4 Câmeras Gastando Pouco](https://www.youtube.com/watch?v=EnEnmRHqTm8) - Todos os componentes - [[BASE]] - OK <br>
 [Como Instalar Câmeras de Segurança CFTV: Passo a Passo Completo 2026](https://www.youtube.com/watch?v=BlKWNn9rdAo) - [[BASE]] <br>
