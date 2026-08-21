@@ -51,6 +51,7 @@
 
 **Anotações**
 
+- Em projeto dá preferencia para Cabo Rede Cat6 Blindado Externo Par Trançado FTP - [Veja aqui](https://www.mercadolivre.com.br/cabo-rede-cat6-blindado-externo-par-trancado-ftp-cca-rolo-50m-preto/p/MLB75721893?pdp_filters=item_id%3AMLB4951919373&from=gshop&matt_tool=52490821&matt_word=&matt_source=google&matt_campaign_id=22090354547&matt_ad_group_id=194474647874&matt_match_type=&matt_network=g&matt_device=c&matt_creative=792396420427&matt_keyword=&matt_ad_position=&matt_ad_type=pla&matt_merchant_id=735128761&matt_product_id=MLB75721893-product&matt_product_partition_id=2496335524755&matt_target_id=aud-2495935338388:pla-2496335524755&cq_src=google_ads&cq_cmp=22090354547&cq_net=g&cq_plt=gp&cq_med=pla&gad_source=1&gad_campaignid=22090354547&gbraid=0AAAAAD93qcD1ceu97Kph_zOVu6f_x-V6W&gclid=CjwKCAjwy5rUBhB5EiwAIoAtCtRfxdknUp4n0Gx1pXyry6o8itVPTdgsnbOZExV_yDAW02Q3J0tOXBoCHUYQAvD_BwE) <br>
 - O cabo mais usado é o RG-59 com alimentado externo - [[VEJA AQUI]](https://esthec.com.br/produto/cabo-coaxial-rg59-67-trip-branco-100mts/) <br>
 - Limite do cabo Coxial - até 70 metros <br>
 - Cabo de rede RJ-45 - até 300 metros (se possível usar o cat-5 blindado)<br>
