@@ -23,6 +23,7 @@
 [Como Fazer um Conector BNC para Câmeras de Segurança](https://www.youtube.com/watch?v=ZVpLeBI50-w&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=13) - [[BASE]] <br>
 [Como Instalar uma Câmera na Pratica e montagem de conector BNC e conector P4](https://www.youtube.com/watch?v=y-GDshIgKwI&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=14) - [[BASE]] <br>
 [Como crimpar cabo coxial RG59](https://www.youtube.com/watch?v=yo4sPFqg4Os&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=16) <br>
+[Uso pratico do Video Balum e P4](https://www.youtube.com/watch?v=9aUzuKYvD6U&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=2) - [[BASE]] <br>
 
 [Camera de Segurança com Cabo UTP (cat5) e Video Balun | VIDEO AULA](https://www.youtube.com/watch?v=fPYdjnQgOao) - [[TOP]] <br>
 [Conectar cameras via cabo RJ-45 - Digital](https://www.youtube.com/watch?v=HB_n_M0o1rA&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=9) <br>
