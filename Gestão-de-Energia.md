@@ -1,5 +1,6 @@
 **Gestão de Energia**
 
+Associado a [Engenharia Eletricidade](https://github.com/Wanderson304/Engenharia-Eletricidade/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o-B%C3%A1sica) <br>
 Associado a [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fontes-Chaveadas) <br>
 
 [Básico de fontes comeia](https://www.youtube.com/watch?v=VScyfAT3wjg&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=7) - Configurar Neltro [[BASE]] <br>
