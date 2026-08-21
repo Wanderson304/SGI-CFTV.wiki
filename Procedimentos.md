@@ -14,6 +14,7 @@
 [Cameras hikvision Speed Dome (Panorâmica)](https://www.facebook.com/share/r/19FT3n3Nws/) - [[BASE]] <br>
 [Como instalar camera Dome](https://www.youtube.com/watch?v=9aUzuKYvD6U&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=2) - [[BASE]] <br>
 
+[Instalar câmera canhão - camera em cima da caxa organizadora](https://www.youtube.com/watch?v=VKEwKI8ptDY&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=6) <br>
 [Instalar câmera canhão - Intelbras - Parte 1](https://www.youtube.com/watch?v=HVemyvww2y8&t=163s) - [[BASE]] <br>
 [Instalar câmera canhão - Intelbras - Parte 2](https://www.youtube.com/watch?v=sfdmPiBtQag) - [[BASE]] <br>
 [Instalar câmera canhão - Intelbras - Parte 3](https://www.facebook.com/share/v/14t7oaT7UFQ/) - [[BASE]] <br>
