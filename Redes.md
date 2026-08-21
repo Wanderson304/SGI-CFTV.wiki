@@ -12,6 +12,12 @@
 02 - [A Rede Local Aula 02 - Planejando Uma Rede](https://www.youtube.com/watch?v=RvU-vcbc0wQ&t=1001s) <br>
 03 - [ Rede Local Aula 03 - Configurando Dispositivos](https://www.youtube.com/watch?v=qftyj7oCRXw&t=1334s) <br>
 
+**Bitrate** 
+
+[Bitrate para CFTV e câmeras IPs - como funciona](https://www.youtube.com/watch?v=g0z_yps8ELw) <br>
+[Bitrate para DVR Intelbras - como configurar o encoder](https://www.youtube.com/watch?v=6QqUlU5APaY) <br>
+[Caucular throughput](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289Njc2NSZpZF90dXJtYT0xNDE0ODYmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz0yJnNlc3Nhbz0yJmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br>
+
 **Anotações**
 
 Servidor NTP para câmeras: a.ntp.br / Porta 123 / Tempo de atualização 60 segundos <br>
