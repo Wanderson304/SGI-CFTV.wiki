@@ -26,7 +26,7 @@
 
 [Uso pratico do Video Balum e P4 - Parte 1](https://www.youtube.com/watch?v=9aUzuKYvD6U&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=2) - [[BASE]] <br>
 [Uso pratico do Video Balum e P4 Parte 2](https://www.youtube.com/watch?v=QwhSKbG82mI&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=3) - [[BASE]] <br>
-[Uso pratico do Video Balum e P4 - Parte 3](https://www.youtube.com/watch?v=VKEwKI8ptDY&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=6) - Descobrir a forma correta de usar no video Balum e P4 - [[BASE]] <br>
+[Uso pratico do Video Balum e P4 - Parte 3](https://www.youtube.com/watch?v=VKEwKI8ptDY&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=6) - Confeccionar cabo RJ-45 e Video Balum - [[BASE]] <br>
 
 [Camera de Segurança com Cabo UTP (cat5) e Video Balun | VIDEO AULA](https://www.youtube.com/watch?v=fPYdjnQgOao) - [[TOP]] <br>
 [Conectar cameras via cabo RJ-45 - Digital](https://www.youtube.com/watch?v=HB_n_M0o1rA&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=9) <br>
