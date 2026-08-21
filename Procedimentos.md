@@ -15,3 +15,4 @@
 
 [Instalar câmera canhão - Intelbras - Parte 1](https://www.youtube.com/watch?v=HVemyvww2y8&t=163s) - [[BASE]] <br>
 [Instalar câmera canhão - Intelbras - Parte 2](https://www.youtube.com/watch?v=sfdmPiBtQag) - [[BASE]] <br>
+[Instalar câmera canhão - Intelbras - Parte 3](https://www.facebook.com/share/v/14t7oaT7UFQ/) - [[BASE]] <br>
