@@ -1,6 +1,6 @@
 **Cameras ‐ Recursos gerais**
 
-## 1. Imagem e iluminação
+**1. Imagem e iluminação**
 
 | Recurso | Descrição |
 |---|---|
@@ -16,7 +16,7 @@
 | **HLC** | Reduz o impacto de fontes de luz muito intensas |
 | **3D-DNR** | Reduz ruídos e granulação da imagem |
 
-## 2. Inteligência Artificial
+**2. Inteligência Artificial**
 
 | Recurso | Descrição |
 |---|---|
@@ -28,7 +28,7 @@
 | **Mapa de calor** | Analisa concentração e movimentação de pessoas |
 | **Autotracking** | Acompanha automaticamente um alvo em movimento |
 
-## 3. Armazenamento e transmissão
+**3. Armazenamento e transmissão**
 
 | Recurso | Descrição |
 |---|---|
@@ -39,7 +39,7 @@
 | **PoE** | Energia e dados através do mesmo cabo de rede |
 | **NVR** | Gravação e gerenciamento centralizado das câmeras |
 
-## 4. Proteção
+**4. Proteção**
 
 | Recurso | Descrição |
 |---|---|
@@ -47,7 +47,7 @@
 | **IP67** | Proteção contra poeira e imersão temporária |
 | **IK10** | Alta resistência contra impactos |
 
-## 5. Áudio
+**5. Áudio**
 
 | Recurso | Descrição |
 |---|---|
@@ -56,7 +56,7 @@
 | **Saída de áudio** | Permite conectar alto-falante |
 | **Áudio bidirecional** | Permite comunicação de voz através da câmera |
 
-## 6. Zoom e movimentação
+**6. Zoom e movimentação**
 
 | Recurso | Descrição |
 |---|---|
