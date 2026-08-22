@@ -12,6 +12,10 @@ Associado a [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Har
 [Porntecia de Swtches PoE](https://cftvlucrativo.lovable.app/aula/l8) - Em 03:30 - [[BASE]] <br>
 [Identificação de fios de dados e alimentação no cabo RJ-45](https://www.youtube.com/watch?v=VKEwKI8ptDY&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=6) - Descobrir a forma correta de usar no video Balum e P4 - [[BASE]] <br>
 
+**Aterramento**
+
+[INTERFERÊNCIA NO CFTV LUP DE ATERRAMENTO](https://www.youtube.com/watch?v=Dsu41Gwmn08) - [[BASE]] <br>
+
 **Outros**
 
 [Aterramento no DVR](https://www.youtube.com/watch?v=2xk6CpaB2FU) - [[BASE]] <br>
