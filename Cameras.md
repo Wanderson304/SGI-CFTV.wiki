@@ -10,6 +10,7 @@
 [EXPLICANDO O AJUSTE DE FOCO E ZOOM de varias cameras](https://www.youtube.com/watch?v=vuwTdWkqC04&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=5) - [[BASE]] <br>
 [Qual é a Melhor Câmera Intelbras? IM6, IM5 ou IM7 | Comparativo Completo](https://www.youtube.com/watch?v=dQUeNIpoMhg) <br>
 [RESISTÊNCIA DE CÂMERAS CFTV](https://www.youtube.com/watch?v=0_9qBqVmuAU&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=7) - Classificação <br>
+[As 7 Melhores Câmeras de Segurança Externas para Comprar em 2026 (Guia Completo)](https://www.youtube.com/watch?v=L1VGnmsfqWM) <br>
 
 **Lentes de cameras**
 
