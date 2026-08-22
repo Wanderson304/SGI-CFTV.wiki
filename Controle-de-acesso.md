@@ -71,4 +71,5 @@
 [Incontrol Web Software Gratuito Controle de Acesso - Parte 1](https://www.youtube.com/watch?v=pkJWsQxo2QI) <br>
 [Incontrol Web Software Gratuito Controle de Acesso - Parte 2](https://www.youtube.com/watch?v=0KixmS4xhVY) <br>
 [Incontrol Web controle de acesso](https://www.youtube.com/watch?v=5NScqJtAksE) <br>
+[Como Instalar Controle de Acesso Intelbras](https://www.youtube.com/watch?v=c1zBXXDtd6o) <br>
 
