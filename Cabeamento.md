@@ -5,6 +5,7 @@
 [Qual o melhor Cabo para Instalar Câmeras de Segurança](https://www.youtube.com/watch?v=nCEFmrzAOKI) <br>
 [Tipos de cabos, conectores, converso e Balum](https://cftvlucrativo.lovable.app/aula/l6) - [[BASE]] <br>
 [Balun e tipos de cabos para cftv](https://www.youtube.com/watch?v=q-DclaD0kBo) - Escolher o melhor tipo de cabo - [[BASE]] <br>
+[Instalando câmeras a longas distâncias](https://www.youtube.com/watch?v=9klSvBb3ccU) - [[BASE]] <br>
 
 [Cabo para CFTV - Aula Completa](https://www.youtube.com/watch?v=1UdA8iRF7Hc&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=6) - [[BASE]]  <br>
 [Como Fazer Conector para Câmeras utilizando BNC de Compressão e Cabo RG59](https://www.youtube.com/watch?v=bT0ILCmmURg) - [[BASE]] <br>
