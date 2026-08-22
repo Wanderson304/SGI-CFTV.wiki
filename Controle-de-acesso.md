@@ -14,7 +14,7 @@
 [CONTROL ID | TREINAMENTO NA SEDE DA ALARME SHOW](https://www.youtube.com/watch?v=_hVAeoiApJk) - [[BASE]] <br>
 [iD Face Control iD | Unboxing | Configuração de Face](https://www.youtube.com/watch?v=2u1g_UHCdfs) - [[BASE]] - OK <br>
 [ControlId IDFace vs Hikvision K1T341am](https://www.youtube.com/watch?v=jyAuXNMtfco) - [[BASE]] - OK <br>
-[Como configurar e atualizar FACE ID da CONTROL ID](https://www.youtube.com/watch?v=5PWiKzy6I3E) - ... <br>
+[Como configurar e atualizar FACE ID da CONTROL ID](https://www.youtube.com/watch?v=5PWiKzy6I3E) - [[BASE]] - ... <br>
 [Webinar iDFace - Controle de acesso com reconhecimento facial](https://www.youtube.com/watch?v=rDrRrwLbykY) <br>
 
 [Webinar Controle de Acesso com Reconhecimento Facial](https://www.youtube.com/watch?v=FgiG_DiOCh8) <br>
