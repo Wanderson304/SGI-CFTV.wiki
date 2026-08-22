@@ -16,8 +16,7 @@
 [ControlId IDFace vs Hikvision K1T341am](https://www.youtube.com/watch?v=jyAuXNMtfco) - [[BASE]] - OK <br>
 [Como configurar e atualizar FACE ID da CONTROL ID](https://www.youtube.com/watch?v=5PWiKzy6I3E) - [[BASE]] - OK <br>
 [Webinar iDFace - Controle de acesso com reconhecimento facial e gerenciamento Web](https://www.youtube.com/watch?v=rDrRrwLbykY) - [[BASE]] - OK <br>
-[Control ID | Conheça o iDFace](https://www.youtube.com/watch?v=tcviPh0pys8) <br>
-[COMO INSTALAR um controle de acesso IDface - Parte 1](https://www.youtube.com/watch?v=jwe-Eue7jP0&t=8s) - <br>
+[COMO INSTALAR um controle de acesso IDface - Parte 1](https://www.youtube.com/watch?v=jwe-Eue7jP0&t=8s) - ... <br>
 [COMO INSTALAR um controle de acesso IDface - Parte 2](https://www.youtube.com/watch?v=ayv1vul34fU) <br>
 
 
