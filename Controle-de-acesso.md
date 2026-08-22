@@ -18,7 +18,7 @@
 [Webinar iDFace - Controle de acesso com reconhecimento facial e gerenciamento Web](https://www.youtube.com/watch?v=rDrRrwLbykY) - [[BASE]] - OK <br>
 [COMO INSTALAR um controle de acesso IDface - Parte 1](https://www.youtube.com/watch?v=jwe-Eue7jP0&t=8s) - ... <br>
 [COMO INSTALAR um controle de acesso IDface - Parte 2](https://www.youtube.com/watch?v=ayv1vul34fU) <br>
-
+[Série ControlID IDFACE](https://www.youtube.com/watch?v=Km6MosIbtEo&list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG) <br>
 
 [Webinar Controle de Acesso com Reconhecimento Facial](https://www.youtube.com/watch?v=FgiG_DiOCh8) <br>
 [Unboxing - iDFace Ponto](https://www.youtube.com/watch?v=oKupa3byeaU&list=PLDr2iFNgzDL_OoQqkal9kscDIlDqGbI-W) <br>
