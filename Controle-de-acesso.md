@@ -19,9 +19,10 @@
 [COMO INSTALAR um controle de acesso IDface usando fonte reserva - Parte 1](https://www.youtube.com/watch?v=jwe-Eue7jP0&t=8s) - OK <br>
 [COMO INSTALAR um controle de acesso IDface usando fonte reserva - Parte 2](https://www.youtube.com/watch?v=ayv1vul34fU) - OK <br>
 [IDface configurações de redes](https://www.youtube.com/watch?v=8KWqqxwl3EE&list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG&index=3) - [[BASE]] - OK <br>
-[Série ControlID IDFACE](https://www.youtube.com/watch?v=Km6MosIbtEo&list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG) - ... <br>
+[Restaurar configurações de fábrica](https://www.youtube.com/watch?v=nmtRpVY-90w&list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG&index=4) - OK <br>
+[Série ControlID IDFACE](https://www.youtube.com/watch?v=Km6MosIbtEo&list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG) - [[BASE]] - OK <br>
 
-[Webinar Controle de Acesso com Reconhecimento Facial](https://www.youtube.com/watch?v=FgiG_DiOCh8) <br>
+[Webinar Controle de Acesso com Reconhecimento Facial](https://www.youtube.com/watch?v=FgiG_DiOCh8) - ... <br>
 [Unboxing - iDFace Ponto](https://www.youtube.com/watch?v=oKupa3byeaU&list=PLDr2iFNgzDL_OoQqkal9kscDIlDqGbI-W) <br>
 [Como instalar o iDFace da ControliD simples e fácil](https://www.youtube.com/watch?v=Em9HBAIkJJo) <br>
 [Reset iDFace para padrão de fabrica](https://www.youtube.com/shorts/dTmZqoqxzBg) <br>
