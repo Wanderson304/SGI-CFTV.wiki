@@ -22,6 +22,7 @@ _**Analogico**_
 [Como Instalar Câmeras de Segurança CFTV: Passo a Passo Completo 2026](https://www.youtube.com/watch?v=BlKWNn9rdAo) - [[BASE]] - ... <br>
 [Instalação Completa do kit DVR Intelbras MHDX, Instalação de câmera no DVR](https://www.youtube.com/watch?v=zfQk-e8WtaI) <br>
 [Como Ligar Câmeras em Longas Distâncias (Guia Completo)](https://www.youtube.com/watch?v=qY2sGvHaCIM&t=2s) <br>
+[Instalação de Câmera de Segurança: Antes e Depois – Usando Cabo Coaxial 4mm PRO Condutti](https://www.youtube.com/watch?v=Te-PZiL6DnY) <br>
 
 _**IP**_
 
