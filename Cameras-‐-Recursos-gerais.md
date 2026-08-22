@@ -1,6 +1,4 @@
-**Cameras - Recursos (Geral)**
-
-# Câmeras IP VIP Intelbras
+**Cameras ‐ Recursos gerais**
 
 ## 1. Imagem e iluminação
 
