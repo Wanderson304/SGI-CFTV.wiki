@@ -21,6 +21,7 @@
 [INSTALAÇÃO ELÉTRICA USANDO CONDULETE](https://www.youtube.com/shorts/WQkykhKevxA) <br>
 [Como elaborar uma infraestrutura de Eletroduto galvanizado de 1 polegada](https://www.youtube.com/watch?v=qmDXrQP7r1k) <br>
 [Como instalar eletroduto galvanizado](https://www.youtube.com/watch?v=JbYdx_aAoQI&t=314s) - [[BASE]] <br>
+[Instalações em perfilado e eletroduto PVC rígido](https://www.youtube.com/shorts/jHfAJCGLRvQ) - [[BASE]] <br>
 
 
 
