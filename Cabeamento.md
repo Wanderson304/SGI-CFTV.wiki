@@ -77,5 +77,10 @@ Se atentar na ordem das cores de ambos os lados, deve seguir o mesmo padrão nas
 - Par traçado marrom - Energia  câmera 1 (Obs: Se for usar fonte unica, na ponta do DVR deve conter um cabo P4 fêmea <br>
 - Par traçado laranja - Energia  câmera 2 (Obs: Se for usar fonte unica, na ponta do DVR deve conter um cabo P4 fêmea <br>
 
+Ligação na fonte comêia <br>
+
+- Marrom forte e laranja forte no positivo
+- Marrom fraco e laranja fraco no negativo
+
 <img width="755" height="651" alt="image" src="https://github.com/user-attachments/assets/08d6e852-dd8f-40ae-9988-57e6a99e43e2" />
 
