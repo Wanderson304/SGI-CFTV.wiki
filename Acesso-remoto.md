@@ -25,4 +25,14 @@
 
 **RTSP***
 
-?????
+[Como encontrar o comando RTSP da câmera IP (2020)](https://www.youtube.com/watch?v=hPC1cH5AdS0) <br>
+[Click190 | Como configurar uma câmera via DDNS (RTSP)](https://www.youtube.com/watch?v=zTEHatJa-s4) <br>
+[Como Assistir e Transmitir Vídeo da Câmera IP Ao Vivo no YouTube](https://www.youtube.com/watch?v=2bRIS1lAFcM) <br>
+
+[Câmera Intelbras na nuvem via protocolo RTSP](https://www.youtube.com/watch?v=aKgvyv0--bw&list=PLa26MFcQ1wjIOEmCpKIeI7V8WhLOMTwGt&index=17) <br>
+[Como transmitir câmera IP ao vivo para um site via RTSP [ VIP 1120 B ]](https://www.youtube.com/watch?v=-gdYps795LM&list=PLa26MFcQ1wjIOEmCpKIeI7V8WhLOMTwGt&index=27) - [[BASE]] <br>
+
+[Como gravar câmera IP na nuvem via RTSP - Plataforma da Angelcam (parte 1/3)](https://www.youtube.com/watch?v=l-8WmYaxYV8&list=PLa26MFcQ1wjIOEmCpKIeI7V8WhLOMTwGt&index=4) <br>
+[Como gravar câmera IP na nuvem via RTSP - Plataforma da Angelcam (parte 2/3)](https://www.youtube.com/watch?v=rIp10OOxho8&list=PLa26MFcQ1wjIOEmCpKIeI7V8WhLOMTwGt&index=5) <br>
+[Como gravar câmera IP na nuvem via RTSP - Plataforma da Angelcam (parte 3/3)](https://www.youtube.com/watch?v=UGLlV2QI-mE&list=PLa26MFcQ1wjIOEmCpKIeI7V8WhLOMTwGt&index=6) <br>
+
