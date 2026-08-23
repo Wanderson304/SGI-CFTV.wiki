@@ -72,8 +72,8 @@ Exemplo de ligação de duas câmeras em um unico cabo cat-6 ligando duas camera
 
 - Par traçado azul - Video Balum camera 1 <br>
 - Par traçado verde - Video Balum camera 2 <br>
-- Par traçado marrom - Energia  câmera 1 (Obs: na ponte do DRV deve conter um cabo P4 fêmea <br>
-- Par traçado laranja - Energia  câmera 2 (Obs: na ponte do DRV deve conter um cabo P4 fêmea <br>
+- Par traçado marrom - Energia  câmera 1 (Obs: Se for usar fonte unica, na ponta do DVR deve conter um cabo P4 fêmea <br>
+- Par traçado laranja - Energia  câmera 2 (Obs: Se for usar fonte unica, na ponta do DVR deve conter um cabo P4 fêmea <br>
 
 <img width="755" height="651" alt="image" src="https://github.com/user-attachments/assets/08d6e852-dd8f-40ae-9988-57e6a99e43e2" />
 
