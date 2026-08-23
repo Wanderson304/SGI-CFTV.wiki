@@ -2,6 +2,7 @@
 
 [Configuração acesso Remoto I](https://www.youtube.com/watch?v=UnHhrF_5EoQ&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=26) <br>
 [Configuração acesso Remoto II](https://www.youtube.com/watch?v=DchazjL3z0w&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=27) <br>
+[Serie Acesso remoto a DVRs](https://www.youtube.com/playlist?list=PLa26MFcQ1wjL59klKwqjXcip1EWf6vRt0) - [[BASE]] <br>
 
 **Intelbras**
 
