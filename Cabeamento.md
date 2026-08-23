@@ -86,3 +86,10 @@ Obs: o formato de conexão pode mudar de acordo com a forma que o cabo foi confe
 
 <img width="755" height="651" alt="image" src="https://github.com/user-attachments/assets/08d6e852-dd8f-40ae-9988-57e6a99e43e2" />
 
+Instalar conectar 1 câmera no cabo RJ-45 cat6 usando Video Balum e conector P4 <br>
+
+- Observe que as duas pontas estão no mesmo paDrão.
+- Em cada ponta contem um vídeo Balum e um conector P4 
+
+<img width="925" height="740" alt="image" src="https://github.com/user-attachments/assets/965eed5f-8418-49ec-93d7-52eb50157100" />
+
