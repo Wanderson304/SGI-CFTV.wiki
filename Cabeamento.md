@@ -70,6 +70,7 @@
 - Em ligação do PoE o cabo par traçado marrom é Negativo e o cabo par traçado azul é o Positivo, os outros dois pares são dados [Veja aqui](https://www.youtube.com/watch?v=GFpf5nuYAk4&list=PLctaUi4S7T1f_VLqg8mA3gNsJoLRw6643) - [[BASE]] <br>
 
 Exemplo de ligação de duas câmeras em um unico cabo cat-6 ligando duas cameras (Obs: a ponta do DRV deve ter um conector P4 fêmia <br>
+Se atentar na ordem das cores de ambos os lados, deve seguir o mesmo padrão nas duas pontas <br>
 
 - Par traçado azul - Video Balum camera 1 <br>
 - Par traçado verde - Video Balum camera 2 <br>
