@@ -13,6 +13,7 @@ Associado a [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Har
 [Diferença entre tipos de fontes](https://www.youtube.com/watch?v=3LVsjJUqx94) - [[BASE]] <br>
 [Porntecia de Swtches PoE](https://cftvlucrativo.lovable.app/aula/l8) - Em 03:30 - [[BASE]] <br>
 [Identificação de fios de dados e alimentação no cabo RJ-45](https://www.youtube.com/watch?v=VKEwKI8ptDY&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=6) - Descobrir a forma correta de usar no video Balum e P4 - [[BASE]] <br>
+[Instalando duas câmeras na mesma fonte adaptadora](https://www.youtube.com/watch?v=XcPAP8KGjDM&list=PLctaUi4S7T1f_VLqg8mA3gNsJoLRw6643&index=6) <br>
 
 **Aterramento**
 
