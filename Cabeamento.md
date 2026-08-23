@@ -64,4 +64,5 @@
 - Cabo de rede RJ-45 - até 300 metros (se possível usar o cat-5 blindado)<br>
 - Cabo de rede CAT-5e - Velocidade 1 Gbps em 100 metros (100 MHz). <br>
 - Cabo de rede CAT-6 - Velocidade: 1 Gbps até 100 metros; 10 Gbps até 55 metros. - mesma distância do CAT-5e, porém com maior capacidade de envio <br>
-- Em PoE o cabo par traçado marrom é Positivo e o cabo par traçado azul é o Negativo, os outros dois pares são dados [Veja aqui](https://www.youtube.com/watch?v=jwe-Eue7jP0&t=8s) - Em 12:00 <br>
+- Em ligação do IDface o cabo par traçado marrom é Positivo e o cabo par traçado azul é o Negativo, os outros dois pares são dados [Veja aqui](https://www.youtube.com/watch?v=jwe-Eue7jP0&t=8s) - Em 12:00 - [[BASE]] <br>
+- Em ligação do PoE o cabo par traçado marrom é Negativo e o cabo par traçado azul é o Positivo, os outros dois pares são dados [Veja aqui](https://www.youtube.com/watch?v=GFpf5nuYAk4&list=PLctaUi4S7T1f_VLqg8mA3gNsJoLRw6643) - [[BASE]] <br>
