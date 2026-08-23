@@ -1,5 +1,6 @@
 **Cabeamento**
 
+[Cabos para CFTV (RG59, RG6 e RG11)](https://www.youtube.com/watch?v=pY0uCifAosc&list=PLa26MFcQ1wjJ1w-fylhMzpComdtQgtWcn) <br>
 [Tipos de cabos usados em CFTV](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/16bd2577-6f4c-4a71-ac60-91d90a704e31/e057691c-04ed-438a-bb32-26c6bf4f336e?club=3e468f81-1845-4331-b989-cc02170c4094) - [[BASE]] <br>
 [CABO DE REDE CFTV 4P 8 VIAS MAIS SINAL](https://www.youtube.com/shorts/-KZsKof6l3U) - [[BASE]] <br>
 [Qual o melhor Cabo para Instalar Câmeras de Segurança](https://www.youtube.com/watch?v=nCEFmrzAOKI) <br>
