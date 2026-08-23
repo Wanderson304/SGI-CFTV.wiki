@@ -8,12 +8,13 @@
 [Serviços avançados de rede do DVRS/NVR e Cameras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MiZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 [Tudo sobre Redes Wi-Fi para empresas (Treinamento completo)](https://cftvlucrativo.lovable.app/aula/l13) - [[BASE]] <br>
 
-01 - [A Rede Local Aula 01 - Introdução](https://www.youtube.com/watch?v=uR8Tn-3QloQ) - ... <br>
+01 - [A Rede Local Aula 01 - Introdução a redes e consumo de banda de dados](https://www.youtube.com/watch?v=uR8Tn-3QloQ) - ... <br>
 02 - [A Rede Local Aula 02 - Planejando Uma Rede](https://www.youtube.com/watch?v=RvU-vcbc0wQ&t=1001s) <br>
 03 - [ Rede Local Aula 03 - Configurando Dispositivos](https://www.youtube.com/watch?v=qftyj7oCRXw&t=1334s) <br>
 
 **Bitrate** 
 
+[A Rede Local Aula 01 - Introdução a redes e consumo de banda de dados](https://www.youtube.com/watch?v=uR8Tn-3QloQ) <br>
 [Bitrate para CFTV e câmeras IPs - como funciona](https://www.youtube.com/watch?v=g0z_yps8ELw) <br>
 [Bitrate para DVR Intelbras - como configurar o encoder](https://www.youtube.com/watch?v=6QqUlU5APaY) <br>
 [Caucular throughput](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289Njc2NSZpZF90dXJtYT0xNDE0ODYmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz0yJnNlc3Nhbz0yJmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br>
