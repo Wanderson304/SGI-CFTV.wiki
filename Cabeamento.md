@@ -67,3 +67,8 @@
 - Cabo de rede CAT-6 - Velocidade: 1 Gbps até 100 metros; 10 Gbps até 55 metros. - mesma distância do CAT-5e, porém com maior capacidade de envio <br>
 - Em ligação do IDface o cabo par traçado marrom é Positivo e o cabo par traçado azul é o Negativo, os outros dois pares são dados [Veja aqui](https://www.youtube.com/watch?v=jwe-Eue7jP0&t=8s) - Em 12:00 - [[BASE]] <br>
 - Em ligação do PoE o cabo par traçado marrom é Negativo e o cabo par traçado azul é o Positivo, os outros dois pares são dados [Veja aqui](https://www.youtube.com/watch?v=GFpf5nuYAk4&list=PLctaUi4S7T1f_VLqg8mA3gNsJoLRw6643) - [[BASE]] <br>
+
+Exemplo de ligação de duas câmeras em um unico cabo cat-6 ligando duas cameras (Obs: a ponta do DRV deve ter um conector P4 fêmia <br>
+
+<img width="755" height="651" alt="image" src="https://github.com/user-attachments/assets/08d6e852-dd8f-40ae-9988-57e6a99e43e2" />
+
