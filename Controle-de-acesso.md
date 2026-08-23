@@ -24,8 +24,8 @@
 [Série ControlID IDFACE](https://www.youtube.com/watch?v=Km6MosIbtEo&list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG) - [[BASE]] - OK <br>
 
 [Webinar Controle de Acesso com Reconhecimento Facial](https://www.youtube.com/watch?v=FgiG_DiOCh8) - OK <br>
-[Unboxing - iDFace Ponto](https://www.youtube.com/watch?v=oKupa3byeaU&list=PLDr2iFNgzDL_OoQqkal9kscDIlDqGbI-W) - ... <br>
-[Como instalar o iDFace da ControliD simples e fácil](https://www.youtube.com/watch?v=Em9HBAIkJJo) <br>
+[Unboxing - iDFace Ponto](https://www.youtube.com/watch?v=oKupa3byeaU&list=PLDr2iFNgzDL_OoQqkal9kscDIlDqGbI-W) - OK <br>
+[Como instalar o iDFace da ControliD simples e fácil](https://www.youtube.com/watch?v=Em9HBAIkJJo) - ... <br>
 [Reset iDFace para padrão de fabrica](https://www.youtube.com/shorts/dTmZqoqxzBg) <br>
 [Reboot de contoladora iDFace Control iD travada na tela de carregamento](https://www.youtube.com/shorts/JWdgVQO2wOQ) <br>
 
