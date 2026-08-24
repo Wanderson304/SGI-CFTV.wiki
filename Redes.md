@@ -19,6 +19,10 @@
 [Bitrate para DVR Intelbras - como configurar o encoder](https://www.youtube.com/watch?v=6QqUlU5APaY) <br>
 [Caucular throughput](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289Njc2NSZpZF90dXJtYT0xNDE0ODYmaWRfdXN1YXJpbz0xNDc3MTgwJm1vZHVsbz0yJnNlc3Nhbz0yJmt0X2RpZGF4aXM9dG9w) - [[BASE]] <br>
 
+**VLAN**
+
+[Por que as Câmeras IP travam? Aprenda o conceito para isolar video de voz e de dados](https://www.youtube.com/watch?v=rWyGJrus-40) - [[BASE]] <br>
+
 **Anotações**
 
 Servidor NTP para câmeras: a.ntp.br / Porta 123 / Tempo de atualização 60 segundos <br>
