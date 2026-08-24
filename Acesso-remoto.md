@@ -25,6 +25,7 @@
 
 **RTSP***
 
+[Descobrir RTSP de DVRs](https://www.youtube.com/watch?v=qMBOLJKC7Rk) - Em 14:30 - [[BASE]] <br>
 [Como encontrar o comando RTSP da câmera IP (2020)](https://www.youtube.com/watch?v=hPC1cH5AdS0) <br>
 [Click190 | Como configurar uma câmera via DDNS (RTSP)](https://www.youtube.com/watch?v=zTEHatJa-s4) <br>
 [Como Assistir e Transmitir Vídeo da Câmera IP Ao Vivo no YouTube](https://www.youtube.com/watch?v=2bRIS1lAFcM) <br>
