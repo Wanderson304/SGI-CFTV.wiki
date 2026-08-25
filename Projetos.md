@@ -28,7 +28,7 @@ _**Analogico**_
 
 _**IP**_
 
-[Como Instalar e configurar de DVR Intelbras e monitoramento pelo celular , CAMERA IP](https://www.youtube.com/watch?v=gAxi9_FMhS0) - [[BASE]] <br>
+[Como Instalar e configurar de DVR Intelbras e monitoramento pelo celular , CAMERA IP](https://www.youtube.com/watch?v=gAxi9_FMhS0) - [[BASE]] - ... <br>
 [Como instalar câmera IP da Intelbras | Passo a Passo](https://www.youtube.com/watch?v=_LnPyLmg9NE) <br>
 [Fibra Óptica para CFTV IP | AULA COMPLETA](https://www.youtube.com/watch?v=bM1xRKO1VrM) - [[BASE]] <br>
 [Como instalar um NVR PoE | MDX LITE](https://www.youtube.com/watch?v=0gx1MHXpjHg) - [[BASE]] <br>
