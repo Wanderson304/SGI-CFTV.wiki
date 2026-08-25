@@ -27,6 +27,7 @@
 [Serviços avançados de rede do DVRS/NVR e Cameras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MiZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 [Veja com Atualizar o DVR Intelbras para o NOVO Sistema Operacional](https://cftvlucrativo.lovable.app/aula/l11) - [[BASE]] <br>
 [Demonstração / Configuração NVD 1408P Intelbras](https://www.youtube.com/watch?v=fNliwnP2C4M) - [[BASE]] <br>
+[Como Instalar e configurar de DVR Intelbras e monitoramento pelo celular , CAMERA IP](https://www.youtube.com/watch?v=gAxi9_FMhS0) <br>
 
 [DVRs INTELBRAS SÉRIE 1000 | 3000 | 5000 Codec H.265, LGPD, Wi-fi, Automação e Analíticos](https://www.youtube.com/watch?v=3ifmNpS8b_s) - [[BASE]] <br>
 [Configurações iniciais](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/2dd67c3a-bfb0-4f2e-91e2-4fd4b7482c90/e0c866d6-1002-40a7-9d01-faa385c0d946?club=3e468f81-1845-4331-b989-cc02170c4094) <br>
