@@ -10,7 +10,7 @@
 
 01 - [A Rede Local Aula 01 - Introdução a redes e consumo de banda de dados](https://www.youtube.com/watch?v=uR8Tn-3QloQ) - OK <br>
 02 - [A Rede Local Aula 02 - Planejando Uma Rede](https://www.youtube.com/watch?v=RvU-vcbc0wQ&t=1001s) - OK <br>
-03 - [ Rede Local Aula 03 - Configurando Dispositivos](https://www.youtube.com/watch?v=qftyj7oCRXw&t=1334s) - ... <br>
+03 - [ Rede Local Aula 03 - Configurando Dispositivos](https://www.youtube.com/watch?v=qftyj7oCRXw&t=1334s) - OK <br>
 
 **Bitrate** 
 
