@@ -8,6 +8,7 @@
 [Configurar camera para gravar somente em movimento](https://www.youtube.com/watch?v=vLwUDujNLR0) <br>
 [Gravação por Movimento no DVR Intelbras - Veja o Passo a Passo](https://www.youtube.com/watch?v=jJUCLFyYdQs) <br>
 [Diferença entre DVR e NVR](https://www.youtube.com/watch?v=R2gYwSIgI6s) - [[BASE]] <br>
+[Qual Gravador de CFTV Escolher?](https://www.youtube.com/watch?v=in3qO9vUOzo) - [[BASE]] <br>
 
 **CONFIGURAÇÕES DVR GENERICOS**
 
