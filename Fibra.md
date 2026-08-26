@@ -1,6 +1,6 @@
 **Fibra**
 
-[Fibra Óptica para CFTV IP | AULA COMPLETA](https://www.youtube.com/watch?v=bM1xRKO1VrM) <br>
+[Fibra Óptica para CFTV IP | AULA COMPLETA](https://www.youtube.com/watch?v=bM1xRKO1VrM) - [[BASE]]] - OK <br>
 [CFTV IP VIA FIBRA ÓTICA TENDÊNCIA PARA 2023](https://www.youtube.com/watch?v=NaZZovATQWI) - [[BASE]] <br>
 [CFTV NA FIBRA ÓTICA FUTURO](https://www.youtube.com/watch?v=zKaSqGaw2jo) <br>
 [CFTV COM TRANSMISSÃO VIA FIBRA ÓPTICA](https://www.youtube.com/watch?v=roVaCYmBWYY) <br>
