@@ -9,5 +9,5 @@ Associado a [Hardware/Eletronica](https://github.com/Wanderson304/GSTI-Hardware/
 [DVR 8 canais liga mas não dá vídeo, placa DS-80145 REV 1.0, pensei que era processador mas não era](https://www.youtube.com/watch?v=O-25SozlKwg) <br>
 [DVR NÃO ESTA GRAVANDO E NÃO RECONHECE O HD](https://www.youtube.com/watch?v=W4MJN5obhLk&t=40s) <br>
 [DVR NÃO RECONHECE HD](https://www.youtube.com/watch?v=p_xZhJwhZkY) <br>
-[]() <br>
+[Algumas Câmeras Pararam? Aprenda a Resolver sem Ferramentas!](https://www.youtube.com/watch?v=pjgh6lidRWY) - [[BASE]] <br>
 []() <br>
