@@ -2,6 +2,7 @@
 
 Associado a [Hardware/Eletronica](https://github.com/Wanderson304/GSTI-Hardware/wiki/Eletr%C3%B4nica) <br>
 
+[Canal do dvr queimado](https://www.youtube.com/watch?v=jq9xQmbOeew) <br>
 [Conserto da placa do dvr Hikvision](https://www.youtube.com/watch?v=UMPItBvNr4M) <br>
 [Conserto DVR Intelbras](https://www.youtube.com/watch?v=lzQXBWZSx7Q) <br>
 [Conserto dvr Intelbras](https://www.youtube.com/watch?v=5r2xsZxvwMg&list=PL8ps0y9mJHrkK3b8XxG9lvETqBgrrXi-9&index=23) <br>
