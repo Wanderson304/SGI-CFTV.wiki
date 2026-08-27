@@ -11,4 +11,5 @@
 **Trobleshooting**
 
 [DVR não grava erro de HD intelbras](https://www.youtube.com/watch?v=y5U0zO2Budk) <br>
+[DVR NÃO RECONHECE HD](https://www.youtube.com/watch?v=p_xZhJwhZkY) <br>
 
