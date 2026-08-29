@@ -23,7 +23,7 @@
 [Acesso remoto usando DNS da Hikvision](https://www.udemy.com/course/cftv-ip-l/learn/lecture/41327140#overview) - [[BASE]] <br>
 [Acesso remoto P2P](https://www.udemy.com/course/cftv-ip-l/learn/lecture/41330226#overview) - [[BASE]] <br>
 
-**RTSP***
+**RTSP**
 
 [Descobrir RTSP de DVRs](https://www.youtube.com/watch?v=qMBOLJKC7Rk) - Em 14:30 - [[BASE]] <br>
 [Como encontrar o comando RTSP da câmera IP (2020)](https://www.youtube.com/watch?v=hPC1cH5AdS0) <br>
