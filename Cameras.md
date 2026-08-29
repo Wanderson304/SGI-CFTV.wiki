@@ -72,3 +72,7 @@ Classificação de resistência de câmeras:
 - IK-10 - Resistência a quedas e vandalismo <br>
 
 <img width="945" height="562" alt="image" src="https://github.com/user-attachments/assets/34012c10-4311-453e-b814-48cf0e78e625" />
+
+Identificação de nomeclatura de câmeras:
+
+<img width="708" height="525" alt="image" src="https://github.com/user-attachments/assets/26adacf0-9b43-4770-a7a2-d48efefe355f" />
