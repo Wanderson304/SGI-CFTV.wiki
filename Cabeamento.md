@@ -101,4 +101,5 @@ Outra opção d eusar o cabo RJ-45 para alimentação <br>
 - Para alimentação você pode usar o par marom para negativo e par verde para positivo
 - O par laranjá pode ser ignorado ou ocultado
 
-<img width="828" height="370" alt="image" src="https://github.com/user-attachments/assets/34a5080f-0293-4708-89d7-324a76cbe8e7" />
+<img width="687" height="465" alt="image" src="https://github.com/user-attachments/assets/ef9a7873-2029-4872-abd7-a73a34c35b26" />
+
