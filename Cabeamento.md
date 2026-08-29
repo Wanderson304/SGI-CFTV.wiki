@@ -97,4 +97,8 @@ Instalar conectar 1 câmera no cabo RJ-45 cat6 usando Video Balum e conector P4 
 
 Outra opção d eusar o cabo RJ-45 para alimentação <br>
 
+- Para dados você pode usar o par Azul.
+- Para alimentação você pode usar o par marom para negativo e par verde para positivo
+- O par laranjá pode ser ignorado ou ocultado
+
 <img width="828" height="370" alt="image" src="https://github.com/user-attachments/assets/34a5080f-0293-4708-89d7-324a76cbe8e7" />
