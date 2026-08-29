@@ -27,7 +27,11 @@
 
 Potencia/tecnologia de Switch PoE <br>
 
-- 802.3 af / Alimenta cameras de até 15.4w
-- 802.3 at / Alimenta cameras de até 30w
+- 802.3 af / Alimenta cameras de até 15.4w - Fonte [Técnico Paulo](https://www.youtube.com/watch?v=kok-DWC1jSo&t=30s) <br>
+- 802.3 at / Alimenta cameras de até 30w - Fonte [Técnico Paulo](https://www.youtube.com/watch?v=kok-DWC1jSo&t=30s) <br>
+
 <img width="717" height="185" alt="image" src="https://github.com/user-attachments/assets/bd6fc687-714a-40f8-8252-8dc82a9c7166" />
 
+Tabela de referencia <br>
+
+<img width="465" height="282" alt="image" src="https://github.com/user-attachments/assets/9bd6ef06-7d4f-4ed6-8927-4b9d99df2585" />
