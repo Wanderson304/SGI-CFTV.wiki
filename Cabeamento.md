@@ -95,3 +95,6 @@ Instalar conectar 1 câmera no cabo RJ-45 cat6 usando Video Balum e conector P4 
 
 <img width="925" height="740" alt="image" src="https://github.com/user-attachments/assets/965eed5f-8418-49ec-93d7-52eb50157100" />
 
+Outra opção d eusar o cabo RJ-45 para alimentação <br>
+
+<img width="828" height="370" alt="image" src="https://github.com/user-attachments/assets/34a5080f-0293-4708-89d7-324a76cbe8e7" />
