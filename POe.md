@@ -1,5 +1,6 @@
 **PoE**
 
+[Como funciona POE em câmeras IP? POE para CFTV IP - INTELBRAS - HIKVISION](https://www.youtube.com/watch?v=kok-DWC1jSo&t=30s) [[BASE]] - OK<br>
 [Como Funciona uma Câmera IP POE (Guia Completo)](https://www.youtube.com/watch?v=XRYaNP_R4bE) <br>
 [Câmera IP POE - Veja Como Funciona](https://www.youtube.com/watch?v=n5ZhTN-CpmU) <br>
 [Como funciona POE em câmeras IP? POE para CFTV IP - INTELBRAS - HIKVISION](https://www.youtube.com/watch?v=kok-DWC1jSo) <br>
