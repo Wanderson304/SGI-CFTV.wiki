@@ -83,6 +83,11 @@
 
 [DVR NÃO ESTA GRAVANDO E NÃO RECONHECE O HD](https://www.youtube.com/watch?v=W4MJN5obhLk) <br>
 
+Nomeclatura e identificação de DVRs
+
+<img width="590" height="475" alt="image" src="https://github.com/user-attachments/assets/90e14416-fbf1-48a7-869f-0470dfc5c5b0" />
+
+
 Painel DVR <br>
 [FONTE](https://cftvlucrativo.lovable.app/aula/l5) <br>
 
