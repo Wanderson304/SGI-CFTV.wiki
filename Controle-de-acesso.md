@@ -77,3 +77,7 @@
 [Incontrol Web controle de acesso](https://www.youtube.com/watch?v=5NScqJtAksE) <br>
 [Como Instalar Controle de Acesso Intelbras](https://www.youtube.com/watch?v=c1zBXXDtd6o) <br>
 
+**Outros**
+
+[Curso Controle de Acesso](https://hotmart.com/pt-br/marketplace/produtos/hagsxd-controle-de-acesso-dnmo8/H94212820I) <br>
+
