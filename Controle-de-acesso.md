@@ -63,12 +63,31 @@
 [Treinamento iDSecure Cloud](https://www.youtube.com/watch?v=nFagotnkvR4) <br>
 [Gestão de Equipamentos - iDSecure Cloud](https://www.youtube.com/watch?v=iUbeeqXtXoo&list=PLDr2iFNgzDL9oT1a6aEcZDe8EDZYvVxI2) <br>
 
+**Catracras Control ID**
+
+[Documentação Geral de catracas](https://www.controlid.com.br/controle-de-acesso/catraca/) <br>
+
+[Unboxing e Montagem da iDBlock Next BQC](https://www.youtube.com/watch?v=pbPVWsP63tY) -[[BASE]] <br>
+[INSTALANDO LEITOR FACIAL EM CATRACA ELETROMECANICA / LP AUTOMAÇÃO](https://www.youtube.com/watch?v=Qq3c6j6Im2A) -[[BASE]] <br>
+[Como configurar sua catraca iDBlock Next](https://www.youtube.com/watch?v=Iz0VFxYSop0) -[[BASE]] <br>
+[Esquema de ligação do leitor ID Face da Control ID em catracas TopData](https://www.youtube.com/shorts/w6kuKaM1AC0) <br>
+[LEITOR FACIAL CONTROL ID - INTEGRAÇÃO EM UMA CATRACA UNIVERSAL](https://www.youtube.com/watch?v=BfXYxlijT_8) <br>
+
+[instalação da catraca Control ID](https://www.youtube.com/shorts/yLYpYvbsRLA) <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
 **Intelbras**
 
 [Documentação Incontrol Web](https://manual-incontrol.intelbras.com.br/pt-BR/manual_pt-BR.html) <br>
 [Tutoriais | Software InControl](https://www.youtube.com/playlist?list=PLds5na9TX3-JPrCAtfSeTEOU9gFbEl1G_) - [[BASE]] <br>
 [Tutoriais | Software controle de acesso](https://www.youtube.com/playlist?list=PLds5na9TX3-IiqgAWeCBOjOk-bHRNs4QC) - [[BASE]] <br>
 
+[Controle de acesso reconhecimento face Intelbras SS1540, SS1550 e SS3540 BIO](https://www.youtube.com/watch?v=gP4lOX7qOlQ) <br>
 [Configure e opere o software Incontrol Web](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby9jdXJzb3Nfdmlldy5hc3AmQ3Vyc29JRD02MzQ4Jmt0X2RpZGF4aXM9dG9w) <br>
 [Controle de acesso Intelbras - Aprenda a instalar do ZERO](https://www.udemy.com/course/fechadura-eletroima-com-controle-de-acesso-do-zero/?srsltid=AfmBOop8i7GHCor80dBhFC2cf5fereNOQVFqzzT_4kRtKHaqxcwJBRVa) <br>
 [InControl WEB](https://www.youtube.com/watch?v=ujvWBk4bbnQ) <br>
@@ -79,5 +98,6 @@
 
 **Outros**
 
+[Curso Instalação de Catraca e Torniquite de Acesso](https://hotmart.com/pt-br/marketplace/produtos/instalacao-de-catraca-e-torniquite-de-acesso/G103805001O) <br>
 [Curso Controle de Acesso](https://hotmart.com/pt-br/marketplace/produtos/hagsxd-controle-de-acesso-dnmo8/H94212820I) <br>
 
