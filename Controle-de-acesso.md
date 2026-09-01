@@ -73,13 +73,10 @@
 [Esquema de ligação do leitor ID Face da Control ID em catracas TopData](https://www.youtube.com/shorts/w6kuKaM1AC0) <br>
 [LEITOR FACIAL CONTROL ID - INTEGRAÇÃO EM UMA CATRACA UNIVERSAL](https://www.youtube.com/watch?v=BfXYxlijT_8) <br>
 
-[instalação da catraca Control ID](https://www.youtube.com/shorts/yLYpYvbsRLA) <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[Instalação da catraca Control ID](https://www.youtube.com/shorts/yLYpYvbsRLA) <br>
+[INSTALAÇÃO DO LEITOR FACIAL Hikvision DS-K1T673DX NA CATRACA iDBLOCK Controlid com - Invitec](https://www.youtube.com/watch?v=ZIQgf2Zoobs) <br>
+[Catraca iDBLOCK teste funcionamento comando e secbox](https://www.youtube.com/shorts/7QsVwwOaNRI) <br>
+[Como Cadastrar e Controlar Catracas Control iD no ssUP | Passo a Passo](https://www.youtube.com/watch?v=ftmglvxMVGs) - [[BASE]]<br>
 
 **Intelbras**
 
@@ -89,7 +86,9 @@
 
 [Controle de acesso reconhecimento face Intelbras SS1540, SS1550 e SS3540 BIO](https://www.youtube.com/watch?v=gP4lOX7qOlQ) <br>
 [Configure e opere o software Incontrol Web](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby9jdXJzb3Nfdmlldy5hc3AmQ3Vyc29JRD02MzQ4Jmt0X2RpZGF4aXM9dG9w) <br>
+[Teste real do SS 3540 MF FACE BIO EX da Intelbras](https://www.youtube.com/watch?v=6B1t87kTUnE) <br>
 [Controle de acesso Intelbras - Aprenda a instalar do ZERO](https://www.udemy.com/course/fechadura-eletroima-com-controle-de-acesso-do-zero/?srsltid=AfmBOop8i7GHCor80dBhFC2cf5fereNOQVFqzzT_4kRtKHaqxcwJBRVa) <br>
+
 [InControl WEB](https://www.youtube.com/watch?v=ujvWBk4bbnQ) <br>
 [Incontrol Web Software Gratuito Controle de Acesso - Parte 1](https://www.youtube.com/watch?v=pkJWsQxo2QI) <br>
 [Incontrol Web Software Gratuito Controle de Acesso - Parte 2](https://www.youtube.com/watch?v=0KixmS4xhVY) <br>
