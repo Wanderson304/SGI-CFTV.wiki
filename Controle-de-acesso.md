@@ -27,8 +27,8 @@
 [Unboxing - iDFace Ponto](https://www.youtube.com/watch?v=oKupa3byeaU&list=PLDr2iFNgzDL_OoQqkal9kscDIlDqGbI-W) - OK <br>
 [Como instalar o iDFace da ControliD simples e fácil](https://www.youtube.com/watch?v=Em9HBAIkJJo) - [[BASE]] - OK <br>
 [Como instalar o iDFace da ControliD simples e fácil - Opção 2](https://www.youtube.com/watch?v=wmBYf845mhE)  - OK <br>
-[Reset iDFace para padrão de fabrica](https://www.youtube.com/shorts/dTmZqoqxzBg) - ... <br>
-[Reboot de contoladora iDFace Control iD travada na tela de carregamento](https://www.youtube.com/shorts/JWdgVQO2wOQ) <br>
+[Reset iDFace para padrão de fabrica](https://www.youtube.com/shorts/dTmZqoqxzBg) - OK <br>
+[Reboot de contoladora iDFace Control iD travada na tela de carregamento](https://www.youtube.com/shorts/JWdgVQO2wOQ) - ... <br>
 
 [Lançamento Control id! IdAccess pro quad core](https://www.youtube.com/watch?v=JF2dh2VwqbI) <br>
 [Controle de Acesso iDAccess Nano Control iD](https://www.youtube.com/watch?v=CgGnfLAr-o4) <br>
