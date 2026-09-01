@@ -15,6 +15,8 @@ Associado a [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Har
 [Identificação de fios de dados e alimentação no cabo RJ-45](https://www.youtube.com/watch?v=VKEwKI8ptDY&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=6) - Descobrir a forma correta de usar no video Balum e P4 - [[BASE]] <br>
 [Instalando duas câmeras na mesma fonte adaptadora](https://www.youtube.com/watch?v=XcPAP8KGjDM&list=PLctaUi4S7T1f_VLqg8mA3gNsJoLRw6643&index=6) - A fonte precisa suportar duas câmeras, minimo 5 amperes -  [[BASE]] <br>
 
+Siga para [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fontes-Chaveadas) <br>
+
 **Aterramento**
 
 [INTERFERÊNCIA NO CFTV LUP DE ATERRAMENTO](https://www.youtube.com/watch?v=Dsu41Gwmn08) - [[BASE]] <br>
