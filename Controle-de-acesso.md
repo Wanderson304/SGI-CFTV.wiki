@@ -66,6 +66,7 @@
 **Catracras Control ID**
 
 [Documentação Geral de catracas](https://www.controlid.com.br/controle-de-acesso/catraca/) <br>
+[Arquitetura Catraca iDBlock Next BQ](https://chatgpt.com/s/p_6a967f7889648191a5181c1ba996d7c8) - [[BASE]] <br>
 
 [Unboxing e Montagem da iDBlock Next BQC](https://www.youtube.com/watch?v=pbPVWsP63tY) -[[BASE]] <br>
 [INSTALANDO LEITOR FACIAL EM CATRACA ELETROMECANICA / LP AUTOMAÇÃO](https://www.youtube.com/watch?v=Qq3c6j6Im2A) -[[BASE]] <br>
