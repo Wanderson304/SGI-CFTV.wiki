@@ -9,3 +9,4 @@
 [Manuala vancado](https://www.youtube.com/@manualavancado) - [[BASE]] <br>
 [Aprenda CFTV](https://www.youtube.com/@AprendaCFTV) <br>
 [Giga sScurity](https://www.gigasecurity.com.br/index.php) <br>
+[Brascontel](https://www.instagram.com/brascontel/?hl=pt-br) - Treinamentos presenciais <br>
