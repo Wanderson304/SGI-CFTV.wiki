@@ -103,8 +103,10 @@ Outra opção de usar o cabo RJ-45 para alimentação <br>
 
 <img width="687" height="465" alt="image" src="https://github.com/user-attachments/assets/ef9a7873-2029-4872-abd7-a73a34c35b26" />
 
-Modelo de conector BNC <br>
+Modelo de conector BNC + cabo de alimentação <br>
 
 <img width="535" height="244" alt="image" src="https://github.com/user-attachments/assets/4c5fb103-5a8f-42bf-ac75-85fb529f348a" /> <br>
 <img width="667" height="366" alt="image" src="https://github.com/user-attachments/assets/974de2ea-bc0f-4085-9f12-86e0bd468952" /> <br>
+<img width="603" height="258" alt="image" src="https://github.com/user-attachments/assets/6873b32f-5618-42f7-84f8-1fdfe0bbfc51" /> <br>
+
 
