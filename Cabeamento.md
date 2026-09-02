@@ -95,7 +95,7 @@ Instalar conectar 1 câmera no cabo RJ-45 cat6 usando Video Balum e conector P4 
 
 <img width="925" height="740" alt="image" src="https://github.com/user-attachments/assets/965eed5f-8418-49ec-93d7-52eb50157100" />
 
-Outra opção d eusar o cabo RJ-45 para alimentação <br>
+Outra opção de usar o cabo RJ-45 para alimentação <br>
 
 - Para dados você pode usar o par Azul.
 - Para alimentação você pode usar o par marom para negativo e par verde para positivo
@@ -103,3 +103,6 @@ Outra opção d eusar o cabo RJ-45 para alimentação <br>
 
 <img width="687" height="465" alt="image" src="https://github.com/user-attachments/assets/ef9a7873-2029-4872-abd7-a73a34c35b26" />
 
+Modelo de conector BNC <br>
+
+<img width="535" height="244" alt="image" src="https://github.com/user-attachments/assets/4c5fb103-5a8f-42bf-ac75-85fb529f348a" />
