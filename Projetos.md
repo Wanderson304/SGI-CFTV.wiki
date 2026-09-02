@@ -8,6 +8,7 @@
 
 [Projeto real de Cameras IP - Intelbras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NTAxMCZpZF90dXJtYT01MDU4JmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MiZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) - Dimensionamento de Câmeras - [[MODELO]] - OK <br>
 [Projeto Instalação de Câmeras CFTV](https://www.youtube.com/watch?v=uW9OJE2KR5E&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx) - Uso de cabo de rede - [[MODELO]] - OK <br>
+[Instalação Completa do kit DVR Intelbras MHDX, Instalação de câmera no DVR](https://www.youtube.com/watch?v=zfQk-e8WtaI) - [[MODELO]] - OK 
 [Como Instalar e configurar de DVR Intelbras e monitoramento pelo celular , CAMERA IP](https://www.youtube.com/watch?v=gAxi9_FMhS0) - [[MODELO]] - OK <br>
 [Como instalar câmera IP da Intelbras | Passo a Passo | Racker, Switch PoE e Configuração de NVR](https://www.youtube.com/watch?v=_LnPyLmg9NE&t=66s) - [[MODELO]] - OK <br>
 
