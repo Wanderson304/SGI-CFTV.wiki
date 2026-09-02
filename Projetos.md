@@ -11,6 +11,7 @@
 [Instalação Completa do kit DVR Intelbras MHDX, Instalação de câmera no DVR](https://www.youtube.com/watch?v=zfQk-e8WtaI) - [[MODELO]] - OK  <br>
 [Como Instalar e configurar de DVR Intelbras e monitoramento pelo celular , CAMERA IP](https://www.youtube.com/watch?v=gAxi9_FMhS0) - [[MODELO]] - OK <br>
 [Como instalar câmera IP da Intelbras | Passo a Passo | Racker, Switch PoE e Configuração de NVR](https://www.youtube.com/watch?v=_LnPyLmg9NE&t=66s) - [[MODELO]] - OK <br>
+[Como Instalar Câmeras de Segurança CFTV: Passo a Passo Completo 2026](https://www.youtube.com/watch?v=BlKWNn9rdAo&t=354s) - [[MODELO]] - OK 
 
 _**Analogico**_
 
