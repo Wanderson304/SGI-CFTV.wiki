@@ -13,8 +13,9 @@
 [Instalar Camera Fish](https://www.facebook.com/share/r/1AkAGriaEE/) <br>
 [Cameras hikvision Speed Dome (Panorâmica)](https://www.facebook.com/share/r/19FT3n3Nws/) - [[BASE]] <br>
 
-[Como instalar camera Dome - Parte 1](https://www.youtube.com/watch?v=9aUzuKYvD6U&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=2) - [[BASE]] <br>
-[Como instalar camera Dome - Parte 2](https://www.instagram.com/reel/DcSG_zdBrjS/?utm_source=ig_web_copy_link&igsi=NTc4MTIwNjQ2YQ==) - [[BASE]] <br>
+[Como instalar camera Dome - Exemplo 1](https://www.youtube.com/watch?v=9aUzuKYvD6U&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=2) - [[BASE]] <br>
+[Como instalar camera Dome - Exemplo 2](https://www.instagram.com/reel/DcSG_zdBrjS/?utm_source=ig_web_copy_link&igsi=NTc4MTIwNjQ2YQ==) - [[BASE]] <br>
+[Como instalar camera Dome - Exemplo 3](https://www.instagram.com/reel/DcyFILXBqP6/?utm_source=ig_web_copy_link&igsi=NTc4MTIwNjQ2YQ==) - [[BASE]] <br>
 
 [Instalar câmera canhão - camera em cima da caxa organizadora](https://www.youtube.com/watch?v=VKEwKI8ptDY&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=6) <br>
 [Instalar câmera canhão - Intelbras - Parte 1](https://www.youtube.com/watch?v=HVemyvww2y8&t=163s) - [[BASE]] <br>
