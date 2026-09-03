@@ -26,8 +26,8 @@ _**Analogico**_
 [Monte um Sistema de Segurança com 4 Câmeras Gastando Pouco](https://www.youtube.com/watch?v=EnEnmRHqTm8) - Todos os componentes - [[BASE]] - OK <br>
 [Curso de CFTV – Montando conectores e cabos (Modelos)](https://www.youtube.com/playlist?list=PLctaUi4S7T1f_VLqg8mA3gNsJoLRw6643) - [[BASE]] - OK <br>
 [Instalação Completa do kit DVR Intelbras MHDX, Instalação de câmera no DVR](https://www.youtube.com/watch?v=zfQk-e8WtaI) - OK <br>
-[Como Ligar Câmeras em Longas Distâncias (Guia Completo)](https://www.youtube.com/watch?v=qY2sGvHaCIM&t=2s) - ... <br>
-[Instalação de Câmera de Segurança: Antes e Depois – Usando Cabo Coaxial 4mm PRO Condutti](https://www.youtube.com/watch?v=Te-PZiL6DnY) <br>
+[Como Ligar Câmeras em Longas Distâncias (Guia Completo)](https://www.youtube.com/watch?v=qY2sGvHaCIM&t=2s) - OK <br>
+[Instalação de Câmera de Segurança: Antes e Depois – Usando Cabo Coaxial 4mm PRO Condutti](https://www.youtube.com/watch?v=Te-PZiL6DnY) - ... <br>
 [Curso de CFTV](https://www.youtube.com/playlist?list=PLctaUi4S7T1f_VLqg8mA3gNsJoLRw6643) - [[BASE]] - OK <br>
 
 _**IP**_
