@@ -4,3 +4,4 @@
 [Storage and Network Calculator](https://tools.hikvision.com/calculatorTool/#/) - Calcular o consumo de rede usado pelas câmeras - Online<br>
 [Storage and Network Calculator](https://www.hikvisioneurope.com/uk/portal/?dir=portal/Software/Software%20Tools/Storage%20and%20Network%20Calculator/V1.0.0.3) - App <br>
 [Calculadora de bitrite](https://www.intelbras.com/pt-br/software-intelbras-calculo-de-hd) - [[MUITO IMPORTANTE]] <br>
+[CCTV TEST](https://www.mercadolivre.com.br/testador-de-camera-ip-ipc-5100-plus-8mp-ahd-cvi-tvi-cvbs/p/MLB2059005489?pdp_filters=item_id:MLB5871807090#is_advertising=true&searchVariation=MLB2059005489&backend_model=search-backend;EQ:MONITOR%20CFTV&be_origin=backend&position=1&search_layout=grid&type=pad&tracking_id=b7c10262-52e8-440a-928b-3fd1fc942fd0&ad_domain=VQCATCORE_LST&ad_position=1&ad_click_id=MzA2YWE3NmMtNTY2Zi00NTNhLWIyMDktZDQyMjNhOWMzMDBj) <br>
