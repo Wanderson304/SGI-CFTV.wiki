@@ -1,5 +1,7 @@
 **Fibra**
 
+Associado a [Redes FTTH/Adptadores e Conversores](https://github.com/Wanderson304/GSTI-Redes-FTTH/wiki/Adptadores-e-Conversores) <br>
+
 [Fibra Óptica para CFTV IP | AULA COMPLETA](https://www.youtube.com/watch?v=bM1xRKO1VrM) - [[BASE]] - OK <br>
 [CFTV IP VIA FIBRA ÓTICA TENDÊNCIA PARA 2023](https://www.youtube.com/watch?v=NaZZovATQWI) - [[BASE]] <br>
 [CFTV NA FIBRA ÓTICA FUTURO](https://www.youtube.com/watch?v=zKaSqGaw2jo) <br>
