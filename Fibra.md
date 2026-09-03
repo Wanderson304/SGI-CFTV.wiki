@@ -23,6 +23,7 @@
 **Projetos**
 
 [FIBRA ÓPTICA PARA CFTV 😃 PASSO A PASSO COM CONECTOR DE CAMPO](https://www.youtube.com/watch?v=LbXtWsDPvAY&t=29s) - [[BASE]] <br>
+[Como Ligar Câmeras em Longas Distâncias (Guia Completo)](https://www.youtube.com/watch?v=qY2sGvHaCIM&t=2s) <br>
 [Como instalar câmera IP com fibra óptica](https://www.youtube.com/watch?v=wtMmxF4O5iM) <br>
 [Como Instalar uma Câmera IP com Fibra Óptica](https://www.youtube.com/watch?v=3hzK_OwQbSU) <br>
 [Como instalar câmeras IP com fibra óptica](https://www.youtube.com/watch?v=R6xVujNi4tI) <br>
