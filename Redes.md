@@ -30,7 +30,7 @@ Servidor NTP para câmeras: a.ntp.br / Porta 123 / Tempo de atualização 60 seg
 
 Modelo de rede/infra de CFTV
 
-[[Obs:]] Interligar o NRV no Switch pela porta Lan] <br>
+[[Obs:]] Interligar o NRV no Switch pela porta Lan <br>
 
 <img width="841" height="631" alt="image" src="https://github.com/user-attachments/assets/4bc5765e-ecd7-43ee-a5c6-3548b65cf78c" />
 
