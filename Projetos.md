@@ -38,7 +38,7 @@ _**IP**_
 [Fibra Óptica para CFTV IP | AULA COMPLETA](https://www.youtube.com/watch?v=bM1xRKO1VrM) - [[BASE]] - OK <br>
 [Como instalar um NVR PoE | MDX LITE](https://www.youtube.com/watch?v=0gx1MHXpjHg) - [[BASE]] - OK <br>
 [Como INSTALAR CFTV CÂMERAS de SEGURANÇA IP](https://www.youtube.com/watch?v=l9qzXnY64ZM&t=81s) - OK <br>
-[Como Ligar Câmeras em Longas Distâncias (Guia Completo)](https://www.youtube.com/watch?v=qY2sGvHaCIM&t=27s) <br>
+[Como Ligar Câmeras em Longas Distâncias (Guia Completo)](https://www.youtube.com/watch?v=qY2sGvHaCIM&t=27s) - OK <br>
 [Como instalar câmera IP no Switch e NVR da Hikvision](https://www.youtube.com/watch?v=-0NTTeJU034) - ... <br>
 [Como instalar câmera IP da Intelbras | Passo a Passo](https://www.youtube.com/watch?v=_LnPyLmg9NE&t=23s) <br>
 
