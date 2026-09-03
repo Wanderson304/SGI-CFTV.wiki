@@ -55,11 +55,7 @@
 
 **Rack**
 
-[RACK PARA CFTV ANALÓGICO](https://www.youtube.com/watch?v=L1mb-aofm8o) - [[BASE]] <br>
-[Tutorial completo como montar rack para sistema de câmeras](https://www.youtube.com/shorts/2j7xte7RZFc) <br>
-[Organizando rack de CFTV](https://www.youtube.com/shorts/MoUY01WPJ0Y) <br>
-[Rack Vertical da Metal Nobre aqui na Di Pauli](https://www.youtube.com/shorts/dXS4XJiR2QM) - [[BASE]] <br>
-[Rack vertical Intelbras organizado](https://www.youtube.com/shorts/2EiMUPFw7Ko) - [[BASE]] <br>
+Associado a [GSTI-Redes/RACK](https://github.com/Wanderson304/GSTI-Redes/wiki/RACK) <br>
 
 **Anotações**
 
