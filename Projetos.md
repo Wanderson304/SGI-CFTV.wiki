@@ -40,7 +40,7 @@ _**IP**_
 [Como INSTALAR CFTV CÂMERAS de SEGURANÇA IP](https://www.youtube.com/watch?v=l9qzXnY64ZM&t=81s) - OK <br>
 [Como Ligar Câmeras em Longas Distâncias (Guia Completo)](https://www.youtube.com/watch?v=qY2sGvHaCIM&t=27s) - OK <br>
 [Como instalar câmera IP no Switch e NVR da Hikvision](https://www.youtube.com/watch?v=-0NTTeJU034) - OK <br>
-[Como instalar câmera IP da Intelbras | Passo a Passo](https://www.youtube.com/watch?v=_LnPyLmg9NE&t=23s) - ... <br>
+[Como instalar câmera IP da Intelbras | Passo a Passo](https://www.youtube.com/watch?v=_LnPyLmg9NE&t=23s) - OK <br>
 
 
 [Como instalar câmeras em Elevadores? Dicas Importantes](https://cftvlucrativo.lovable.app/aula/l14) <br>
