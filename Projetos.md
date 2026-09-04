@@ -13,6 +13,7 @@
 [Como instalar câmera IP da Intelbras | Passo a Passo | Racker, Switch PoE e Configuração de NVR](https://www.youtube.com/watch?v=_LnPyLmg9NE&t=66s) - [[MODELO]] - OK <br>
 [Como Instalar Câmeras de Segurança CFTV: Passo a Passo Completo 2026](https://www.youtube.com/watch?v=BlKWNn9rdAo&t=354s) - [[MODELO]] - OK  <br>
 [Instalação de Câmera de Segurança: Usando Cabo Coaxial 4mm PRO Condutti](https://www.youtube.com/watch?v=Te-PZiL6DnY) - Modelo de infra/Conduinte - [[MODELO]] - OK 
+[PADRÃO PROFISSIONAL PARA CFTV IP QUE DOBRA A VIDA ÚTIL (20 câmeras) ](https://www.youtube.com/watch?v=OZhg45QG2bo) - [[MODELO]] - OK <br>
 
 _**Analogico**_
 
