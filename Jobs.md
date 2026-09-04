@@ -6,3 +6,4 @@
 - Gerente Técnico de Segurança Eletrônica - [[FOCO]] <br>
 - Coordenador de Segurança Eletrônica - [[FOCO]] 
 - Coordenador de Central de Monitoramento CFTV <br>
+- Coordenador de Segurança Patrimonial <br>
