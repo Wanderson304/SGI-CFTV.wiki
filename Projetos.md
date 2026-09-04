@@ -1,5 +1,7 @@
 **Projetos**
 
+[Planilha de dimensionamento de Projetos de CFTV](https://www.segurancaeletronicapro.com.br/) <br>
+
 [Como ESCOLHER a Câmera CERTA para seu PROJETO?](https://www.youtube.com/watch?v=RdNScN5J-pI) <br>
 [MasterClass CFTVIP: Escolha os dispositivos ideal para o seu projeto](https://www.youtube.com/watch?v=0rVtlp950J4) [[MODELO]] <br>
 [Orientações sobre uso de sistemas Intelbras em projetos de Pequeno Porte](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk0OCZpZF90dXJtYT00OTk2JmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) - Pequeno Porte - [[BASE]] <br>
