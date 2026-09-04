@@ -14,6 +14,7 @@
 [RESISTÊNCIA DE CÂMERAS CFTV](https://www.youtube.com/watch?v=0_9qBqVmuAU&list=PLQlvG1dUosStlEUV5BZ2FFKwRen3DkQ1s&index=7) - Classificação <br>
 [As 7 Melhores Câmeras de Segurança Externas para Comprar em 2026 (Guia Completo)](https://www.youtube.com/watch?v=L1VGnmsfqWM) - [[BASE]] - OK <br>
 [Como alterar tecnologia de câmera de segurança XVI/TVI/CVI/CVBS pelo menu UTC através do DVR](https://www.youtube.com/watch?v=1y3nqaXGYk4) - OK <br>
+[DICA cameras de segurança intelbras! qual a diferença das cameras VHD - VHL - VHC?](https://www.youtube.com/watch?v=GnVjQ0ooz9g) - [[BASE]] - OK <br>
 
 **Lentes de cameras**
 
