@@ -38,8 +38,8 @@
 [Série IDClass](https://www.youtube.com/watch?v=or-IuFddjwE&list=PLbXsh02WDukW54buNilluAwzkkJcbdyj7) - [[BASE]] - OK  <br>
 
 [Instalação completa do iDFlex Control iD - DC SECURITY](https://www.youtube.com/watch?v=r39u-4gYPRY) - [[base]] - OK <br>
-[Instalação e configuração do iDFlex](https://www.youtube.com/watch?v=viMNLaqjQUE&list=PLDr2iFNgzDL-zHGzRjUnSEHpbEjbJdjjd) - ... <br>
-[Configurando IDFace no software de controle de acesso](https://www.youtube.com/watch?v=kQJuNfGZnng) <br>
+[Instalação e configuração do iDFlex](https://www.youtube.com/watch?v=viMNLaqjQUE&list=PLDr2iFNgzDL-zHGzRjUnSEHpbEjbJdjjd) - [[base]] - OK <br>
+[Configurando IDFace no software de controle de acesso](https://www.youtube.com/watch?v=kQJuNfGZnng) - ... <br>
 
 [Treinamento Linha de Acesso Control iD](https://www.youtube.com/watch?v=Ej9c8Bz4KQs) <BR>
 [Como instalar o iDFace da ControliD com Reconhecimento Facial- Digimatec](https://www.youtube.com/watch?v=4sqr3itz8uU) <br>
