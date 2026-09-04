@@ -10,6 +10,10 @@
 [REDES PARA CFTV | COMO RESOLVER PROBLEMAS COMUNS](https://www.youtube.com/watch?v=0q9noO5fa58) <br>
 [Exemplo de rede para CFTV](https://www.youtube.com/watch?v=kHUdl1b5ffs) - [[BASE]] <br>
 
+[Dimensionamento de Roteadores para CFTV IP: Dicas Práticas e Bate-Papo Técnico](https://www.youtube.com/watch?v=8fOdBgGFgRE) <br>
+[Dimensionamento de Roteadores para CFTV IP: Dicas Práticas e Bate-Papo Técnico - Parte 2](https://www.youtube.com/watch?v=B6cFzZRiamI&t=463s) <br>
+[Dimensionamento de Roteadores para CFTV IP: Dicas Práticas e Bate-Papo Técnico - Parte 3 (Final)](https://www.youtube.com/watch?v=SjzsDGPiDdM) <br>
+
 01 - [A Rede Local Aula 01 - Introdução a redes e consumo de banda de dados](https://www.youtube.com/watch?v=uR8Tn-3QloQ) - OK <br>
 02 - [A Rede Local Aula 02 - Planejando Uma Rede](https://www.youtube.com/watch?v=RvU-vcbc0wQ&t=1001s) - OK <br>
 03 - [ Rede Local Aula 03 - Configurando Dispositivos](https://www.youtube.com/watch?v=qftyj7oCRXw&t=1334s) - OK <br>
