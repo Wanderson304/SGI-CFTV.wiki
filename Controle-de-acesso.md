@@ -23,7 +23,7 @@
 [IDface configurações de redes](https://www.youtube.com/watch?v=8KWqqxwl3EE&list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG&index=3) - [[BASE]] - OK <br>
 [Restaurar configurações de fábrica](https://www.youtube.com/watch?v=nmtRpVY-90w&list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG&index=4) - [[BASE]] - OK <br>
 [Série ControlID IDFACE](https://www.youtube.com/watch?v=Km6MosIbtEo&list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG) - [[BASE]] - OK <br>
-[Configurando e gerenciamento do IDFace no software de controle de acesso](https://www.youtube.com/watch?v=kQJuNfGZnng) - [[BASE]] - ... <br>
+[Configurando e gerenciamento do IDFace no software de controle de acesso e Software Superlogica](https://www.youtube.com/watch?v=kQJuNfGZnng) - [[BASE]] - OK <br>
 
 [Webinar Controle de Acesso com Reconhecimento Facial](https://www.youtube.com/watch?v=FgiG_DiOCh8) - OK <br>
 [Unboxing - iDFace Ponto](https://www.youtube.com/watch?v=oKupa3byeaU&list=PLDr2iFNgzDL_OoQqkal9kscDIlDqGbI-W) - OK <br>
