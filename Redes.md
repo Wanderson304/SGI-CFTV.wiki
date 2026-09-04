@@ -7,6 +7,7 @@
 [Como funciona POE em câmeras IP? POE para CFTV IP - INTELBRAS - HIKVISION](https://www.youtube.com/watch?v=kok-DWC1jSo&t=30s) - [[BASE]] <br>
 [Serviços avançados de rede do DVRS/NVR e Cameras](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MiZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
 [Tudo sobre Redes Wi-Fi para empresas (Treinamento completo)](https://cftvlucrativo.lovable.app/aula/l13) - [[BASE]] <br>
+[REDES PARA CFTV | COMO RESOLVER PROBLEMAS COMUNS](https://www.youtube.com/watch?v=0q9noO5fa58) <br>
 
 01 - [A Rede Local Aula 01 - Introdução a redes e consumo de banda de dados](https://www.youtube.com/watch?v=uR8Tn-3QloQ) - OK <br>
 02 - [A Rede Local Aula 02 - Planejando Uma Rede](https://www.youtube.com/watch?v=RvU-vcbc0wQ&t=1001s) - OK <br>
