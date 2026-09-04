@@ -38,10 +38,10 @@
 [Controle de Acesso iDAccess Nano Control iD](https://www.youtube.com/watch?v=CgGnfLAr-o4) - OK  <br>
 [Série IDClass](https://www.youtube.com/watch?v=or-IuFddjwE&list=PLbXsh02WDukW54buNilluAwzkkJcbdyj7) - [[BASE]] - OK  <br>
 
-[Instalação completa do iDFlex Control iD - DC SECURITY](https://www.youtube.com/watch?v=r39u-4gYPRY) - [[base]] - OK <br>
-[Instalação e configuração do iDFlex](https://www.youtube.com/watch?v=viMNLaqjQUE&list=PLDr2iFNgzDL-zHGzRjUnSEHpbEjbJdjjd) - [[base]] - OK <br>
+[Instalação completa do iDFlex Control iD - DC SECURITY](https://www.youtube.com/watch?v=r39u-4gYPRY) - [[BASE]] - OK <br>
+[Instalação e configuração do iDFlex](https://www.youtube.com/watch?v=viMNLaqjQUE&list=PLDr2iFNgzDL-zHGzRjUnSEHpbEjbJdjjd) - [[BASE]] - OK <br>
 
-[Treinamento Linha de Acesso Control iD](https://www.youtube.com/watch?v=Ej9c8Bz4KQs) <BR>
+[Treinamento Linha de Acesso Control iD](https://www.youtube.com/watch?v=Ej9c8Bz4KQs) - ... <br>
 [Como instalar o iDFace da ControliD com Reconhecimento Facial- Digimatec](https://www.youtube.com/watch?v=4sqr3itz8uU) <br>
 [COMO INSTALAR um controle de acesso](https://www.youtube.com/playlist?list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG) <br>
 
