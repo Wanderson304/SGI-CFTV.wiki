@@ -42,10 +42,9 @@ _**IP**_
 [Como instalar câmera IP no Switch e NVR da Hikvision](https://www.youtube.com/watch?v=-0NTTeJU034) - OK <br>
 [Como instalar câmera IP da Intelbras | Passo a Passo](https://www.youtube.com/watch?v=_LnPyLmg9NE&t=23s) - OK <br>
 
-
 [Como instalar câmeras em Elevadores? Dicas Importantes - parte 1](https://cftvlucrativo.lovable.app/aula/l14) - OK <br>
-[Como instalar câmeras em Elevadores? Dicas Importantes - parte 2](https://www.youtube.com/watch?v=sDwRnDZ88ZM) - ... <br>
-[COMO INSTALAR CÂMERA NO ELEVADOR SEM FIO USANDO RÁDIO APC 5A-15 INTELBRAS](https://www.youtube.com/watch?v=2ECJdq_Jeu0) <br>
+[Como instalar câmeras em Elevadores? Dicas Importantes - parte 2](https://www.youtube.com/watch?v=sDwRnDZ88ZM) - OK <br>
+[COMO INSTALAR CÂMERA NO ELEVADOR SEM FIO USANDO RÁDIO APC 5A-15 INTELBRAS](https://www.youtube.com/watch?v=2ECJdq_Jeu0) - ... <br>
 
 [Instalação de câmeras com cabo de rede a longa distancia video 1](https://www.youtube.com/watch?v=8FiZ5HSvaD8) - [[BASE]] <br>
 [Instalação de câmeras com cabo de rede a longa distancia video 2](https://www.youtube.com/watch?v=AiVv1e5Pim4) - [[BASE]] <br>
