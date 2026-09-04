@@ -34,7 +34,7 @@
 [Reboot de contoladora iDFace Control iD travada na tela de carregamento](https://www.youtube.com/shorts/JWdgVQO2wOQ) - [[BASE]] - OK <br>
 
 [Lançamento Control id! IdAccess pro quad core](https://www.youtube.com/watch?v=JF2dh2VwqbI) - OK <br>
-[Controle de Acesso iDAccess Nano Control iD](https://www.youtube.com/watch?v=CgGnfLAr-o4) - ... <br>
+[Controle de Acesso iDAccess Nano Control iD](https://www.youtube.com/watch?v=CgGnfLAr-o4) - OK  <br>
 
 [Instalação completa do iDFlex Control iD - DC SECURITY](https://www.youtube.com/watch?v=r39u-4gYPRY) <br>
 [Instalação e configuração do iDFlex](https://www.youtube.com/watch?v=viMNLaqjQUE&list=PLDr2iFNgzDL-zHGzRjUnSEHpbEjbJdjjd) <br>
