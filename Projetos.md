@@ -48,7 +48,7 @@ _**IP**_
 
 [Instalação de câmeras com cabo de rede a longa distancia video - 300 metros - Parte 1](https://www.youtube.com/watch?v=8FiZ5HSvaD8) - [[BASE]] - OK<br>
 [Instalação de câmeras com cabo de rede a longa distancia video - 300 metros - Parte 2](https://www.youtube.com/watch?v=AiVv1e5Pim4) - [[BASE]] - ... <br>
-[PADRÃO PROFISSIONAL PARA CFTV IP QUE DOBRA A VIDA ÚTIL](https://www.youtube.com/watch?v=OZhg45QG2bo) - [[BASE]] <br>
+[PADRÃO PROFISSIONAL PARA CFTV IP QUE DOBRA A VIDA ÚTIL (20 câmeras) ](https://www.youtube.com/watch?v=OZhg45QG2bo) - [[BASE]] <br>
 
 Modelo de projeto com PoE <br>
 
