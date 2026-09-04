@@ -1,6 +1,6 @@
 **Switch**
 
-[Switch como escolher corretamente](https://www.youtube.com/watch?v=FFw5Z77SEM8) - [[BASE]] <br>
+[Switch como escolher corretamente e dimensionamento de redes](https://www.youtube.com/watch?v=FFw5Z77SEM8) - [[BASE]] <br>
 [Como Funciona um Switch POE](https://www.youtube.com/watch?v=XDa0HvLhY48) <br>
 [Como liga câmera IP com Swit poe Passivo 12v ou 48v](https://www.youtube.com/watch?v=eF8Pjm0zFZc) <br>
 [Switch POE 12v para câmeras IP](https://www.youtube.com/shorts/aEwkZa6tRCI) <br>
