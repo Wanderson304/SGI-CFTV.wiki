@@ -4,7 +4,7 @@
 
 **Control ID**
 
-[[Obs:]] Foco em iDFace, iDAccess Pro, iDFlex, Idclass e IdFace Max
+[[Obs:]] Foco em iDFace, iDAccess Pro, iDFlex, Idclass, IdFace Max e Controlid RHID <br>
 
 [Documentação geral](https://www.controlid.com.br/en/access-control/) <br>
 [Documentação iDface](https://www.controlid.com.br/docs/idface-pt/primeiros-passos/) <br>
@@ -69,6 +69,9 @@
 [Como cadastrar pessoas no iDSecure](https://www.youtube.com/watch?v=h3JwGzyq46s) <br>
 [Treinamento iDSecure Cloud](https://www.youtube.com/watch?v=nFagotnkvR4) <br>
 [Gestão de Equipamentos - iDSecure Cloud](https://www.youtube.com/watch?v=iUbeeqXtXoo&list=PLDr2iFNgzDL9oT1a6aEcZDe8EDZYvVxI2) <br>
+
+[Visão geral do RHiD - Sistema de Apuração de Ponto](https://www.youtube.com/watch?v=qVmNOk36cq4) <br>
+[Instrução de uso do software de ponto Controlid RHID](https://www.youtube.com/watch?v=VrJYxS9OvqA) <br>
 
 **Catracras Control ID**
 
