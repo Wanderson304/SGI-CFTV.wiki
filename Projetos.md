@@ -13,7 +13,7 @@
 [Como instalar câmera IP da Intelbras | Passo a Passo | Racker, Switch PoE e Configuração de NVR](https://www.youtube.com/watch?v=_LnPyLmg9NE&t=66s) - [[MODELO]] - OK <br>
 [Como Instalar Câmeras de Segurança CFTV: Passo a Passo Completo 2026](https://www.youtube.com/watch?v=BlKWNn9rdAo&t=354s) - [[MODELO]] - OK  <br>
 [Instalação de Câmera de Segurança: Usando Cabo Coaxial 4mm PRO Condutti](https://www.youtube.com/watch?v=Te-PZiL6DnY) - Modelo de infra/Conduinte - [[MODELO]] - OK 
-[PADRÃO PROFISSIONAL PARA CFTV IP QUE DOBRA A VIDA ÚTIL (20 câmeras) ](https://www.youtube.com/watch?v=OZhg45QG2bo) - [[MODELO]] - OK <br>
+[Projeto Instalação completa sistema de CFTV - 20 cameras](https://www.youtube.com/watch?v=AiVv1e5Pim4) - [[MODELO]] - OK <br>
 
 _**Analogico**_
 
@@ -46,10 +46,10 @@ _**IP**_
 [Como instalar câmeras em Elevadores? Dicas Importantes - parte 1](https://cftvlucrativo.lovable.app/aula/l14) - OK <br>
 [Como instalar câmeras em Elevadores? Dicas Importantes - parte 2](https://www.youtube.com/watch?v=sDwRnDZ88ZM) - OK <br>
 [COMO INSTALAR CÂMERA NO ELEVADOR SEM FIO USANDO RÁDIO APC 5A-15 INTELBRAS](https://www.youtube.com/watch?v=2ECJdq_Jeu0) - OK <br>
+[Instalação de câmeras com cabo de rede a longa distancia video - 300 metros](https://www.youtube.com/watch?v=8FiZ5HSvaD8) - [[BASE]] - OK<br>
 
-[Instalação de câmeras com cabo de rede a longa distancia video - 300 metros - Parte 1](https://www.youtube.com/watch?v=8FiZ5HSvaD8) - [[BASE]] - OK<br>
-[Instalação de câmeras com cabo de rede a longa distancia video - 300 metros - Parte 2](https://www.youtube.com/watch?v=AiVv1e5Pim4) - [[BASE]] - ... <br>
-[PADRÃO PROFISSIONAL PARA CFTV IP QUE DOBRA A VIDA ÚTIL (20 câmeras) ](https://www.youtube.com/watch?v=OZhg45QG2bo) - [[BASE]] <br>
+[Projeto Instalação completa sistema de CFTV - 20 cameras](https://www.youtube.com/watch?v=AiVv1e5Pim4) - [[BASE]] - 10:00 <br>
+[PADRÃO PROFISSIONAL PARA CFTV IP QUE DOBRA A VIDA ÚTIL](https://www.youtube.com/watch?v=OZhg45QG2bo) - [[BASE]] <br>
 
 Modelo de projeto com PoE <br>
 
