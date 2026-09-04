@@ -10,6 +10,7 @@
 [Documentação iDface](https://www.controlid.com.br/docs/idface-pt/primeiros-passos/) <br>
 [Drivers e Download](https://www.controlid.com.br/contato-suporte/) <br>
 [Serie de tutoriais](https://www.youtube.com/watch?v=HIFDb1iDGlo&list=PLDr2iFNgzDL_OoQqkal9kscDIlDqGbI-W&index=2) - [[BASE]]  <br>
+[Serie de tutoriais 2](https://www.youtube.com/watch?v=3Y3bXd49ETk&list=PLoEiOmROJQjxkKDpJteNAmbUw2pyeZG9i&index=3) <br>
 
 [WEBINAR CONTROL ID](https://www.youtube.com/watch?v=YOm__-W27jw) - [[BASE]] <br>
 [CONTROL ID | TREINAMENTO NA SEDE DA ALARME SHOW](https://www.youtube.com/watch?v=_hVAeoiApJk) - [[BASE]] <br>
