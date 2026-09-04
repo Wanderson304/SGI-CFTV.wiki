@@ -4,6 +4,7 @@
 [DVR - Saída e Funções](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/2dd67c3a-bfb0-4f2e-91e2-4fd4b7482c90/e64c9ed8-75b9-4c45-a140-24aa5c942a85?club=3e468f81-1845-4331-b989-cc02170c4094) - [[BASE]] <br>
 [Armazenamento](https://www.youtube.com/shorts/p-hBG-fMjt0) - [[BASE]] <br>
 
+[Como configurar o seu NVR](https://www.youtube.com/watch?v=Rg4Vg-CMTNo) - [[BASE]] <br>
 [Qual DVR INTELBRAS comprar em 2026? |COMPARATIVO COMPLETO](https://www.youtube.com/watch?v=WqHzcv7fYI8) <br>
 [Configurar camera para gravar somente em movimento](https://www.youtube.com/watch?v=vLwUDujNLR0) <br>
 [Gravação por Movimento no DVR Intelbras - Veja o Passo a Passo](https://www.youtube.com/watch?v=jJUCLFyYdQs) <br>
