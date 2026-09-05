@@ -23,5 +23,7 @@
 [Como instalar eletroduto galvanizado](https://www.youtube.com/watch?v=JbYdx_aAoQI&t=314s) - [[BASE]] <br>
 [Instalações em perfilado e eletroduto PVC rígido](https://www.youtube.com/shorts/jHfAJCGLRvQ) - [[BASE]] <br>
 
+**Anotações**
 
+- Sempre que usar caixas de organização, é obrigatório o uso de cola PU, para a caixa não infiltrar <br>
 
