@@ -51,8 +51,8 @@ _**IP**_
 [Instalação de câmeras com cabo de rede a longa distancia video - 300 metros](https://www.youtube.com/watch?v=8FiZ5HSvaD8) - [[BASE]] - OK<br>
 
 [Projeto Instalação completa sistema de CFTV - 20 cameras](https://www.youtube.com/watch?v=AiVv1e5Pim4) - [[BASE]] - OK <br>
-[PADRÃO PROFISSIONAL PARA CFTV IP QUE DOBRA A VIDA ÚTIL- com tubulação galvanizada ](https://www.youtube.com/watch?v=OZhg45QG2bo) - [[MODELO]] - ... <br>
-[Câmera de Segurança com tubulação galvanizada | Como Instalar](https://www.youtube.com/watch?v=t9xIwpmuCYA) <br>
+[PADRÃO PROFISSIONAL PARA CFTV IP QUE DOBRA A VIDA ÚTIL- com tubulação galvanizada ](https://www.youtube.com/watch?v=OZhg45QG2bo) - [[MODELO]] - OK <br>
+[Câmera de Segurança com tubulação galvanizada | Como Instalar 3/4 polegada](https://www.youtube.com/watch?v=t9xIwpmuCYA) - [[MODELO]] - ... <br>
 
 Modelo de projeto com PoE <br>
 
