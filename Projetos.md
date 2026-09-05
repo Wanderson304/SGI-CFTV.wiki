@@ -52,7 +52,7 @@ _**IP**_
 
 [Projeto Instalação completa sistema de CFTV - 20 cameras](https://www.youtube.com/watch?v=AiVv1e5Pim4) - [[BASE]] - OK <br>
 [PADRÃO PROFISSIONAL PARA CFTV IP QUE DOBRA A VIDA ÚTIL- com tubulação galvanizada ](https://www.youtube.com/watch?v=OZhg45QG2bo) - [[MODELO]] - OK <br>
-[Câmera de Segurança com tubulação galvanizada | Como Instalar 3/4 polegada](https://www.youtube.com/watch?v=t9xIwpmuCYA) - [[MODELO]] - ... <br>
+[Câmera de Segurança com tubulação galvanizada | Como Instalar 3/4 polegada](https://www.youtube.com/watch?v=t9xIwpmuCYA) - [[MODELO]] - OK <br>
 
 Modelo de projeto com PoE <br>
 
