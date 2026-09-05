@@ -2,7 +2,9 @@
 
 ????
 
-**Intelbras vip 1220**
+**Intelbras vip 1220 Full Color**
+
+????
 
 **Intelbras vip 1130**
 
