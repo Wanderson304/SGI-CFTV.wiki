@@ -4,7 +4,7 @@ Associado a [Engenharia-Eletricidade/Fontes](https://github.com/Wanderson304/Eng
 Associado a [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fontes-Chaveadas) <br>
 
 [Como utilizar as fontes Colméia Intelbras no seu projeto CFTV](https://www.youtube.com/watch?v=p5jBXVuJXzM) - OK <br>
-[Básico de fontes comeia](https://www.youtube.com/watch?v=VScyfAT3wjg&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=7) - Configurar Neltro [[BASE]] - OK <br>
+[Básico de fontes comeia](https://www.youtube.com/watch?v=VScyfAT3wjg&list=PL4w364BKU19DqSIL7pU9aAm4GaojiIAOx&index=7) - Configurar Neltro - [[BASE]] - OK <br>
 [FONTE CHAVEADA E COMEIA](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/502ffbb5-e2ca-4352-b93f-b38033f4c9ee/6b6dd9a2-27c1-4a3d-b42c-32dc56334ddb?club=3e468f81-1845-4331-b989-cc02170c4094) <br>
 [Fontes Para Cameras Longa Distância](https://www.youtube.com/watch?v=MMbSm9Hd920) - [[BASE]] <br>
 
