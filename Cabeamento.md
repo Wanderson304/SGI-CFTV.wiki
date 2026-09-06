@@ -11,7 +11,7 @@
 [Instalando câmeras a longas distâncias](https://www.youtube.com/watch?v=9klSvBb3ccU) - [[BASE]] <br>
 [Curso de CFTV – Montando conectores e cabos (Modelos)](https://www.youtube.com/playlist?list=PLctaUi4S7T1f_VLqg8mA3gNsJoLRw6643) - [[BASE]] - OK <br>
 [Instalação de Câmera de Segurança: Antes e Depois – Usando Cabo Coaxial 4mm PRO Condutti](https://www.youtube.com/watch?v=Te-PZiL6DnY) - [[BASE]] <br>
-[Teste de câmera CFTV ligada Em cabo de 200 metros será que funciona](https://www.youtube.com/watch?v=nfK0CMMOILE) - [[BASE]] <br>
+[Teste de câmera CFTV ligada Em cabo de 200 metros no cabo Coxial](https://www.youtube.com/watch?v=nfK0CMMOILE) - [[BASE]] <br>
 
 [Cabo para CFTV - Aula Completa](https://www.youtube.com/watch?v=1UdA8iRF7Hc&list=PL0l62NNsKGZ3mT4oJf_xUN4eLbw4zZJV5&index=6) - [[BASE]]  <br>
 [Como Fazer Conector para Câmeras utilizando BNC de Compressão e Cabo RG59](https://www.youtube.com/watch?v=bT0ILCmmURg) - [[BASE]] <br>
