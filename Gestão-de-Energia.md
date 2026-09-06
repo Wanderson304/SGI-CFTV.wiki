@@ -38,6 +38,7 @@ Siga para [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Hardw
 
 **Anotações**
 
+- Verificar no manual de cada camera o consumo de energia (Somando varias cameras você valida qual a potencia da fonte que vai usar) <br>
 - Recomenda 2A a 2,5A para cada câmera. Depende do modelo da câmera <br>
 - Uma fonte com 5A consegue alimentar até 5 câmera com distancia de 30 metros <br>
 - Uma fonte com 10A consegue alimentar até 8 câmera com distancia de 30 metros <br>
