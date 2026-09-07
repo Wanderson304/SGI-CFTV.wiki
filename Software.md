@@ -36,6 +36,8 @@ Obs: É uma marca de cameras
 [Digifort Live - Dashboards](https://www.youtube.com/watch?v=8GPZ57KbaG4&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=2) <br>
 [Digifort Project Lab](https://www.youtube.com/playlist?list=PLoOt0IWocFc4tOBAu4xWgE7uPoAwrlCoJ) <br>
 
+[Recuperando gravações locais ou de pastas inativas do Digifort](https://www.youtube.com/watch?v=Ee4TIla7FC4&list=PLIY6wqEylLKbeCBlttnxB984od5-rZBWQ&index=12) <br>
+[Configurando o Servidor SMTP](https://www.youtube.com/watch?v=GfEOnqUBio8&list=PLIY6wqEylLKbeCBlttnxB984od5-rZBWQ&index=8) <br>
 
 **D-Guard**
 
