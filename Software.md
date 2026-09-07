@@ -54,3 +54,7 @@ Obs: É uma marca de cameras
 
 [Formação Defense IA Lite](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby90cmlsaGFzX3ZpZXcuYXNwJlRyaWxoYUlEPTEyMzAma3RfZGlkYXhpcz10b3A=) <br>
 [Formação Técnico Defense IA](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby90cmlsaGFzX3ZpZXcuYXNwJlRyaWxoYUlEPTEyMTAma3RfZGlkYXhpcz10b3A=) <br>
+
+**Outros**
+
+[Camerite](https://camerite.com/) - Software white label de gestão de video em Nuvem <br>
