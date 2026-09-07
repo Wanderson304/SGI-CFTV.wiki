@@ -26,8 +26,7 @@ Obs: É uma marca de cameras
 **Digifort**
 
 [Digifort para iniciante](https://www.youtube.com/watch?v=vobhtbd0qhw&list=PLIY6wqEylLKbeCBlttnxB984od5-rZBWQ) - OK<br>
-[Jogo Aberto - Os especialistas da Digifort respondendo suas perguntas!](https://www.youtube.com/watch?v=2WWelYjxkIw&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=3) - ... <br>
-[Treinamento Cliente de Monitoramento - 2015](https://www.youtube.com/watch?v=1YEH14xcHVE&t=77s) <br>
+[Treinamento Cliente de Monitoramento - 2015](https://www.youtube.com/watch?v=1YEH14xcHVE&t=77s) - ... <br>
 [Treinamento Cliente de Monitoramento - 2024](https://www.youtube.com/watch?v=yr9hLgkwMio) <br>
 [Digifort Alarm Monitor](https://www.youtube.com/watch?v=UkwS1RtVlbI&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=25) <br>
 
@@ -35,6 +34,7 @@ Obs: É uma marca de cameras
 [Cliente de Monitoramento Digifort](https://www.youtube.com/watch?v=zqWJLNrxonw&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=29) <br>
 [Reconhecimento Facial - Particularidades e aplicação de forma eficiente.](https://www.youtube.com/watch?v=GRaiQ1tg0f4&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=28) <br>
 [Digifort 7.3 - Novos Recursos e Melhorias.](https://www.youtube.com/watch?v=us0hUQRKzj4&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=27) <br>
+[Jogo Aberto - Os especialistas da Digifort respondendo suas perguntas!](https://www.youtube.com/watch?v=2WWelYjxkIw&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=3) <br>
 
 [Digifort e Soluções de Segurança Perimetral com Southwest Microwave](https://www.youtube.com/watch?v=nH1qosXaH2o&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=15) <br>
 [FENCE LITE + DIGIFORT = Transforma qualquer perímetro numa barreira de alta](https://www.youtube.com/watch?v=GOrCVZwlmJU&list=PLoOt0IWocFc6oN1F0nRcph5oEytwkyiRa&index=10) <br>
