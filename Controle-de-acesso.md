@@ -117,6 +117,9 @@
 [Plataforma Aberta de Controle de Acesso É Liberdade de Escolha](https://www.youtube.com/watch?v=c2KCBdtCTdg&list=PLyHyp6FHfBA_Luy3T2qolJXvBDb3Twq4m&index=6) <br>
 [Invenzi W-Access: Apresentação Completa da Plataforma](https://www.youtube.com/watch?v=GsH7W7Q8CMw) <br>
 [Curso W-Access](https://www.youtube.com/playlist?list=PLIEnMo-HkJHjCPvjCng5KD-Sz08vd8nyA) <br>
+[WEBINAR | Introducción a W-Access de INVENZ](https://www.youtube.com/watch?v=Se533gBXOmA) <br>
+[As Novas Tendências de Acesso – Invenzi e suas integrações](https://www.youtube.com/watch?v=-BgSgBEiEao)  <br>
+
 [Soluções de Segurança Eletrônica Para Aeroportos](https://www.youtube.com/watch?v=DpuzXd_zQ4M) <br>
 [Soluções de Alta Performance Para Controle de Acesso Control ID +  W-Access](https://www.youtube.com/watch?v=2yOi0aV8zpk) <br>
 [Gestão de Acesso Para Condomínios, Pequenas e Médias Empresas + ZKTeco](https://www.youtube.com/watch?v=6CBmNXdXt-s) <br>
