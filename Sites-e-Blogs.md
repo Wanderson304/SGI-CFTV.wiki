@@ -1,6 +1,7 @@
 
 **Sites e Blogs**
 
+[CT Hub](https://www.youtube.com/@CTHubOficial) - Noticias e cursos sobre Segurança Eletrônica <br>
 [HD SEGURANCA](https://www.youtube.com/@HDSEGURANCA) - [[BASE]] <br>
 [Canal TD](https://www.youtube.com/@tdtecnologia) - [[BASE]] <br>
 [Paulode Tarso CFTV](https://www.youtube.com/@PaulodeTarsoCFTV) - [[BASE]] <br>
