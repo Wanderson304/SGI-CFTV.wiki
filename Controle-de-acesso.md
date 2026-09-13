@@ -110,6 +110,13 @@
 [Incontrol Web controle de acesso](https://www.youtube.com/watch?v=5NScqJtAksE) <br>
 [Como Instalar Controle de Acesso Intelbras](https://www.youtube.com/watch?v=c1zBXXDtd6o) <br>
 
+**Invenzi W-Access**
+
+[Documentação](https://helpdesk.invenzi.com/kb/category/manuais-e-guias?ticketId=&q=) <br>
+
+[Invenzi W-Access: Apresentação Completa da Plataforma](https://www.youtube.com/watch?v=GsH7W7Q8CMw) <br>
+[Curso W-Access](https://www.youtube.com/playlist?list=PLIEnMo-HkJHjCPvjCng5KD-Sz08vd8nyA) <br>
+
 **Outros**
 
 [Curso Instalação de Catraca e Torniquite de Acesso](https://hotmart.com/pt-br/marketplace/produtos/instalacao-de-catraca-e-torniquite-de-acesso/G103805001O) <br>
