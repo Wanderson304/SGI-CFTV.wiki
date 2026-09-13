@@ -77,7 +77,9 @@ Obs: É uma marca de cameras
 
 **Genetec Security Center**
 
-[Doc. Geral](https://techdocs.genetec.com/search/all?content-lang=pt-BR) <br>
+[Doc. Tech Hub](https://techdocs.genetec.com/) <br>
+[Doc. Geral PT-BR](https://techdocs.genetec.com/search/all?content-lang=pt-BR) <br>
+
 [Doc. Guia do Security Center](https://techdocs.genetec.com/r/pt-BR/Guias-de-Security-Center-5.11/Guias-de-Security-Center-5.11) - [[BASE]] <br>
 [Doc. Guia do Usuário](https://techdocs.genetec.com/viewer/book-attachment/DHjcb_j8VfG2wo4phS0RQQ/X7HnqtG9rHucVGWaa3XWow-DHjcb_j8VfG2wo4phS0RQQ) - [[BASE]] <br>
 [Guia do Administrador](https://techdocs.genetec.com/viewer/book-attachment/DHjcb_j8VfG2wo4phS0RQQ/rzKHZf_JiE~md0_qVnH7BQ-DHjcb_j8VfG2wo4phS0RQQ) - [[BASE]] <br>
