@@ -114,12 +114,18 @@
 
 [Documentação](https://helpdesk.invenzi.com/kb/category/manuais-e-guias?ticketId=&q=) <br>
 
+[Plataforma Aberta de Controle de Acesso É Liberdade de Escolha](https://www.youtube.com/watch?v=c2KCBdtCTdg&list=PLyHyp6FHfBA_Luy3T2qolJXvBDb3Twq4m&index=6) <br>
 [Invenzi W-Access: Apresentação Completa da Plataforma](https://www.youtube.com/watch?v=GsH7W7Q8CMw) <br>
 [Curso W-Access](https://www.youtube.com/playlist?list=PLIEnMo-HkJHjCPvjCng5KD-Sz08vd8nyA) <br>
 [Soluções de Segurança Eletrônica Para Aeroportos](https://www.youtube.com/watch?v=DpuzXd_zQ4M) <br>
+[Soluções de Alta Performance Para Controle de Acesso Control ID +  W-Access](https://www.youtube.com/watch?v=2yOi0aV8zpk) <br>
+[Gestão de Acesso Para Condomínios, Pequenas e Médias Empresas + ZKTeco](https://www.youtube.com/watch?v=6CBmNXdXt-s) <br>
+[Demonstração da integração entre o Invenzi W-Access e o ZKTeco ProFaceX [TD]](https://www.youtube.com/watch?v=VpfzQonwY1Y&list=PLyHyp6FHfBA_DG57OsszvjwrEujbs50e4) <br>
+[Controle de Acesso Hospitalar Modernizado e Ainda Mais Seguro, com Total Otimização](https://www.youtube.com/watch?v=qoVg37J_tn0) <br>
 
 **Outros**
 
 [Curso Instalação de Catraca e Torniquite de Acesso](https://hotmart.com/pt-br/marketplace/produtos/instalacao-de-catraca-e-torniquite-de-acesso/G103805001O) <br>
 [Curso Controle de Acesso](https://hotmart.com/pt-br/marketplace/produtos/hagsxd-controle-de-acesso-dnmo8/H94212820I) <br>
+
 
