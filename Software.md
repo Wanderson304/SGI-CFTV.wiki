@@ -77,6 +77,10 @@ Obs: É uma marca de cameras
 
 **Genetec Security Center**
 
+[Security Desk Operator Basics](https://www.youtube.com/watch?v=GcMIXFCic3w) <br>
+[Genetec - Configuring Monitoring](https://www.youtube.com/watch?v=62FncGKBKOo&list=PLiMRJmTkgiunyWuLL9TVLgYyI-uYk2Ii0) <br>
+[Introduction to Genetec Video management](https://www.youtube.com/watch?v=MNeojMsBawE) <br>
+
 [Genetec Security Center 5.10 Overview and Demonstration](https://www.youtube.com/watch?v=pQYo_jdnBM4&t=1s) <br>
 [Genetec - Configuring Monitoring](https://www.youtube.com/watch?v=62FncGKBKOo&list=PLiMRJmTkgiunyWuLL9TVLgYyI-uYk2Ii0) <br>
 [INSTALLATION OF GENETEC SECURITY CENTER LATEST VERSION ](https://www.youtube.com/watch?v=cckFsDMjSN0&list=PLrdnmnRVFTrBorSjIMtkeLXqrIcqI8wXb) <br>
