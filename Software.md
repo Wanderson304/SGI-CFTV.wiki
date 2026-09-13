@@ -75,6 +75,14 @@ Obs: É uma marca de cameras
 [Formação Defense IA Lite](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby90cmlsaGFzX3ZpZXcuYXNwJlRyaWxoYUlEPTEyMzAma3RfZGlkYXhpcz10b3A=) <br>
 [Formação Técnico Defense IA](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby90cmlsaGFzX3ZpZXcuYXNwJlRyaWxoYUlEPTEyMTAma3RfZGlkYXhpcz10b3A=) <br>
 
+**Genetec Security Center**
+
+[Genetec Security Center 5.10 Overview and Demonstration](https://www.youtube.com/watch?v=pQYo_jdnBM4&t=1s) <br>
+[Genetec - Configuring Monitoring](https://www.youtube.com/watch?v=62FncGKBKOo&list=PLiMRJmTkgiunyWuLL9TVLgYyI-uYk2Ii0) <br>
+[INSTALLATION OF GENETEC SECURITY CENTER LATEST VERSION ](https://www.youtube.com/watch?v=cckFsDMjSN0&list=PLrdnmnRVFTrBorSjIMtkeLXqrIcqI8wXb) <br>
+[How to Add and Configure a Camera in Genetec Security Center](https://www.youtube.com/watch?v=EDgZ4LvRetk) <br>
+[Dicas e configurações Genetec Security Center](https://www.youtube.com/watch?v=EDgZ4LvRetk&list=PLexXPCRKchs2yVYF7Dl4PbDq2tcxTUGVw) <br>
+
 **Outros**
 
 [Camerite](https://camerite.com/) - Software white label de gestão de video em Nuvem <br>
