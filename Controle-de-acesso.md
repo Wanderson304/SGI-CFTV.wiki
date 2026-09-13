@@ -122,6 +122,7 @@
 
 [Soluções de Segurança Eletrônica Para Aeroportos](https://www.youtube.com/watch?v=DpuzXd_zQ4M) <br>
 [Soluções de Alta Performance Para Controle de Acesso Control ID +  W-Access](https://www.youtube.com/watch?v=2yOi0aV8zpk) <br>
+
 [Gestão de Acesso Para Condomínios, Pequenas e Médias Empresas + ZKTeco](https://www.youtube.com/watch?v=6CBmNXdXt-s) <br>
 [Demonstração da integração entre o Invenzi W-Access e o ZKTeco ProFaceX [TD]](https://www.youtube.com/watch?v=VpfzQonwY1Y&list=PLyHyp6FHfBA_DG57OsszvjwrEujbs50e4) <br>
 [Controle de Acesso Hospitalar Modernizado e Ainda Mais Seguro, com Total Otimização](https://www.youtube.com/watch?v=qoVg37J_tn0) <br>
