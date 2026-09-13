@@ -116,6 +116,7 @@
 
 [Invenzi W-Access: Apresentação Completa da Plataforma](https://www.youtube.com/watch?v=GsH7W7Q8CMw) <br>
 [Curso W-Access](https://www.youtube.com/playlist?list=PLIEnMo-HkJHjCPvjCng5KD-Sz08vd8nyA) <br>
+[Soluções de Segurança Eletrônica Para Aeroportos](https://www.youtube.com/watch?v=DpuzXd_zQ4M) <br>
 
 **Outros**
 
