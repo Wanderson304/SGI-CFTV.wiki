@@ -1,5 +1,6 @@
 **Jobs**
 
+- Analista de CFTV <br>
 - Analista de Segurança Eletrônica <br>
 - Técnico de CFTV (Vagas a partir de R$ 4.000,00 <br>
 - Supervisor de Segurança Eletrônica <br>
