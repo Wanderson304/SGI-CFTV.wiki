@@ -102,12 +102,17 @@
 [Configure e opere o software Incontrol Web](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby9jdXJzb3Nfdmlldy5hc3AmQ3Vyc29JRD02MzQ4Jmt0X2RpZGF4aXM9dG9w) <br>
 [Teste real do SS 3540 MF FACE BIO EX da Intelbras](https://www.youtube.com/watch?v=6B1t87kTUnE) <br>
 [Controle de acesso Intelbras - Aprenda a instalar do ZERO](https://www.udemy.com/course/fechadura-eletroima-com-controle-de-acesso-do-zero/?srsltid=AfmBOop8i7GHCor80dBhFC2cf5fereNOQVFqzzT_4kRtKHaqxcwJBRVa) <br>
+[Configurando controlador de acesso facial do zero](https://www.youtube.com/watch?v=qNXF3IyMsow) <br>
 
 [InControl WEB](https://www.youtube.com/watch?v=ujvWBk4bbnQ) <br>
 [Incontrol Web Software Gratuito Controle de Acesso - Parte 1](https://www.youtube.com/watch?v=pkJWsQxo2QI) <br>
 [Incontrol Web Software Gratuito Controle de Acesso - Parte 2](https://www.youtube.com/watch?v=0KixmS4xhVY) <br>
 [Incontrol Web controle de acesso](https://www.youtube.com/watch?v=5NScqJtAksE) <br>
 [Como Instalar Controle de Acesso Intelbras](https://www.youtube.com/watch?v=c1zBXXDtd6o) <br>
+
+**Hikvision**
+
+[Como Instalar Controle de Acesso Facial Hikvision, Eletroímã, Botoeira, Puxe/Empurre | Passo a Passo](https://www.youtube.com/watch?v=jvGmJf2jOBY) <br>
 
 **Invenzi W-Access**
 
