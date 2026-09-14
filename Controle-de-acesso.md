@@ -112,6 +112,7 @@
 
 **Hikvision**
 
+[Leitor Facial Hikvision | Passo a Passo Instalação pelo PoE (Tutorial)](https://www.youtube.com/watch?v=HIJi-98pNso) <br>
 [Como Instalar Controle de Acesso Facial Hikvision, Eletroímã, Botoeira, Puxe/Empurre | Passo a Passo](https://www.youtube.com/watch?v=jvGmJf2jOBY) <br>
 
 **Invenzi W-Access**
