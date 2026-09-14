@@ -20,8 +20,8 @@
 [Webinar iDFace - Controle de acesso com reconhecimento facial e gerenciamento Web](https://www.youtube.com/watch?v=rDrRrwLbykY) - [[BASE]] - OK <br>
 [COMO INSTALAR um controle de acesso IDface usando fonte reserva - Parte 1](https://www.youtube.com/watch?v=jwe-Eue7jP0&t=8s) - OK <br>
 [COMO INSTALAR um controle de acesso IDface usando fonte reserva - Parte 2](https://www.youtube.com/watch?v=ayv1vul34fU) - OK <br>
-[COMO INSTALAR um controle de acesso IDface usando fonte reserva - Parte 3](https://www.youtube.com/watch?v=AUkQAOYwNI0) - [[BASE]] - ... <br>
-[COMO INSTALAR um controle de acesso IDface  - Parte 4](https://www.youtube.com/watch?v=4sqr3itz8uU) - [[BASE]] - ... <br>
+[COMO INSTALAR um controle de acesso IDface usando fonte reserva - Parte 3](https://www.youtube.com/watch?v=AUkQAOYwNI0) - [[BASE]] - OK <br>
+[COMO INSTALAR um controle de acesso IDface  - Parte 4](https://www.youtube.com/watch?v=4sqr3itz8uU) - [[BASE]] - OK <br>
 [COMO INSTALAR um controle de acesso ID Face MAX](https://www.youtube.com/watch?v=DChXrP0TriE&t=106s) - [[BASE]] - ... <br>
 
 [IDface configurações de redes](https://www.youtube.com/watch?v=8KWqqxwl3EE&list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG&index=3) - [[BASE]] - OK <br>
