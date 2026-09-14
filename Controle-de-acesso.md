@@ -127,6 +127,11 @@
 [Demonstração da integração entre o Invenzi W-Access e o ZKTeco ProFaceX [TD]](https://www.youtube.com/watch?v=VpfzQonwY1Y&list=PLyHyp6FHfBA_DG57OsszvjwrEujbs50e4) <br>
 [Controle de Acesso Hospitalar Modernizado e Ainda Mais Seguro, com Total Otimização](https://www.youtube.com/watch?v=qoVg37J_tn0) <br>
 
+**Situator Seventh**
+
+[PSIM Situator Seventh](https://www.seventh.com.br/solucoes/projetos-de-monitoramento/controle-de-acesso) <br>
+
+
 **Outros**
 
 [Curso Instalação de Catraca e Torniquite de Acesso](https://hotmart.com/pt-br/marketplace/produtos/instalacao-de-catraca-e-torniquite-de-acesso/G103805001O) <br>
