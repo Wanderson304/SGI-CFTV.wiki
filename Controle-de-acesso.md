@@ -22,7 +22,7 @@
 [COMO INSTALAR um controle de acesso IDface usando fonte reserva - Parte 2](https://www.youtube.com/watch?v=ayv1vul34fU) - OK <br>
 [COMO INSTALAR um controle de acesso IDface usando fonte reserva - Parte 3](https://www.youtube.com/watch?v=AUkQAOYwNI0) - [[BASE]] - OK <br>
 [COMO INSTALAR um controle de acesso IDface  - Parte 4](https://www.youtube.com/watch?v=4sqr3itz8uU) - [[BASE]] - OK <br>
-[COMO INSTALAR um controle de acesso ID Face MAX](https://www.youtube.com/watch?v=DChXrP0TriE&t=106s) - [[BASE]] - ... <br>
+[COMO INSTALAR um controle de acesso ID Face MAX](https://www.youtube.com/watch?v=DChXrP0TriE&t=106s) - [[TOP]] - OK <br>
 
 [IDface configurações de redes](https://www.youtube.com/watch?v=8KWqqxwl3EE&list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG&index=3) - [[BASE]] - OK <br>
 [Restaurar configurações de fábrica](https://www.youtube.com/watch?v=nmtRpVY-90w&list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG&index=4) - [[BASE]] - OK <br>
