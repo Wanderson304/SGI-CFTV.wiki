@@ -21,7 +21,8 @@
 [COMO INSTALAR um controle de acesso IDface usando fonte reserva - Parte 1](https://www.youtube.com/watch?v=jwe-Eue7jP0&t=8s) - OK <br>
 [COMO INSTALAR um controle de acesso IDface usando fonte reserva - Parte 2](https://www.youtube.com/watch?v=ayv1vul34fU) - OK <br>
 [COMO INSTALAR um controle de acesso IDface usando fonte reserva - Parte 3](https://www.youtube.com/watch?v=AUkQAOYwNI0) - [[BASE]] - ... <br>
-[COMO INSTALAR um controle de acesso IDface usando fonte reserva - Parte 4](https://www.youtube.com/watch?v=4sqr3itz8uU) - [[BASE]] - ... <br>
+[COMO INSTALAR um controle de acesso IDface  - Parte 4](https://www.youtube.com/watch?v=4sqr3itz8uU) - [[BASE]] - ... <br>
+[COMO INSTALAR um controle de acesso ID Face MAX](https://www.youtube.com/watch?v=DChXrP0TriE&t=106s) - [[BASE]] - ... <br>
 
 [IDface configurações de redes](https://www.youtube.com/watch?v=8KWqqxwl3EE&list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG&index=3) - [[BASE]] - OK <br>
 [Restaurar configurações de fábrica](https://www.youtube.com/watch?v=nmtRpVY-90w&list=PLS7aa9znX6raKTLRp3G3geZe-hQi3_pUG&index=4) - [[BASE]] - OK <br>
@@ -88,12 +89,12 @@
 [LEITOR FACIAL CONTROL ID - INTEGRAÇÃO EM UMA CATRACA UNIVERSAL](https://www.youtube.com/watch?v=BfXYxlijT_8) <br>
 
 [Instalação da catraca Control ID](https://www.youtube.com/shorts/yLYpYvbsRLA) <br>
-[INSTALAÇÃO DO LEITOR FACIAL Hikvision DS-K1T673DX NA CATRACA iDBLOCK Controlid com - Invitec](https://www.youtube.com/watch?v=ZIQgf2Zoobs) <br>
 [Catraca iDBLOCK teste funcionamento comando e secbox](https://www.youtube.com/shorts/7QsVwwOaNRI) <br>
 [Como Cadastrar e Controlar Catracas Control iD no ssUP | Passo a Passo](https://www.youtube.com/watch?v=ftmglvxMVGs) - [[BASE]]<br>
 
 **Intelbras**
 
+[INSTALAÇÃO DO LEITOR FACIAL Hikvision DS-K1T673DX NA CATRACA iDBLOCK Controlid com - Invitec](https://www.youtube.com/watch?v=ZIQgf2Zoobs) <br>
 [Documentação Incontrol Web](https://manual-incontrol.intelbras.com.br/pt-BR/manual_pt-BR.html) <br>
 [Tutoriais | Software InControl](https://www.youtube.com/playlist?list=PLds5na9TX3-JPrCAtfSeTEOU9gFbEl1G_) - [[BASE]] <br>
 [Tutoriais | Software controle de acesso](https://www.youtube.com/playlist?list=PLds5na9TX3-IiqgAWeCBOjOk-bHRNs4QC) - [[BASE]] <br>
