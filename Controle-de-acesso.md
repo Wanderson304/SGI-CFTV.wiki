@@ -112,6 +112,8 @@
 
 **Hikvision**
 
+[Controle de acesso facial Hikvision - Aprenda a configurar!](https://www.youtube.com/watch?v=FNUYT3ux2kk) <br>
+[CONTROLE DE ACESSO POR RECONHECIMENTO FACIAL](https://www.youtube.com/watch?v=shFMfPQzNeA) <br>
 [Leitor Facial Hikvision | Passo a Passo Instalação pelo PoE (Tutorial)](https://www.youtube.com/watch?v=HIJi-98pNso) <br>
 [Como Instalar Controle de Acesso Facial Hikvision, Eletroímã, Botoeira, Puxe/Empurre | Passo a Passo](https://www.youtube.com/watch?v=jvGmJf2jOBY) <br>
 
