@@ -52,6 +52,7 @@
 [Curso ID FACE MAX](https://academy.advancismax.com.br/pagina-de-cursos/configuracao-completa-do-id-face-max/54683/?curriculum_open=yes) <br>
 [Formação Completa Spy Desktop: Do Zero ao Avançado](https://academy.advancismax.com.br/pagina-de-cursos/formacao-completa-spy-desktop-do-zero-ao-avancado/) <br>
 [COMO INSTALAR O ID FACE MAX | CONTROLE DE ACESSO DA CONTROL ID | REVIEW COMPLETO 2025](https://www.youtube.com/watch?v=WOj92UL8jAk) <br>
+[ID Face Max | Control iD | CR Multi Mix | Reconhecimento Facial](https://www.youtube.com/watch?v=IrBsIxlsEOg) <br>
 
 [Configurando o Relógio de Ponto Controlid Idclass na Rede Ponto Biométrico](https://www.youtube.com/watch?v=LWKflY9WTm8) <br>
 [Unboxing do Relógio Eletrônico de Ponto iDClass](https://www.youtube.com/watch?v=6vUdQ5y0u-g&list=PLDr2iFNgzDL-jWnG46-MxdVq8ydtUVjew) <br>
