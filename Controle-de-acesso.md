@@ -81,6 +81,7 @@
 [Documentação Geral de catracas](https://www.controlid.com.br/controle-de-acesso/catraca/) <br>
 [Arquitetura Catraca iDBlock Next BQC](https://chatgpt.com/s/p_6a967f7889648191a5181c1ba996d7c8) - [[BASE]] <br>
 
+[Treinamento Linha de Acesso Control iD](https://www.youtube.com/watch?v=Ej9c8Bz4KQs) <br>
 [Placa controladora Catraca Universal](https://www.youtube.com/watch?v=aazVdkuhfr0) <br>
 [Ligando 1 solenoide placa controladora Ponto System](https://www.youtube.com/shorts/mg3kV1VYxmI) <br>
 [Funcionamento Placa controladora Catraca Semi eletrônica Facial](https://www.youtube.com/watch?v=blNmQsHZdZI) <br>
