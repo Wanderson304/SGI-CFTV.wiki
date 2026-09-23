@@ -103,6 +103,8 @@ Outra opção de usar o cabo RJ-45 para alimentação <br>
 - O par laranjá pode ser ignorado ou ocultado
 
 <img width="687" height="465" alt="image" src="https://github.com/user-attachments/assets/ef9a7873-2029-4872-abd7-a73a34c35b26" />  <br>
+<img width="597" height="542" alt="image" src="https://github.com/user-attachments/assets/d4c06ae3-da88-4f0c-9f54-7deccf18e559" />
+
 
 Modelo de conector BNC + cabo de alimentação <br><br>
 
