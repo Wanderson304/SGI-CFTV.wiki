@@ -16,6 +16,7 @@
 [Como Instalar Câmeras de Segurança CFTV: Passo a Passo Completo 2026](https://www.youtube.com/watch?v=BlKWNn9rdAo&t=354s) - [[MODELO]] - OK  <br>
 [Instalação de Câmera de Segurança: Usando Cabo Coaxial 4mm PRO Condutti](https://www.youtube.com/watch?v=Te-PZiL6DnY) - Modelo de infra/Conduinte - [[MODELO]] - OK 
 [Projeto Instalação completa sistema de CFTV - 20 cameras](https://www.youtube.com/watch?v=AiVv1e5Pim4) - [[MODELO]] - OK <br>
+[CFTV COM TRANSMISSÃO VIA FIBRA ÓPTICA](https://www.youtube.com/watch?v=roVaCYmBWYY) - [[MODELO]] - OK <br>
 
 _**Analogico**_
 
