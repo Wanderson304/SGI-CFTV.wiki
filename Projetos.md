@@ -18,6 +18,7 @@
 [Projeto Instalação completa sistema de CFTV - 20 cameras](https://www.youtube.com/watch?v=AiVv1e5Pim4) - [[MODELO]] - OK <br>
 [CFTV COM TRANSMISSÃO VIA FIBRA ÓPTICA](https://www.youtube.com/watch?v=roVaCYmBWYY) - [[MODELO]] - OK <br>
 [Como Monta Cameras Ip Em Condomínio](https://www.youtube.com/watch?v=WXsKvVPNxDc) - [[BASE]] <br>
+[Projeto instalação de 300 cameras IP](https://www.youtube.com/watch?v=xxBE5sHJerE) - [[BASE]] <br>
 
 _**Analogico**_
 
