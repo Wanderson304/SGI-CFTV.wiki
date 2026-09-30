@@ -143,6 +143,9 @@
 
 [PSIM Situator Seventh](https://www.seventh.com.br/solucoes/projetos-de-monitoramento/controle-de-acesso) <br>
 
+**condfy**
+
+[Condfy](condfy.com.br) <br>
 
 **Outros**
 
