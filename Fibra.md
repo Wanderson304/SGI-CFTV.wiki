@@ -32,7 +32,7 @@ Associado a [Redes FTTH/Adptadores e Conversores](https://github.com/Wanderson30
 [FTV IP VIA FIBRA COM PLACAS METRO](https://www.youtube.com/watch?v=PCJp8HswR04) <br>
 [Instalação de Câmera IP com Fibra Óptica](https://www.youtube.com/watch?v=H7UrkRN81Ug) - [[BASE]] <br>
 
-**Conector de Fibra**
+**Conector de Fibra FAOC LC**
 
 [Conector de montagem em campo FAOC LC](https://www.youtube.com/watch?v=Ngjh_ZXocaY) - [[BASE]] <br>
 [Montando o conector de fibra do tipo click](https://www.youtube.com/watch?v=_Qx-VH-EeYw) <br>
