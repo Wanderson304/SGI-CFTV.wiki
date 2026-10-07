@@ -8,6 +8,7 @@
 - Supervisor de Segurança Privada -[[BASE]] - Para iniciar a carreira <br>
 - Coordenador de Segurança Patrimonial - [[FOCO]] <br>
 
+- Supervisor Técnico de CFTV <br>
 - Supervisor de Segurança Eletrônica <br>
 - Coordenador Técnico CFTV - [[FOCO]] <br>
 - Gerente Técnico de Segurança Eletrônica - [[FOCO]] <br>
