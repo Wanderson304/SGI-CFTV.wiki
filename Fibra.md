@@ -34,6 +34,7 @@ Associado a [Redes FTTH/Adptadores e Conversores](https://github.com/Wanderson30
 
 **Conector de Fibra FAOC LC**
 
+[Optical Fiber - LC Mechanical Terminals - How to use and install them?](https://www.youtube.com/watch?v=L-C6Aobrvuw) <br>
 [Conector de montagem em campo FAOC LC](https://www.youtube.com/watch?v=Ngjh_ZXocaY) - [[BASE]] <br>
 [Montando o conector de fibra do tipo click](https://www.youtube.com/watch?v=_Qx-VH-EeYw) <br>
 [Como montar conector de fibra optica SC](https://www.youtube.com/watch?v=gfiWlDG_8XU) <br>
