@@ -31,3 +31,8 @@ Associado a [Redes FTTH/Adptadores e Conversores](https://github.com/Wanderson30
 [Como instalar câmeras IP com fibra óptica](https://www.youtube.com/watch?v=R6xVujNi4tI) <br>
 [FTV IP VIA FIBRA COM PLACAS METRO](https://www.youtube.com/watch?v=PCJp8HswR04) <br>
 [Instalação de Câmera IP com Fibra Óptica](https://www.youtube.com/watch?v=H7UrkRN81Ug) - [[BASE]] <br>
+
+**Conector de Fibra**
+
+[Montando o conector de fibra do tipo click](https://www.youtube.com/watch?v=_Qx-VH-EeYw) <br>
+[Como montar conector de fibra optica SC](https://www.youtube.com/watch?v=gfiWlDG_8XU) <br>
