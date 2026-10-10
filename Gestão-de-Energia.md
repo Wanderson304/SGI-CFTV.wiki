@@ -23,6 +23,7 @@ Associado a [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Har
 [NÃO ESCOLHA SUA FONTE DE ALIMENTAÇÃO ANTES DE ASSISTIR ESSE VÍDEO](https://www.youtube.com/watch?v=I1jqqQB6YwM) <br>
 [Como ligar a fonte colméia](https://www.youtube.com/watch?v=4Vm15GTHayQ) <br>
 [COMO LIGAR FONTE CHAVEADA/COLMEIA 12V 05A 10A 15A 20A 30A | DICAS CFTV E FITA LED](https://www.youtube.com/watch?v=Rl4tCuuRa24) <br>
+[Testar fonte comeia 12v 50A](https://www.youtube.com/shorts/6h8plz9d59Q) <br>
 
 Siga para [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fontes-Chaveadas) <br>
 
