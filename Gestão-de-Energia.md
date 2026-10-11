@@ -43,3 +43,11 @@ Siga para [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Hardw
 - Recomenda 2A a 2,5A para cada câmera. Depende do modelo da câmera <br>
 - Uma fonte com 5A consegue alimentar até 5 câmera com distancia de 30 metros <br>
 - Uma fonte com 10A consegue alimentar até 8 câmera com distancia de 30 metros <br>
+
+_Cores de ligação / fase energia_
+
+<img width="769" height="519" alt="image" src="https://github.com/user-attachments/assets/f0a82e40-1bf1-4d32-8fa1-ca08a42256fa" /> <br>
+
+_Ligação de uma fonte comeia_
+
+<img width="795" height="728" alt="image" src="https://github.com/user-attachments/assets/2c56e0cc-2030-4e1e-956f-68850df3e43e" /> <br>
