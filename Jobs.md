@@ -5,7 +5,7 @@
 - Técnico de CFTV (Vagas a partir de R$ 4.000,00 <br>
 
 - Supervisor de Facilities <br>
-- Analista de Segurança Patrimonial - [[BASE]] - <br>
+- Analista de Segurança Patrimonial - [[BASE]] <br>
 - Supervisor de Segurança Privada -[[BASE]] - Para iniciar a carreira <br>
 - Coordenador de Segurança Patrimonial - [[FOCO]] <br>
 
