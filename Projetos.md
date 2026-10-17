@@ -1,6 +1,7 @@
 **Projetos**
 
 [Planilha de dimensionamento de Projetos de CFTV](https://www.segurancaeletronicapro.com.br/) <br>
+[Mapas visuais de Peojetos de CFTV](https://cftvnapratica.netlify.app/?utm_source=FB&utm_campaign=%F0%9F%94%B5%2017/10/26%201-1-1%20ABO%20AD%2005%20CARROSSEL|120251943301470646&utm_medium=AD%2006|120251943301530646&utm_content=AD%2006|120251943301510646&utm_term=Instagram_Stories&fbclid=PAYW9leAVAGwNleHRuA2FlbQEwAHBkb2YCYWRpZAGrOIFzFlb2c3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnvAQzstpRgGJds1xTkMPakvg8XOKhmgnQ1qmhXiP4jXDBChC6GwAWDlPNalw_aem_nnmplGEdIoveZIr0Oym6GQ&utm_id=120251943301470646) - [[BASE]] <br>
 
 [Como ESCOLHER a Câmera CERTA para seu PROJETO?](https://www.youtube.com/watch?v=RdNScN5J-pI) <br>
 [MasterClass CFTVIP: Escolha os dispositivos ideal para o seu projeto](https://www.youtube.com/watch?v=0rVtlp950J4) [[MODELO]] <br>
