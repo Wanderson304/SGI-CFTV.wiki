@@ -6,8 +6,8 @@ Associado a [SGI-CFTV/Switch](https://github.com/Wanderson304/SGI-CFTV/wiki/Swit
 [COMO E LIGADO CAMERA COM TECNOLOGIA POE](https://www.youtube.com/watch?v=MVjvrdr1ulY) - [[BASE]] - OK<br>
 [Como liga câmera IP com Swit poe Passivo 12v ou 48v](https://www.youtube.com/watch?v=eF8Pjm0zFZc&t=50s) - [[BASE]] - OK <br>
 
-[Como Funciona uma Câmera IP POE (Guia Completo)](https://www.youtube.com/watch?v=XRYaNP_R4bE) <br>
-[Câmera IP POE - Veja Como Funciona](https://www.youtube.com/watch?v=n5ZhTN-CpmU) <br>
+[Como Funciona uma Câmera IP POE (Guia Completo)](https://www.youtube.com/watch?v=XRYaNP_R4bE) - OK<br>
+[Câmera IP POE - Veja Como Funciona](https://www.youtube.com/watch?v=n5ZhTN-CpmU) - ... <br>
 [Como funciona POE em câmeras IP? POE para CFTV IP - INTELBRAS - HIKVISION](https://www.youtube.com/watch?v=kok-DWC1jSo) <br>
 [Switch PoE e NVD PoE para CFTV IP](https://www.youtube.com/watch?v=8P-yhMrBoTc) <br>
 [DIFERENÇAS ENTRE FONTE POE 48V PASSIVO e Swite POE 48V ATIVO](https://www.youtube.com/watch?v=Etf6IsLc0ZM) <br>
