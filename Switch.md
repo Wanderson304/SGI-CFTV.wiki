@@ -1,5 +1,7 @@
 **Switch**
 
+Associado a [SGI-CFTV/POe]?(https://github.com/Wanderson304/SGI-CFTV/wiki/POe) <br>
+
 [Rede para CFTV IP: como escolher o switch correto!](https://www.youtube.com/watch?v=VabpONPDMJQ) - [[BASE]] <br>
 [Switch como escolher corretamente e dimensionamento de redes](https://www.youtube.com/watch?v=FFw5Z77SEM8) - [[BASE]] <br>
 [Como Funciona um Switch POE](https://www.youtube.com/watch?v=XDa0HvLhY48) <br>
