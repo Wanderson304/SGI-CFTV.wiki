@@ -11,3 +11,4 @@
 [Aprenda CFTV](https://www.youtube.com/@AprendaCFTV) <br>
 [Giga sScurity](https://www.gigasecurity.com.br/index.php) <br>
 [Brascontel](https://www.instagram.com/brascontel/?hl=pt-br) - Treinamentos presenciais <br>
+[Controle Net](https://www.controle.net/) - Fornecedor de Storge para CFTV <br>
