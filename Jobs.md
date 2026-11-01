@@ -1,8 +1,5 @@
 **Jobs**
 
-- Analista de CFTV <br>
-- Analista de Segurança Eletrônica <br>
-- Técnico de CFTV (Vagas a partir de R$ 4.000,00 <br>
 
 - Supervisor de Facilities <br>
 - Analista de Segurança Patrimonial - [[BASE]] <br>
@@ -14,3 +11,5 @@
 - Coordenador Técnico CFTV - [[FOCO]] <br>
 - Gerente Técnico de Segurança Eletrônica - [[FOCO]] <br>
 - Coordenador de Segurança Eletrônica - [[FOCO]] 
+- Coordenador de Segurança Privada - [[FOCO]] <br>
+- Gerente de Segurança Privada <br>
