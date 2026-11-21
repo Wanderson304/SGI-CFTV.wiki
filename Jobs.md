@@ -2,9 +2,11 @@
 
 
 - Supervisor de Facilities <br>
-- Analista de Segurança Patrimonial - [[BASE]] <br>
-- Supervisor de Segurança Privada -[[BASE]] - Para iniciar a carreira <br>
+- Analista de Segurança Patrimonial - [[BASE]] - <br>
+- Supervisor de Segurança Patrimonial -[[BASE]] - <br>
 - Coordenador de Segurança Patrimonial - [[FOCO]] <br>
+
+============================================================ <br>
 
 - Supervisor Técnico de CFTV <br>
 - Supervisor de Segurança Eletrônica <br>
