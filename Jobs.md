@@ -10,8 +10,10 @@
 - Supervisor Técnico de CFTV <br>
 - Supervisor de Segurança Eletrônica <br>
 - Coordenador Técnico CFTV - [[FOCO]] <br>
+
+- Coordenador de Segurança Eletrônica - [[FOCO]]
 - Gerente Técnico de Segurança Eletrônica - [[FOCO]] <br>
-- Coordenador de Segurança Eletrônica - [[FOCO]] 
+ 
 - Coordenador de Segurança Privada - [[FOCO]] <br>
 - Gerente de Segurança Privada <br>
 
