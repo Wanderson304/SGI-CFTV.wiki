@@ -4,6 +4,7 @@
 [Como ESCOLHER a Câmera CERTA para seu PROJETO?](https://www.youtube.com/watch?v=RdNScN5J-pI) - [[BASE]] <br>
 [Série sobre cameras Intelbra](https://www.youtube.com/watch?v=VUINHsXc39g&list=PLa26MFcQ1wjLcNcPpRbXVH83rxxDlEO_q) - [[BASE]] <br>
 [MasterClass CFTVIP: Configurando câmeras e gravadores do zero](https://www.youtube.com/watch?v=68lohAe5UwU) - [[BASE]] <br>
+[Informações rápida sobre vários modelos de cameras Intelbras](https://www.instagram.com/reel/DfkH3wSx1xV/?utm_source=ig_web_copy_link&lqvp=NTc4MTIwNjQ2YQ==) - 2026 - [[BASE]] <br>
 
 [QUAL CÂMERA DE SEGURANÇA ESCOLHER? Conheça os modelos - CURSO CFTV](https://www.youtube.com/watch?v=9qTqBgI7lt4) <br>
 [Apresentação das CÂMERAS INTELBRAS](https://www.youtube.com/watch?v=yRE8BqGgk60) <BR>
