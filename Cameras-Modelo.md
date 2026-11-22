@@ -22,7 +22,7 @@
 
 ????
 
-**VIP 1300 MINI SD**
+**VIP 1300 MINI SD (WI-FI)**
 
 ????
 
