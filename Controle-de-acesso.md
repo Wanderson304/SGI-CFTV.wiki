@@ -1,6 +1,6 @@
 **Controle de acesso**
 
-[Controle de acesso Intelbras](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby9jdXJzb3Nfdmlldy5hc3AmQ3Vyc29JRD02MDI2Jmt0X2RpZGF4aXM9dG9w) <br>
+[Mapa visual controle de acesso e Portaria eletronica](https://portaria-br.replit.app/?utm_medium=paid&utm_source=fb&utm_id=120249098067830539&utm_content=120249098127180539&utm_term=120249098067840539&utm_campaign=120249098067830539&fbclid=IwY2xjawV4S7dleHRuA2FlbQEwAHBkb2YFYWRpZAGrNerrNo3rc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH5oePkogUHPWzNYfj9RPkP_WitKU_m-ERrCgpuYCH7PFWlryfwMy-pWoDzuF_aem_LyRRWNlMIw_3d3BEF8tJow) <br>
 
 **Control ID**
 
@@ -98,6 +98,7 @@
 
 **Intelbras**
 
+[Controle de acesso Intelbras](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?aW5jbHVkZT1jYXRhbG9nby9jdXJzb3Nfdmlldy5hc3AmQ3Vyc29JRD02MDI2Jmt0X2RpZGF4aXM9dG9w) <br>
 [INSTALAÇÃO DO LEITOR FACIAL Hikvision DS-K1T673DX NA CATRACA iDBLOCK Controlid com - Invitec](https://www.youtube.com/watch?v=ZIQgf2Zoobs) <br>
 [Documentação Incontrol Web](https://manual-incontrol.intelbras.com.br/pt-BR/manual_pt-BR.html) <br>
 [Tutoriais | Software InControl](https://www.youtube.com/playlist?list=PLds5na9TX3-JPrCAtfSeTEOU9gFbEl1G_) - [[BASE]] <br>
