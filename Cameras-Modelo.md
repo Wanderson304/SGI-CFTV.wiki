@@ -28,6 +28,8 @@
 
 **VIP 5500F IA**
 
+Obs: Ela tem 8 lentes
+
 ????
 
 **Cameras reconheicneto de Placas**
