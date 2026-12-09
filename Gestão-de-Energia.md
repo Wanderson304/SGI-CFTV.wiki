@@ -27,6 +27,12 @@ Associado a [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Har
 
 Siga para [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fontes-Chaveadas) <br>
 
+**Baterias autônomas**
+
+[QUAL BATERIA USAR ??? SAIBA A DIFERENÇA](https://www.youtube.com/watch?v=XSxqbongMFs) <br>
+[BATERIA PARA NOBREAK - O que são baterias AGM e VRLA?](https://www.youtube.com/watch?v=r85AQEzcwRw) <br>
+[03 Tipos de baterias. Estacionária nobreak, ciclo profundo e bateria automotivas. Onde usar?](https://www.youtube.com/watch?v=-TV7rIg_muY) <br>
+
 **Aterramento**
 
 [INTERFERÊNCIA NO CFTV LUP DE ATERRAMENTO](https://www.youtube.com/watch?v=Dsu41Gwmn08) - [[BASE]] <br>
