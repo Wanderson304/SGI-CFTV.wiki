@@ -34,7 +34,16 @@ Associado a [Engenharia-Eletricidade/Baterias-e-Nobreaks](https://github.com/Wan
 
 [QUAL BATERIA USAR ??? SAIBA A DIFERENÇA](https://www.youtube.com/watch?v=XSxqbongMFs) <br>
 [BATERIA PARA NOBREAK - O que são baterias AGM e VRLA?](https://www.youtube.com/watch?v=r85AQEzcwRw) <br>
+[BATERIA DE CERCA ELETRICA](https://www.youtube.com/watch?v=O3n5eUfK8N8) <br>
+[Bateria para backup? Automotiva ou estacionária](https://www.youtube.com/shorts/vyrxELd2Ty4) <br>
+
 [03 Tipos de baterias. Estacionária nobreak, ciclo profundo e bateria automotivas. Onde usar?](https://www.youtube.com/watch?v=-TV7rIg_muY) <br>
+[TESTE PRÁTICO BATERIA MOURA NA CENTRAL DE ALARME INTELBRAS ANM 24 NET](https://www.youtube.com/watch?v=cNE2_jFNx4g) <br>
+[SEM BATERIA, SUA CENTRAL DE ALARME PODE PARAR QUANDO VOCÊ MAIS PRECISA!](https://www.youtube.com/shorts/ONDtpal_xSk) <br>
+[Trocar Bateria Alarme JFL - Não durava 01 hora](https://www.youtube.com/watch?v=7aXwym55k78) <br>
+[Como trocar a bateria de central de alarme ou central de choque - tutorial simples](https://www.youtube.com/shorts/jF9JvvUqMXg) <br>
+[Troca se Bateria Nobreak Intelbras Attiv Seno 1000VA](https://www.youtube.com/shorts/MDZdqf1J-S8) <br>
+[Nobreak Intelbras para automação com bateria externa](https://www.youtube.com/watch?v=spuNbbLg0fw) <br>
 
 **Aterramento**
 
