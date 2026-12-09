@@ -1,6 +1,7 @@
 **Gestão de Energia**
 
 Associado a [Engenharia-Eletricidade/Fontes](https://github.com/Wanderson304/Engenharia-Eletricidade/wiki/09.6-%E2%80%90-Fontes) <br>
+Associado a [Engenharia-Eletricidade/Baterias-e-Nobreaks](https://github.com/Wanderson304/Engenharia-Eletricidade/wiki/09.7-%E2%80%90-Baterias-e-Nobreaks) <br>
 Associado a [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fontes-Chaveadas) <br>
 
 [Como utilizar as fontes Colméia Intelbras no seu projeto CFTV](https://www.youtube.com/watch?v=p5jBXVuJXzM) - OK <br>
@@ -28,6 +29,8 @@ Associado a [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Har
 Siga para [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fontes-Chaveadas) <br>
 
 **Baterias autônomas**
+
+Associado a [Engenharia-Eletricidade/Baterias-e-Nobreaks](https://github.com/Wanderson304/Engenharia-Eletricidade/wiki/09.7-%E2%80%90-Baterias-e-Nobreaks) <br>
 
 [QUAL BATERIA USAR ??? SAIBA A DIFERENÇA](https://www.youtube.com/watch?v=XSxqbongMFs) <br>
 [BATERIA PARA NOBREAK - O que são baterias AGM e VRLA?](https://www.youtube.com/watch?v=r85AQEzcwRw) <br>
