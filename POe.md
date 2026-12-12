@@ -12,6 +12,7 @@ Associado a [SGI-CFTV/Switch](https://github.com/Wanderson304/SGI-CFTV/wiki/Swit
 [Switch PoE e NVD PoE para CFTV IP](https://www.youtube.com/watch?v=8P-yhMrBoTc) <br>
 [DIFERENÇAS ENTRE FONTE POE 48V PASSIVO e Swite POE 48V ATIVO](https://www.youtube.com/watch?v=Etf6IsLc0ZM) <br>
 [COMO E LIGADO CAMERA COM TECNOLOGIA POE](https://www.youtube.com/watch?v=MVjvrdr1ulY&t=17s) <br>
+[Diferença entre padrões de POE 802.3af e 802.3at](https://chatgpt.com/share/6b1dd388-cbc0-83ea-a78a-17b94a7e6b83) - [[BASE]] <br>
 
 **Injetores/Adaptador**
 
