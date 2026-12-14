@@ -26,6 +26,12 @@ Associado a [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Har
 [COMO LIGAR FONTE CHAVEADA/COLMEIA 12V 05A 10A 15A 20A 30A | DICAS CFTV E FITA LED](https://www.youtube.com/watch?v=Rl4tCuuRa24) <br>
 [Testar fonte comeia 12v 50A](https://www.youtube.com/shorts/6h8plz9d59Q) <br>
 
+[FONTE NO-BREAK PARA CFTV](https://www.youtube.com/shorts/FgNRxBuGrjc) <br>
+[Lançamento Fonte NOBREAK 5A da MCM para manter seu DVR e câmeras ligados caso acabe a energia](https://www.youtube.com/watch?v=Gdrpq5gc-OM) <br>
+[Segurança Contra Quedas de Energia: Conheça a Fonte No-Break FC Multissaída para DVRs e Câmeras](https://www.youtube.com/shorts/HkceEqMXSE0) <br>
+[NOBREAK Para Camera ip. Veja o Que Essa Tecnologia é Capaz de Fazer!](https://www.youtube.com/watch?v=2y6ZJ8Wxz1U) <br>
+[Live - Nobreak para projeto de CFTV: como escolher o modelo ideal e calcular a autonomia](https://www.youtube.com/watch?v=e7fmUmDwHLE) <br>
+
 Siga para [Hardware/Fontes Chaveadas](https://github.com/Wanderson304/GSTI-Hardware/wiki/Fontes-Chaveadas) <br>
 
 **Baterias autônomas**
