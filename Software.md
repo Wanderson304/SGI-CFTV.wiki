@@ -94,6 +94,12 @@ Obs: É uma marca de cameras
 [How to Add and Configure a Camera in Genetec Security Center](https://www.youtube.com/watch?v=EDgZ4LvRetk) <br>
 [Dicas e configurações Genetec Security Center](https://www.youtube.com/watch?v=EDgZ4LvRetk&list=PLexXPCRKchs2yVYF7Dl4PbDq2tcxTUGVw) <br>
 
+**Situator Center**
+
+[Site](https://www.seventh.com.br/solucoes/centrais-de-monitoramento/controle-de-acesso) <br>
+
+????
+
 **Outros**
 
 [Camerite](https://camerite.com/) - Software white label de gestão de video em Nuvem <br>
