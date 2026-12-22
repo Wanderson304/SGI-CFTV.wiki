@@ -32,6 +32,10 @@
 
 [Por que as Câmeras IP travam? Aprenda o conceito para isolar video de voz e de dados](https://www.youtube.com/watch?v=rWyGJrus-40) - [[BASE]] <br>
 
+**Protocolo ONVIF**
+
+[Como usar ONVIF Device Mannager para twtar o Protocolo Onvif](https://share.google/VB5v66LM06mO2x33o
+
 **Anotações**
 
 Servidor NTP para câmeras: a.ntp.br / Porta 123 / Tempo de atualização 60 segundos <br>
