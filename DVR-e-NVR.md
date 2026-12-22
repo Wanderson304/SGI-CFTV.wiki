@@ -44,6 +44,7 @@
 [Como configurar DVR Intelbras do básico ao avançado - Vídeo 5](https://www.youtube.com/watch?v=mhs35QwCNw0) - [[BASE]] <br>
 [Como Adicionar uma Câmera IP Hikvision no DVR Intelbras](https://www.youtube.com/watch?v=we1-p0UzsYw) <br>
 [Configuração avançada de sistemas CFTV Intelbras - Aplicativos para celular e computador](https://cursos.intelbras.com.br/portal/layout/927/intelbras/pg_interna_sistema.asp?include=aluno/central.asp#course-info-v3/4963/5011/1164) - [[BASE]]<br>
+[CONFIGURAÇÕES AVANÇADAS das CÂMERAS INTELBRAS](https://www.youtube.com/watch?v=3Lf-Ngo-R_I) - [[BASE]] <BR>
 
 [Configurar mapa de calor](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJk1vZHVsbz1udWxsJlNlc3Nhbz1udWxsJkN1cnNvUmV2YWxpZGFyPSZrdF9kaWRheGlzPXRvcA==) - [[BASE]] <br>
 [Configurar abandono de objetos e movimentação de objeto](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89NCZzZXNzYW89NCZrdF9kaWRheGlzPXRvcA) - [[BASE]] <br>
