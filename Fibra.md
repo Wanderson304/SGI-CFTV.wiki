@@ -7,6 +7,7 @@ Associado a [Redes FTTH/Adptadores e Conversores](https://github.com/Wanderson30
 [CFTV NA FIBRA ÓTICA FUTURO](https://www.youtube.com/watch?v=zKaSqGaw2jo) - OK <br>
 [CFTV COM TRANSMISSÃO VIA FIBRA ÓPTICA](https://www.youtube.com/watch?v=roVaCYmBWYY) - [[BASE]] - OK <br>
 [Projetos de Fibra Óptica para CFTV](https://www.youtube.com/watch?v=iQqMpPllT58) - ... <br>
+[Como Ligar uma Câmera IP com Fibra Ótica (LONGAS DISTANCIAS)](https://www.youtube.com/watch?v=zQ6cuS7L7fs) - [[BASE]] - OK <br>
 
 [CFTV com fibra óptica: mais simples que você imagina!](https://www.youtube.com/watch?v=v9dJrm-uzDs) <br>
 [3 dicas de Fibra Óptica para Câmeras de Segurança IP](https://www.youtube.com/shorts/Z_baB-5rLig) <br>
