@@ -34,7 +34,7 @@
 
 **Protocolo ONVIF**
 
-[Como usar ONVIF Device Mannager para twtar o Protocolo Onvif](https://share.google/VB5v66LM06mO2x33o
+[Como usar ONVIF Device Mannager para twtar o Protocolo Onvif](https://share.google/VB5v66LM06mO2x33o)
 
 **Anotações**
 
