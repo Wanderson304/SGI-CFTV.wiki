@@ -62,6 +62,11 @@
 [Aplicativo para DVR intelbras para computador - parte 3](https://cursos.intelbras.com.br/aluno/conteudos/dependencia.asp?aWRfY3Vyc289NDk2MyZpZF90dXJtYT01MDExJmlkX3VzdWFyaW89MTQ3NzE4MCZtb2R1bG89MyZzZXNzYW89MSZrdF9kaWRheGlzPXRvcA) - SIM NEXT - [[BASE]] <br>
 [Aplicativo para DVR intelbras para computador - Como reproduzir gravações e realizar backup - Parte 4](https://www.youtube.com/watch?v=lzUDbSpH91U)  - SIM NEXT - [[BASE]] <br>
 
+**Configurações de DORI EM CAMERAS**
+
+[Configurações de DORI](https://www.instagram.com/reel/DhQ_HYyzMQ6/?utm_source=ig_web_copy_link&avpt=NTc4MTIwNjQ2YQ==) <BR>
+[Maneira de escolher a RESOLUÇÃO e LENTE da câmera de segurança](https://www.youtube.com/watch?v=mOjwVIGBl5M) <BR>
+
 **CONFIGURAÇÕES DVR XVR (Generico)**
 
 [O que é um XVR](https://members.kiwify.com/fa476f5f-57a9-4dfc-92d1-829247e3aeac/2dd67c3a-bfb0-4f2e-91e2-4fd4b7482c90/5af88871-cb4e-4399-8802-4360fcee9475?club=3e468f81-1845-4331-b989-cc02170c4094) <br>
