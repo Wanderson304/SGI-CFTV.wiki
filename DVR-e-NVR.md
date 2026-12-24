@@ -67,6 +67,7 @@
 
 [Configurações de DORI](https://www.instagram.com/reel/DhQ_HYyzMQ6/?utm_source=ig_web_copy_link&avpt=NTc4MTIwNjQ2YQ==) <BR>
 [Maneira de escolher a RESOLUÇÃO e LENTE da câmera de segurança](https://www.youtube.com/watch?v=mOjwVIGBl5M) <BR>
+[DORI / OODPCVS](https://lnkd.in/p/dK2ZsdVq) <br>
 
 **CONFIGURAÇÕES DVR XVR (Generico)**
 
